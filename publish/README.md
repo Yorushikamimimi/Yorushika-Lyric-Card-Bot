@@ -64,6 +64,13 @@ sh publish/ego/run.sh fill_post dy ~/Pictures/发布/<帖子文件夹>/抖音 ~/
 - 网页图文没有配乐选项（要配乐就本人手机发）。
 - 定时发布在「更多设置」里，是一个开关；最多能提前几天未核实，首次用时核一下。
 
+X `x.com/compose/post`（11-28 第 4 帖 Claude 手动用 ego 整条跑通，暂无脚本）：
+- 在 Space「夜鹿-发帖代填」开发帖框；已登录 @Yorushikamimi，没登录就停下交本人。
+- 图：`[role=dialog] input[type=file]` 一次 `setInputFiles` 传完（14 张实测顺序照文件名）；正文点 `[role=dialog] [data-testid=tweetTextarea_0]` 后 `keyboard.paste`，贴 `X文案.txt`【正文】段。
+- AI 声明：底栏旗子 `button[aria-label="Content disclosure"]`（元素被遮挡，按它的坐标用 `mouse.click`）→ 打开 Made with AI → Done，旗子变实心即生效；发出后帖子下方显示「Made with AI」。
+- 发布键 `[role=dialog] [data-testid=tweetButton]`，成功弹「Your post was sent」。自回复：打开新帖页，回复框滚到可见后按坐标点击，贴【发完自己回复】段，点 `[data-testid=tweetButtonInline]`。
+- 发布、回复默认本人点；11-28 第 4 帖本人当轮授权 Claude 代点（试自动化，成功），以后每帖仍要本人当轮说。
+
 ## 账号
 
 显示名都叫 Yoruming。只记账号名，不记手机号、邮箱等。
