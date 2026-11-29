@@ -1,4 +1,4 @@
-// 周读：只读抖音、小红书后台，按帖输出 日期｜标题｜数字。不点任何按钮。
+// 读数据：只读抖音、小红书后台，按帖输出 日期｜标题｜数字。不点任何按钮。
 // 跑法：sh publish/ego/run.sh read_stats [输出.csv]（ARGS[0] 可省，省了只打印）
 const SPACE = "夜鹿-四平台后台数据（常驻）";
 const entry = (await listTaskSpaces()).find((s) => s.name === SPACE);
@@ -28,7 +28,7 @@ const out = [];
   const L = t.split("\n"); let title = "";
   const KEYS = { 播放: "views", 点赞: "likes", 评论: "comments", 分享: "shares", 收藏: "saves" };
   for (let i = 0; i < L.length; i++) {
-    if (L[i].startsWith("ヨルシカ")) title = L[i].split("。")[0];
+    if (L[i].startsWith("ヨルシカ")) title = L[i].split("。")[0].trim();
     const m = L[i].match(/^(\d{4})年(\d+)月(\d+)日 (\d+:\d+)$/);
     if (!m) continue;
     const r = { platform: "抖音", date: `${m[1]}-${m[2].padStart(2, "0")}-${m[3].padStart(2, "0")}`, time: m[4], title };
@@ -57,13 +57,39 @@ const out = [];
     const m = L[i].match(/^(\d{4}-\d{2}-\d{2}) (\d{2}:\d{2})$/);
     if (!m) continue;
     const [views, comments, likes, saves, shares] = L.slice(i + 1, i + 6);
-    out.push({ platform: "小红书", date: m[1], time: m[2], title: L[i - 1], views, likes, saves, comments, shares }); n++;
+    out.push({ platform: "小红书", date: m[1], time: m[2], title: L[i - 1].trim(), views, likes, saves, comments, shares }); n++;
   }
   console.log(`小红书：读到 ${n} 篇，后台显示 ${total} 篇 ${n === total ? "✓" : "✗ 条数对不上"}`);
 }
 
 await task.finish({ keep });
-const cols = ["platform", "date", "time", "title", "views", "likes", "saves", "comments", "shares"];
+
+// 对台账：先按 平台＋日期＋标题 精确对；没对上的，同平台同日只剩一条台账行和一条后台帖时直接配对
+// （后台标题会和台账不同，如抖音 11-18 13:33 那帖后台没有「（1）」；台账备注里的时间不准，不拿来对）
+{
+  const fs = await import("node:fs/promises");
+  const parse = (s) => { const rows = []; let r = [], f = "", q = false;
+    for (let i = 0; i < s.length; i++) { const c = s[i];
+      if (q) { if (c === '"' && s[i + 1] === '"') { f += '"'; i++; } else if (c === '"') q = false; else f += c; }
+      else if (c === '"') q = true; else if (c === ",") { r.push(f); f = ""; } else if (c === "\n") { r.push(f); rows.push(r); r = []; f = ""; } else if (c !== "\r") f += c; }
+    if (f || r.length) { r.push(f); rows.push(r); } return rows; };
+  const [head, ...rows] = parse(await fs.readFile(`${HERE}/../ledger.csv`, "utf8"));
+  const ix = (k) => head.indexOf(k);
+  const led = rows.filter((r) => ["抖音", "小红书"].includes(r[ix("platform")])).map((r) => ({ platform: r[ix("platform")], date: r[ix("date")], title: r[ix("title")].trim(), used: false }));
+  for (const o of out) { const l = led.find((x) => !x.used && x.platform === o.platform && x.date === o.date && x.title === o.title); if (l) { l.used = true; o.ledger_title = l.title; } }
+  for (const o of out.filter((o) => !o.ledger_title)) {
+    const ls = led.filter((x) => !x.used && x.platform === o.platform && x.date === o.date);
+    const os = out.filter((y) => !y.ledger_title && y.platform === o.platform && y.date === o.date);
+    if (ls.length === 1 && os.length === 1) { ls[0].used = true; o.ledger_title = ls[0].title; o.match = "按日期"; }
+  }
+  for (const plat of ["抖音", "小红书"]) {
+    const os = out.filter((o) => o.platform === plat), ok = os.filter((o) => o.ledger_title).length;
+    const miss = led.filter((x) => x.platform === plat && !x.used).map((x) => `${x.date} ${x.title}`);
+    console.log(`${plat}：台账对上 ${ok}/${os.length} 篇 ${ok === os.length && !miss.length ? "✓" : "✗"}${miss.length ? "；台账里没读到：" + miss.join("、") : ""}`);
+    for (const o of os.filter((o) => o.match)) console.log(`  按日期配对：后台「${o.title}」→ 台账「${o.ledger_title}」`);
+  }
+}
+const cols = ["platform", "date", "time", "title", "ledger_title", "views", "likes", "saves", "comments", "shares"];
 const csv = [cols.join(","), ...out.map((r) => cols.map((c) => `"${String(r[c] ?? "").replace(/"/g, '""')}"`).join(","))].join("\n") + "\n";
 if (ARGS[0]) { const fs = await import("node:fs/promises"); await fs.writeFile(ARGS[0], csv); console.log(`已写 ${ARGS[0]}`); }
 console.log(csv);
