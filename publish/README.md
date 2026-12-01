@@ -70,7 +70,7 @@ X `x.com/compose/post`（11-28 第 4 帖 Claude 手动用 ego 整条跑通，暂
 - AI 声明：底栏旗子 `button[aria-label="Content disclosure"]`（元素被遮挡，按它的坐标用 `mouse.click`）→ 打开 Made with AI → Done，旗子变实心即生效；发出后帖子下方显示「Made with AI」。
 - 发布键 `[role=dialog] [data-testid=tweetButton]`，成功弹「Your post was sent」。自回复：打开新帖页，回复框滚到可见后按坐标点击，贴【发完自己回复】段，点 `[data-testid=tweetButtonInline]`。
 - 发布、回复默认本人点；11-28 第 4 帖本人当轮授权 Claude 代点（试自动化，成功），11-29 第 5 帖同样当轮授权、整条跑通；以后每帖仍要本人当轮说。
-- ego 坑（11-29）：没有 `page.$`，查元素用 `page.evaluate`；旗子第一次 `mouse.click` 可能只出 tooltip，没弹框就再点一次；弹框里两个 `input[role=switch]`，按旁边文字找 Made with AI 那个点，再点 Done。新帖链接到主页取第一条非 Pinned 的 article。
+- ego 坑（11-29）：没有 `page.$`，查元素用 `page.evaluate`；旗子第一次 `mouse.click` 可能只出 tooltip，没弹框就再点一次；弹框里两个 `input[role=switch]`，按旁边文字找 Made with AI 那个点，再点 Done。新帖链接到主页取第一条非 Pinned 的 article。12-01 第 6 帖：截图别存进图片文件夹（只传 `.jpg`，否则代填截图会被一起上传）；发布键、回复键被透明遮罩挡住时用 `page.evaluate(() => el.click())`，点前核附件数。
 
 ## 账号
 

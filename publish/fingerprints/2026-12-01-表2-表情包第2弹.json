@@ -1,0 +1,272 @@
+{
+ "post": "表-2：suis＆n-buna Q 版表情包第 2 弹 12 枚（鹿118，01 喝口咖啡当封面）",
+ "made": "2026-12-01",
+ "tool": "publish/watermark.py",
+ "note": "clean 为未加码原图（output/ 不进 git，发帖前别删）；读码：python3 publish/watermark.py read <clean> <可疑图> --k 15；编号 121＝分帖方案第 2 帖",
+ "files": [
+  {
+   "platform": "小红书",
+   "code": 1211,
+   "k": 15,
+   "file": "~/Pictures/发布/20261201-夜鹿表情包第2弹/小红书/01-喝口咖啡.png",
+   "sha256": "74067436f47ca8d375ff3dede7be57084c2dd6f3cd6995954c8d08e1b93d84aa",
+   "clean": "output/pixel-emoji2-20261126/待验收-鹿118/发帖原图/01-喝口咖啡.png",
+   "clean_sha256": "9778302868c0ca772322f6b688354941f0fa0c656e35876c34b25e8e4149653c",
+   "src_1x": "output/pixel-emoji2-20261126/待验收-鹿118/发帖原图/01-喝口咖啡-1x.png",
+   "src_1x_sha256": "6dc60990910b5a2e03318c5976099833c19cf16e33fb802deb4d18e2fc72b8aa"
+  },
+  {
+   "platform": "抖音",
+   "code": 1212,
+   "k": 15,
+   "file": "~/Pictures/发布/20261201-夜鹿表情包第2弹/抖音/01-喝口咖啡.png",
+   "sha256": "a749c221759bbe694f22d81b985653ff155f84e9597d93c07941192272c6d648",
+   "clean": "output/pixel-emoji2-20261126/待验收-鹿118/发帖原图/01-喝口咖啡.png",
+   "clean_sha256": "9778302868c0ca772322f6b688354941f0fa0c656e35876c34b25e8e4149653c",
+   "src_1x": "output/pixel-emoji2-20261126/待验收-鹿118/发帖原图/01-喝口咖啡-1x.png",
+   "src_1x_sha256": "6dc60990910b5a2e03318c5976099833c19cf16e33fb802deb4d18e2fc72b8aa"
+  },
+  {
+   "platform": "小红书",
+   "code": 1211,
+   "k": 15,
+   "file": "~/Pictures/发布/20261201-夜鹿表情包第2弹/小红书/02-贴贴.png",
+   "sha256": "a103133559d09025cc10f22c1f02640b2511c88c0f550cb8bfe206e25abc3196",
+   "clean": "output/pixel-emoji2-20261126/待验收-鹿118/发帖原图/02-贴贴.png",
+   "clean_sha256": "fe89672a4e84727b6e58b49400a7ba68282ce643ef3cc47c6a55c81a3c8e932b",
+   "src_1x": "output/pixel-emoji2-20261126/待验收-鹿118/发帖原图/02-贴贴-1x.png",
+   "src_1x_sha256": "7a3ed71d1fc694c6ff69a764037f91eed65ddc2571ddf2c4466b9d877e13707b"
+  },
+  {
+   "platform": "抖音",
+   "code": 1212,
+   "k": 15,
+   "file": "~/Pictures/发布/20261201-夜鹿表情包第2弹/抖音/02-贴贴.png",
+   "sha256": "1f50bff5c918eb64c11f895404128819101ddcd266a062d8a2e7c3b363bafd86",
+   "clean": "output/pixel-emoji2-20261126/待验收-鹿118/发帖原图/02-贴贴.png",
+   "clean_sha256": "fe89672a4e84727b6e58b49400a7ba68282ce643ef3cc47c6a55c81a3c8e932b",
+   "src_1x": "output/pixel-emoji2-20261126/待验收-鹿118/发帖原图/02-贴贴-1x.png",
+   "src_1x_sha256": "7a3ed71d1fc694c6ff69a764037f91eed65ddc2571ddf2c4466b9d877e13707b"
+  },
+  {
+   "platform": "小红书",
+   "code": 1211,
+   "k": 15,
+   "file": "~/Pictures/发布/20261201-夜鹿表情包第2弹/小红书/03-暗中观察.png",
+   "sha256": "381baa5d170451e3b27a8e96b2d0f549f683fc0d5239f91893503d238bc0dfcb",
+   "clean": "output/pixel-emoji2-20261126/待验收-鹿118/发帖原图/03-暗中观察.png",
+   "clean_sha256": "f0253e680d39b99954535b12199b912c64447bc8ffbb4a78466f639408e8f646",
+   "src_1x": "output/pixel-emoji2-20261126/待验收-鹿118/发帖原图/03-暗中观察-1x.png",
+   "src_1x_sha256": "8256990570e7adb4401d8b354e3967aa0cf680902f6e0e9f0efe71a4d31416f8"
+  },
+  {
+   "platform": "抖音",
+   "code": 1212,
+   "k": 15,
+   "file": "~/Pictures/发布/20261201-夜鹿表情包第2弹/抖音/03-暗中观察.png",
+   "sha256": "3c014961b3df58bed69568d432181d99dd1f9a01a4250f9e48bbeb6f30c32b13",
+   "clean": "output/pixel-emoji2-20261126/待验收-鹿118/发帖原图/03-暗中观察.png",
+   "clean_sha256": "f0253e680d39b99954535b12199b912c64447bc8ffbb4a78466f639408e8f646",
+   "src_1x": "output/pixel-emoji2-20261126/待验收-鹿118/发帖原图/03-暗中观察-1x.png",
+   "src_1x_sha256": "8256990570e7adb4401d8b354e3967aa0cf680902f6e0e9f0efe71a4d31416f8"
+  },
+  {
+   "platform": "小红书",
+   "code": 1211,
+   "k": 15,
+   "file": "~/Pictures/发布/20261201-夜鹿表情包第2弹/小红书/04-吃糖.png",
+   "sha256": "f62c3d4eddbd20eb7fd73b5ee19633146fd82179a28aef0630242cd7475c60ce",
+   "clean": "output/pixel-emoji2-20261126/待验收-鹿118/发帖原图/04-吃糖.png",
+   "clean_sha256": "8f553fa977d40ff88c2f3a1b678b971593c86b2f9e529577dfafea8fe8b40485",
+   "src_1x": "output/pixel-emoji2-20261126/待验收-鹿118/发帖原图/04-吃糖-1x.png",
+   "src_1x_sha256": "f59520c44c2d19751d96348147582b56bc64291a2672bd78e3fb9c2ff5a3bc53"
+  },
+  {
+   "platform": "抖音",
+   "code": 1212,
+   "k": 15,
+   "file": "~/Pictures/发布/20261201-夜鹿表情包第2弹/抖音/04-吃糖.png",
+   "sha256": "4eb8960a554f8879e9dbeed847038817d25673a669d7ff7c306bbcfdafd48a84",
+   "clean": "output/pixel-emoji2-20261126/待验收-鹿118/发帖原图/04-吃糖.png",
+   "clean_sha256": "8f553fa977d40ff88c2f3a1b678b971593c86b2f9e529577dfafea8fe8b40485",
+   "src_1x": "output/pixel-emoji2-20261126/待验收-鹿118/发帖原图/04-吃糖-1x.png",
+   "src_1x_sha256": "f59520c44c2d19751d96348147582b56bc64291a2672bd78e3fb9c2ff5a3bc53"
+  },
+  {
+   "platform": "小红书",
+   "code": 1211,
+   "k": 15,
+   "file": "~/Pictures/发布/20261201-夜鹿表情包第2弹/小红书/05-嗨起来.png",
+   "sha256": "17fb3f3b3658021b4f8521428b1128da261078f6d11e873e689d21be0c807d5b",
+   "clean": "output/pixel-emoji2-20261126/待验收-鹿118/发帖原图/05-嗨起来.png",
+   "clean_sha256": "86424065d790fd9cabb2c25b547ad4249445cdff23bfefaac0bc56ec1ddd033f",
+   "src_1x": "output/pixel-emoji2-20261126/待验收-鹿118/发帖原图/05-嗨起来-1x.png",
+   "src_1x_sha256": "388bd2f48da02ea2679e911cb8945f0ff60a8b6a22632255b575c97a023f1dc1"
+  },
+  {
+   "platform": "抖音",
+   "code": 1212,
+   "k": 15,
+   "file": "~/Pictures/发布/20261201-夜鹿表情包第2弹/抖音/05-嗨起来.png",
+   "sha256": "fcdc18bf4a1b6da5a0ba92b155b51c57d07ef9dbf09a665b688f8d62764a0a6b",
+   "clean": "output/pixel-emoji2-20261126/待验收-鹿118/发帖原图/05-嗨起来.png",
+   "clean_sha256": "86424065d790fd9cabb2c25b547ad4249445cdff23bfefaac0bc56ec1ddd033f",
+   "src_1x": "output/pixel-emoji2-20261126/待验收-鹿118/发帖原图/05-嗨起来-1x.png",
+   "src_1x_sha256": "388bd2f48da02ea2679e911cb8945f0ff60a8b6a22632255b575c97a023f1dc1"
+  },
+  {
+   "platform": "小红书",
+   "code": 1211,
+   "k": 15,
+   "file": "~/Pictures/发布/20261201-夜鹿表情包第2弹/小红书/06-emo了.png",
+   "sha256": "5f87bad0b708d0b5cc3183f8a0a2c2f0d12975801b2586a519e3ba67629ef830",
+   "clean": "output/pixel-emoji2-20261126/待验收-鹿118/发帖原图/06-emo了.png",
+   "clean_sha256": "b696b109992647026a48633796eee7dbf1f12487b230cb5ec99f893950ce2e73",
+   "src_1x": "output/pixel-emoji2-20261126/待验收-鹿118/发帖原图/06-emo了-1x.png",
+   "src_1x_sha256": "661466d1b6ff50fe78bf59c533d539375f064aee5da9b7a1582b870a933191da"
+  },
+  {
+   "platform": "抖音",
+   "code": 1212,
+   "k": 15,
+   "file": "~/Pictures/发布/20261201-夜鹿表情包第2弹/抖音/06-emo了.png",
+   "sha256": "c4fd21d5cabf170caee7e6f08ac6233d335768aa9dd342a021409ef2fd29b85c",
+   "clean": "output/pixel-emoji2-20261126/待验收-鹿118/发帖原图/06-emo了.png",
+   "clean_sha256": "b696b109992647026a48633796eee7dbf1f12487b230cb5ec99f893950ce2e73",
+   "src_1x": "output/pixel-emoji2-20261126/待验收-鹿118/发帖原图/06-emo了-1x.png",
+   "src_1x_sha256": "661466d1b6ff50fe78bf59c533d539375f064aee5da9b7a1582b870a933191da"
+  },
+  {
+   "platform": "小红书",
+   "code": 1211,
+   "k": 15,
+   "file": "~/Pictures/发布/20261201-夜鹿表情包第2弹/小红书/07-赶稿中.png",
+   "sha256": "09d795bb2d1655bde09dab1cec502d689b4e5973782cc6ca6029b99c785dde13",
+   "clean": "output/pixel-emoji2-20261126/待验收-鹿118/发帖原图/07-赶稿中.png",
+   "clean_sha256": "97da08455e7455e9cd4399907c2b05ff15918b5c73ee2c47519626228ec8e70e",
+   "src_1x": "output/pixel-emoji2-20261126/待验收-鹿118/发帖原图/07-赶稿中-1x.png",
+   "src_1x_sha256": "fa4a6c8d8760e62015a924848d5336f4ba76218e6ee4f56a61f22f0a98ff5e35"
+  },
+  {
+   "platform": "抖音",
+   "code": 1212,
+   "k": 15,
+   "file": "~/Pictures/发布/20261201-夜鹿表情包第2弹/抖音/07-赶稿中.png",
+   "sha256": "b0d946670ba46dc9a14bbbfbda63d98bfcd8907ba6edd579a23e8158ea63d91c",
+   "clean": "output/pixel-emoji2-20261126/待验收-鹿118/发帖原图/07-赶稿中.png",
+   "clean_sha256": "97da08455e7455e9cd4399907c2b05ff15918b5c73ee2c47519626228ec8e70e",
+   "src_1x": "output/pixel-emoji2-20261126/待验收-鹿118/发帖原图/07-赶稿中-1x.png",
+   "src_1x_sha256": "fa4a6c8d8760e62015a924848d5336f4ba76218e6ee4f56a61f22f0a98ff5e35"
+  },
+  {
+   "platform": "小红书",
+   "code": 1211,
+   "k": 15,
+   "file": "~/Pictures/发布/20261201-夜鹿表情包第2弹/小红书/08-太美了.png",
+   "sha256": "c9f2b6fd4e30e14b1a83b6471e60d7637cb96b2aed95e072863ca0eb52566d5f",
+   "clean": "output/pixel-emoji2-20261126/待验收-鹿118/发帖原图/08-太美了.png",
+   "clean_sha256": "78b9f14b19f247074c5d6de26a75f1f79af9a7edd67715cbc40e2151e8e980ae",
+   "src_1x": "output/pixel-emoji2-20261126/待验收-鹿118/发帖原图/08-太美了-1x.png",
+   "src_1x_sha256": "ab26860ad54022be4226b654d31649daba21b361aada6f9be4c1117e74e86747"
+  },
+  {
+   "platform": "抖音",
+   "code": 1212,
+   "k": 15,
+   "file": "~/Pictures/发布/20261201-夜鹿表情包第2弹/抖音/08-太美了.png",
+   "sha256": "4e517e99a681a4183dbe13d26f79a29fc4def6cb129c532d5d5dfdce092ee031",
+   "clean": "output/pixel-emoji2-20261126/待验收-鹿118/发帖原图/08-太美了.png",
+   "clean_sha256": "78b9f14b19f247074c5d6de26a75f1f79af9a7edd67715cbc40e2151e8e980ae",
+   "src_1x": "output/pixel-emoji2-20261126/待验收-鹿118/发帖原图/08-太美了-1x.png",
+   "src_1x_sha256": "ab26860ad54022be4226b654d31649daba21b361aada6f9be4c1117e74e86747"
+  },
+  {
+   "platform": "小红书",
+   "code": 1211,
+   "k": 15,
+   "file": "~/Pictures/发布/20261201-夜鹿表情包第2弹/小红书/09-低调.png",
+   "sha256": "558524b99e0497c14583ac074e8817ccb24f2db69a4c4eb1dd90f2f58aeddfe7",
+   "clean": "output/pixel-emoji2-20261126/待验收-鹿118/发帖原图/09-低调.png",
+   "clean_sha256": "b0472979c97f7092cbc8d34f05441a5e443d6cf374614919e7fb78e6bf90c6f1",
+   "src_1x": "output/pixel-emoji2-20261126/待验收-鹿118/发帖原图/09-低调-1x.png",
+   "src_1x_sha256": "8619fd20d30bc7f21bc8896f76cacba8e060c802c4e3bb2b5f816c10afeb729f"
+  },
+  {
+   "platform": "抖音",
+   "code": 1212,
+   "k": 15,
+   "file": "~/Pictures/发布/20261201-夜鹿表情包第2弹/抖音/09-低调.png",
+   "sha256": "c1214411811229f897c2da51f7028bedc2e305e5c002cd837a99ed4bffe179b1",
+   "clean": "output/pixel-emoji2-20261126/待验收-鹿118/发帖原图/09-低调.png",
+   "clean_sha256": "b0472979c97f7092cbc8d34f05441a5e443d6cf374614919e7fb78e6bf90c6f1",
+   "src_1x": "output/pixel-emoji2-20261126/待验收-鹿118/发帖原图/09-低调-1x.png",
+   "src_1x_sha256": "8619fd20d30bc7f21bc8896f76cacba8e060c802c4e3bb2b5f816c10afeb729f"
+  },
+  {
+   "platform": "小红书",
+   "code": 1211,
+   "k": 15,
+   "file": "~/Pictures/发布/20261201-夜鹿表情包第2弹/小红书/10-搬砖中.png",
+   "sha256": "93ae6d07e15d95cd1f4e31d270ff2d76d45b2bbd9485e22c10ddfb5287cfc5cb",
+   "clean": "output/pixel-emoji2-20261126/待验收-鹿118/发帖原图/10-搬砖中.png",
+   "clean_sha256": "2afb394d5a5b5dcadd32710dd062358107f28c296f9411c394c70abd3bbc0019",
+   "src_1x": "output/pixel-emoji2-20261126/待验收-鹿118/发帖原图/10-搬砖中-1x.png",
+   "src_1x_sha256": "6eedb86e505b4391a8cc172d5c44539bc48752185ed1fe962ccd8b397fcd33e9"
+  },
+  {
+   "platform": "抖音",
+   "code": 1212,
+   "k": 15,
+   "file": "~/Pictures/发布/20261201-夜鹿表情包第2弹/抖音/10-搬砖中.png",
+   "sha256": "97d48b7c5b167b1ee1af37b17f59e42f928b04ec9caff15227aef8d2d636fc1f",
+   "clean": "output/pixel-emoji2-20261126/待验收-鹿118/发帖原图/10-搬砖中.png",
+   "clean_sha256": "2afb394d5a5b5dcadd32710dd062358107f28c296f9411c394c70abd3bbc0019",
+   "src_1x": "output/pixel-emoji2-20261126/待验收-鹿118/发帖原图/10-搬砖中-1x.png",
+   "src_1x_sha256": "6eedb86e505b4391a8cc172d5c44539bc48752185ed1fe962ccd8b397fcd33e9"
+  },
+  {
+   "platform": "小红书",
+   "code": 1211,
+   "k": 15,
+   "file": "~/Pictures/发布/20261201-夜鹿表情包第2弹/小红书/11-无语.png",
+   "sha256": "955ad7b96e3c6561a58839123061b75262e8742d3563d0092807c0fcc36bfaef",
+   "clean": "output/pixel-emoji2-20261126/待验收-鹿118/发帖原图/11-无语.png",
+   "clean_sha256": "72e934b4432798e727da1b4e50a8ecd752975534c5608ccd37d5227559500c48",
+   "src_1x": "output/pixel-emoji2-20261126/待验收-鹿118/发帖原图/11-无语-1x.png",
+   "src_1x_sha256": "6e1c726a35d22b4abf8b92205390cc699081b007be78627b16fe39b6f3cea1fa"
+  },
+  {
+   "platform": "抖音",
+   "code": 1212,
+   "k": 15,
+   "file": "~/Pictures/发布/20261201-夜鹿表情包第2弹/抖音/11-无语.png",
+   "sha256": "177ef59a53d5ce8eb99f67a018f953f31a0019faaaf123c4df5ab5b28e27cb20",
+   "clean": "output/pixel-emoji2-20261126/待验收-鹿118/发帖原图/11-无语.png",
+   "clean_sha256": "72e934b4432798e727da1b4e50a8ecd752975534c5608ccd37d5227559500c48",
+   "src_1x": "output/pixel-emoji2-20261126/待验收-鹿118/发帖原图/11-无语-1x.png",
+   "src_1x_sha256": "6e1c726a35d22b4abf8b92205390cc699081b007be78627b16fe39b6f3cea1fa"
+  },
+  {
+   "platform": "小红书",
+   "code": 1211,
+   "k": 15,
+   "file": "~/Pictures/发布/20261201-夜鹿表情包第2弹/小红书/12-燃起来.png",
+   "sha256": "96a4fe3020bb8db0fbb29d90f91c0ee8881d7849fb2b05742fe97daded8154f7",
+   "clean": "output/pixel-emoji2-20261126/待验收-鹿118/发帖原图/12-燃起来.png",
+   "clean_sha256": "75c6fc6a1e9cbf864033667b6abfcce7ad9046c572992e2d2768014e232ef707",
+   "src_1x": "output/pixel-emoji2-20261126/待验收-鹿118/发帖原图/12-燃起来-1x.png",
+   "src_1x_sha256": "ec655526c5175c8b000a9f680e8468cf3e7cb8932fcb34f9b715fc1b7ce1fc84"
+  },
+  {
+   "platform": "抖音",
+   "code": 1212,
+   "k": 15,
+   "file": "~/Pictures/发布/20261201-夜鹿表情包第2弹/抖音/12-燃起来.png",
+   "sha256": "2f29900ce814944391e6f0c7c71d6252105e69eb6bcfecaa580276168ad5b916",
+   "clean": "output/pixel-emoji2-20261126/待验收-鹿118/发帖原图/12-燃起来.png",
+   "clean_sha256": "75c6fc6a1e9cbf864033667b6abfcce7ad9046c572992e2d2768014e232ef707",
+   "src_1x": "output/pixel-emoji2-20261126/待验收-鹿118/发帖原图/12-燃起来-1x.png",
+   "src_1x_sha256": "ec655526c5175c8b000a9f680e8468cf3e7cb8932fcb34f9b715fc1b7ce1fc84"
+  }
+ ]
+}
