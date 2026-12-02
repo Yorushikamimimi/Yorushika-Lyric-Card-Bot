@@ -9,12 +9,18 @@ const path = await import("node:path");
 const raw = (await fs.readFile(captionFile, "utf8")).split("——")[0];
 const lines = raw.split("\n");
 const pick = (re) => (lines.find((l) => re.test(l)) || "").replace(re, "").trim();
-const title = (plat === "dy" && pick(/^抖音标题[^：]*：/)) || pick(/^标题：/);
+const title = (plat === "dy" && pick(/^抖音标题[^：]*：/)) || (plat === "xhs" && pick(/^小红书标题[^：]*：/)) || pick(/^标题：/);
 const tagLine = lines.find((l) => /^#\S/.test(l.trim())) || "";
-const topics = tagLine.trim().split(/\s+/).map((t) => t.replace(/^#/, "")).filter(Boolean);
-const body = lines.filter((l) => !/^(抖音)?标题/.test(l) && l !== tagLine).join("\n").trim();
+const allTopics = tagLine.trim().split(/\s+/).map((t) => t.replace(/^#/, "")).filter(Boolean);
+// 抖音最多 5 个话题（第 6 个起只剩纯文字，12-02 实测）
+const topics = plat === "dy" ? allTopics.slice(0, 5) : allTopics;
+const droppedTopics = allTopics.slice(topics.length);
+const body = lines.filter((l) => !/^(抖音|小红书)?标题/.test(l) && l !== tagLine).join("\n").trim();
 if (!title) throw new Error("文案里没找到「标题：」");
 if (plat === "dy" && [...title].length > 20) throw new Error(`抖音标题超 20 字：${title}`);
+// 小红书标题限 20：全角算 1、半角算 0.5（12-02 实测「23 / 20」）
+const xhsLen = [...title].reduce((n, c) => n + (c.charCodeAt(0) < 0x100 ? 0.5 : 1), 0);
+if (plat === "xhs" && Math.ceil(xhsLen) > 20) throw new Error(`小红书标题超 20 字（约 ${Math.ceil(xhsLen)}）：${title}，请在文案里加「小红书标题：」行或改短`);
 const files = (await fs.readdir(folder)).filter((f) => /\.(png|jpe?g|webp)$/i.test(f)).sort().map((f) => path.join(folder, f));
 if (!files.length) throw new Error(`${folder} 里没有图片`);
 console.log({ plat, title, topics, files: files.map((f) => path.basename(f)), when: when || "不定时" });
@@ -37,6 +43,7 @@ const jsClick = (txt, exact = true) => page.evaluate(({ txt, exact }) => {
   if (el) el.click(); return !!el;
 }, { txt, exact });
 const warn = [];
+if (droppedTopics.length) warn.push(`抖音最多 5 个话题，没加：${droppedTopics.map((t) => "#" + t).join(" ")}`);
 
 // 1. 上传：单个 input[type=file]，一次传完，顺序照文件名
 await page.setInputFiles("input[type=file]", files);
@@ -62,15 +69,26 @@ if (plat === "dy") {
   }
 }
 
-// 3. AI 声明
+// 3. AI 声明（12-02 实测：抖音要点弹窗里的 radio 再点确定；小红书下拉框页面内 click 打不开，要按坐标真点）
 if (plat === "dy") {
-  const ok = await page.evaluate(() => { const el = document.querySelector("[class^=selectBox-]"); if (el) el.click(); return !!el; });
+  await page.evaluate(() => document.querySelector("[class^=selectBox-]")?.click());
+  await page.waitForTimeout(1500);
+  await page.evaluate(() => {
+    const leaf = [...document.querySelectorAll("label")].find((l) => l.innerText.trim() === "内容由AI生成");
+    leaf?.querySelector("input[type=radio]")?.click();
+  });
+  await page.waitForTimeout(600);
+  await page.evaluate(() => { const b = [...document.querySelectorAll("button")].find((b) => b.innerText.trim() === "确定" && b.getBoundingClientRect().width > 0 && !b.disabled); b?.click(); });
   await page.waitForTimeout(1200);
-  if (!(ok && (await jsClick("内容由AI生成")) && (await page.waitForTimeout(500), await jsClick("确定")))) warn.push("抖音自主声明没选上，请本人选「内容由AI生成」");
+  const v = await page.evaluate(() => document.querySelector("[class^=selectBox-]")?.innerText.trim());
+  if (v !== "内容由AI生成") warn.push(`抖音自主声明没选上（现在是「${v}」），请本人选「内容由AI生成」`);
 } else {
-  await jsClick("内容设置", false); await page.waitForTimeout(800);
-  await jsClick("添加内容类型声明"); await page.waitForTimeout(800);
-  if (!(await jsClick("笔记含AI合成内容"))) warn.push("小红书 AI 声明没选上，请本人在内容设置里选「笔记含AI合成内容」");
+  const r = await page.evaluate(() => { const el = document.querySelector(".declaration-control .d-select"); if (!el) return null; el.scrollIntoView({ block: "center" }); return true; });
+  await page.waitForTimeout(600);
+  const box = r && await page.evaluate(() => { const b = document.querySelector(".declaration-control .d-select").getBoundingClientRect(); return { x: b.x + b.width / 2, y: b.y + b.height / 2 }; });
+  if (box) { await page.mouse.click(box.x, box.y, { label: "打开小红书内容类型声明" }); await page.waitForTimeout(1200); await jsClick("笔记含AI合成内容"); await page.waitForTimeout(800); }
+  const v = await page.evaluate(() => document.querySelector(".declaration-control")?.innerText.trim());
+  if (v !== "笔记含AI合成内容") warn.push(`小红书 AI 声明没选上（现在是「${v}」），请本人在内容设置里选「笔记含AI合成内容」`);
 }
 await page.waitForTimeout(800);
 
@@ -93,6 +111,16 @@ if (when) {
   if (filled) { await page.keyboard.press("Enter"); await page.waitForTimeout(800); }
   else warn.push(`定时没填上，请本人在页面选「定时发布」${when}`);
 }
+
+if (plat === "dy") warn.push("配乐脚本不选：请本人点「选择音乐」挑 ヨルシカ 曲");
+// 核图数、标题、话题
+const chk = await page.evaluate((plat) => plat === "dy"
+  ? { imgs: +(document.body.innerText.match(/已添加(\d+)张图片/) || [])[1], title: document.querySelector('input[placeholder="添加作品标题"]')?.value, topics: document.querySelector("[contenteditable=true]")?.querySelectorAll("[data-mention]").length }
+  : { imgs: +(document.body.innerText.match(/图片编辑\s*(\d+)\/\d+/) || [])[1], title: document.querySelector('input[placeholder="填写标题会有更多赞哦"]')?.value }, plat);
+if (chk.imgs !== files.length) warn.push(`图数不对：页面 ${chk.imgs}／文件夹 ${files.length}`);
+if (chk.title !== title) warn.push(`标题没填对：页面「${chk.title}」`);
+if (plat === "dy" && chk.topics !== topics.length) warn.push(`话题只变蓝 ${chk.topics}／${topics.length} 个，请核`);
+console.log({ check: chk });
 
 // 5. 截图，停在发布页，不点发布
 const shot = path.join(path.dirname(folder), `代填-${plat}.png`);
