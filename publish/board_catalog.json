@@ -4986,6 +4986,7 @@
     },
     {
       "id": "anim2-01",
+      "ledger_match": "anim2-01",
       "direction": "seasons-anim2",
       "batch": "四季小景动图第二版",
       "title": "春日樱堤 · 全部动（全景，另有中近景／特写）",
@@ -5008,6 +5009,7 @@
     },
     {
       "id": "anim2-02",
+      "ledger_match": "anim2-02",
       "direction": "seasons-anim2",
       "batch": "四季小景动图第二版",
       "title": "夏日小站 · 全部动（另有部分动）",
@@ -5027,6 +5029,7 @@
     },
     {
       "id": "anim2-03",
+      "ledger_match": "anim2-03",
       "direction": "seasons-anim2",
       "batch": "四季小景动图第二版",
       "title": "夏夜河堤烟火 · 全部动（另有部分动）",
@@ -5046,6 +5049,7 @@
     },
     {
       "id": "anim2-04",
+      "ledger_match": "anim2-04",
       "direction": "seasons-anim2",
       "batch": "四季小景动图第二版",
       "title": "雨后小镇街角 · 全部动（另有部分动）",
@@ -5065,6 +5069,7 @@
     },
     {
       "id": "anim2-05",
+      "ledger_match": "anim2-05",
       "direction": "seasons-anim2",
       "batch": "四季小景动图第二版",
       "title": "黄昏防波堤 · 全部动（另有部分动）",
@@ -5084,6 +5089,7 @@
     },
     {
       "id": "anim2-06",
+      "ledger_match": "anim2-06",
       "direction": "seasons-anim2",
       "batch": "四季小景动图第二版",
       "title": "秋日稻田小路 · 全部动（另有部分动）",
@@ -5103,6 +5109,7 @@
     },
     {
       "id": "anim2-07",
+      "ledger_match": "anim2-07",
       "direction": "seasons-anim2",
       "batch": "四季小景动图第二版",
       "title": "冬夜便利店门口 · 全部动（另有部分动）",
