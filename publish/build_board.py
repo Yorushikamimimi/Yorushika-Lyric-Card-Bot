@@ -586,6 +586,9 @@ def build_board(
                 it["media"] = new_media
             elif "alt_media" in cov and isinstance(cov["alt_media"], list):
                 it["alt_media"] = [str(x) for x in cov["alt_media"] if x]
+            # 收藏池（fav-）等非 items 条目也能在 overrides 里挂 ledger_match 连台账（12-04）
+            if cov.get("ledger_match"):
+                it["platforms"] = build_platforms(str(cov["ledger_match"]), ledger_by_work)
 
         ov = overrides.get(it["id"])
         if not isinstance(ov, dict):
