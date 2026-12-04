@@ -89,6 +89,13 @@ await task.finish({ keep });
     for (const o of os.filter((o) => o.match)) console.log(`  按日期配对：后台「${o.title}」→ 台账「${o.ledger_title}」`);
   }
 }
+// 三天／七天快照：满 3 天、满 7 天（各宽限 2 天）那次读数写进台账 d3_*／d7_*，已有值不覆盖，见 ledger_snap.mjs
+{
+  const { fillSnapshots } = await import(`${HERE}/ledger_snap.mjs`);
+  const d = new Date(), today = `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, "0")}-${String(d.getDate()).padStart(2, "0")}`;
+  const log = await fillSnapshots(`${HERE}/../ledger.csv`, out, today);
+  console.log(log.length ? `快照：\n  ${log.join("\n  ")}` : "快照：今天没有满 3／7 天要写的帖");
+}
 const cols = ["platform", "date", "time", "title", "ledger_title", "views", "likes", "saves", "comments", "shares"];
 const csv = [cols.join(","), ...out.map((r) => cols.map((c) => `"${String(r[c] ?? "").replace(/"/g, '""')}"`).join(","))].join("\n") + "\n";
 if (ARGS[0]) { const fs = await import("node:fs/promises"); await fs.writeFile(ARGS[0], csv); console.log(`已写 ${ARGS[0]}`); }
