@@ -1,0 +1,504 @@
+{
+  "_说明": "每天发什么的排期表（出卡方维护数据，控制台只读展示；改排期先改这里）。status：草案／已定／已发；ref 指向看板帖号（post）、卡号（cards，对素材馆和看板）或看板方向（direction）。来源：publish/排期草案-20261205.md。",
+  "updated": "2026-12-05",
+  "rules": {
+    "perWeek": "3-4",
+    "perDay": 1,
+    "xNotCounted": true
+  },
+  "days": [
+    {
+      "date": "2026-12-06",
+      "kind": "image",
+      "title": "动-1（会动 Live 8 张）",
+      "ref": {
+        "post": "动-1"
+      },
+      "status": "已定",
+      "note": "发布方已排",
+      "review": ""
+    },
+    {
+      "date": "2026-12-09",
+      "kind": "image",
+      "title": "员-1（成员线 7 张）",
+      "ref": {
+        "post": "员-1"
+      },
+      "status": "已定",
+      "note": "发布方已排",
+      "review": ""
+    },
+    {
+      "date": "2026-12-11",
+      "kind": "image",
+      "title": "箱动-1（箱庭动图 5 张）",
+      "ref": {
+        "post": "箱动-1"
+      },
+      "status": "已定",
+      "note": "发布方已排；当天看 3 帖 7 天数据",
+      "review": ""
+    },
+    {
+      "date": "2026-12-13",
+      "kind": "image",
+      "title": "箱静-2（箱庭静图 6 张）",
+      "ref": {
+        "post": "箱静-2"
+      },
+      "status": "草案",
+      "note": "",
+      "review": ""
+    },
+    {
+      "date": "2026-12-15",
+      "kind": "image",
+      "title": "会-2（假 RPG 9 张）",
+      "ref": {
+        "post": "会-2"
+      },
+      "status": "草案",
+      "note": "",
+      "review": ""
+    },
+    {
+      "date": "2026-12-17",
+      "kind": "image",
+      "title": "圣诞帽头像＋圣诞表情包＋圣诞树动图（鹿148、155、154）",
+      "ref": {
+        "cards": [
+          "鹿148"
+        ]
+      },
+      "status": "草案",
+      "note": "圣诞前 8 天；张数太多就拆成两帖，由发布方定",
+      "review": ""
+    },
+    {
+      "date": "2026-12-19",
+      "kind": "short",
+      "title": "鹿150 圣诞正式片「等抽选」",
+      "ref": {
+        "cards": [
+          "鹿150"
+        ]
+      },
+      "status": "草案",
+      "note": "你说过发之前再细修，12-17 前看",
+      "review": "发前本人复看"
+    },
+    {
+      "date": "2026-12-20",
+      "kind": "image",
+      "title": "动-2（会动 Live 7 张）",
+      "ref": {
+        "post": "动-2"
+      },
+      "status": "草案",
+      "note": "",
+      "review": ""
+    },
+    {
+      "date": "2026-12-22",
+      "kind": "short",
+      "title": "鹿211 雪人长着她的脸",
+      "ref": {
+        "cards": [
+          "鹿211"
+        ]
+      },
+      "status": "草案",
+      "note": "",
+      "review": "发前本人复看"
+    },
+    {
+      "date": "2026-12-23",
+      "kind": "image",
+      "title": "CDJ 帖 1：倒计时 3 天",
+      "ref": {
+        "cards": [
+          "鹿91"
+        ],
+        "post": "CDJ-1"
+      },
+      "status": "已定",
+      "note": "已定",
+      "review": ""
+    },
+    {
+      "date": "2026-12-26",
+      "kind": "image",
+      "title": "CDJ 帖 2：开场前灯海动图",
+      "ref": {
+        "cards": [
+          "鹿91"
+        ],
+        "post": "CDJ-2"
+      },
+      "status": "已定",
+      "note": "已定",
+      "review": ""
+    },
+    {
+      "date": "2026-12-27",
+      "kind": "image",
+      "title": "CDJ 帖 3：官方歌单卡（或散场冬夜）",
+      "ref": {
+        "cards": [
+          "鹿91"
+        ],
+        "post": "CDJ-3"
+      },
+      "status": "已定",
+      "note": "已定",
+      "review": ""
+    },
+    {
+      "date": "2026-12-28",
+      "kind": "short",
+      "title": "鹿214 suis 2026 年度报告",
+      "ref": {
+        "cards": [
+          "鹿214"
+        ]
+      },
+      "status": "草案",
+      "note": "",
+      "review": "发前本人复看"
+    },
+    {
+      "date": "2026-12-30",
+      "kind": "image",
+      "title": "员-2（成员线 6 张）",
+      "ref": {
+        "post": "员-2"
+      },
+      "status": "草案",
+      "note": "",
+      "review": ""
+    },
+    {
+      "date": "2026-12-31",
+      "kind": "short",
+      "title": "鹿169 元旦翻牌翻过头",
+      "ref": {
+        "cards": [
+          "鹿169"
+        ]
+      },
+      "status": "草案",
+      "note": "",
+      "review": "发前本人复看"
+    },
+    {
+      "date": "2027-01-01",
+      "kind": "short",
+      "title": "鹿172 元旦零点合照",
+      "ref": {
+        "cards": [
+          "鹿172"
+        ]
+      },
+      "status": "草案",
+      "note": "",
+      "review": "发前本人复看"
+    },
+    {
+      "date": "2027-01-05",
+      "kind": "image",
+      "title": "会-3（假 RPG 9 张）",
+      "ref": {
+        "post": "会-3"
+      },
+      "status": "草案",
+      "note": "",
+      "review": ""
+    },
+    {
+      "date": "2027-01-07",
+      "kind": "short",
+      "title": "鹿212 五场巡演长卷",
+      "ref": {
+        "cards": [
+          "鹿212"
+        ]
+      },
+      "status": "草案",
+      "note": "",
+      "review": "发前本人复看"
+    },
+    {
+      "date": "2027-01-09",
+      "kind": "image",
+      "title": "箱动-2（箱庭动图 6 张）",
+      "ref": {
+        "post": "箱动-2"
+      },
+      "status": "草案",
+      "note": "",
+      "review": ""
+    },
+    {
+      "date": "2027-01-12",
+      "kind": "image",
+      "title": "四季小景动图第二版 7 张",
+      "ref": {
+        "direction": "seasons-anim2"
+      },
+      "status": "草案",
+      "note": "冬夜便利店当封面",
+      "review": ""
+    },
+    {
+      "date": "2027-01-14",
+      "kind": "short",
+      "title": "鹿178 踩空漫画版",
+      "ref": {
+        "cards": [
+          "鹿178"
+        ]
+      },
+      "status": "草案",
+      "note": "",
+      "review": "发前本人复看"
+    },
+    {
+      "date": "2027-01-16",
+      "kind": "image",
+      "title": "会-4（假 RPG 9 张）",
+      "ref": {
+        "post": "会-4"
+      },
+      "status": "草案",
+      "note": "",
+      "review": ""
+    },
+    {
+      "date": "2027-01-19",
+      "kind": "image",
+      "title": "塔罗（上）",
+      "ref": {
+        "direction": "pixel-tarot"
+      },
+      "status": "草案",
+      "note": "23 张拆两帖，怎么拆由发布方出草案",
+      "review": ""
+    },
+    {
+      "date": "2027-01-21",
+      "kind": "short",
+      "title": "鹿171 suis 设置菜单",
+      "ref": {
+        "cards": [
+          "鹿171"
+        ]
+      },
+      "status": "草案",
+      "note": "",
+      "review": "发前本人复看"
+    },
+    {
+      "date": "2027-01-23",
+      "kind": "image",
+      "title": "suis 像素头像 15 张",
+      "ref": {
+        "direction": "suis-avatars"
+      },
+      "status": "草案",
+      "note": "发帖夹 11-24 已备",
+      "review": ""
+    },
+    {
+      "date": "2027-01-26",
+      "kind": "image",
+      "title": "塔罗（下）",
+      "ref": {
+        "direction": "pixel-tarot"
+      },
+      "status": "草案",
+      "note": "",
+      "review": ""
+    },
+    {
+      "date": "2027-01-28",
+      "kind": "short",
+      "title": "鹿203 抽卡十连",
+      "ref": {
+        "cards": [
+          "鹿203"
+        ]
+      },
+      "status": "草案",
+      "note": "",
+      "review": "发前本人复看"
+    },
+    {
+      "date": "2027-01-30",
+      "kind": "short",
+      "title": "鹿184 毛线羊（羊年）",
+      "ref": {
+        "cards": [
+          "鹿184"
+        ]
+      },
+      "status": "草案",
+      "note": "春节前 7 天",
+      "review": "发前本人复看"
+    },
+    {
+      "date": "2027-02-02",
+      "kind": "image",
+      "title": "假 RPG 剩 6 张",
+      "ref": {
+        "post": "假RPG待定"
+      },
+      "status": "草案",
+      "note": "12-11 看完数据再定发不发",
+      "review": ""
+    },
+    {
+      "date": "2027-02-03",
+      "kind": "short",
+      "title": "鹿205 越蹲越低变小猫",
+      "ref": {
+        "cards": [
+          "鹿205"
+        ]
+      },
+      "status": "草案",
+      "note": "",
+      "review": "发前本人复看"
+    },
+    {
+      "date": "2027-02-05",
+      "kind": "short",
+      "title": "鹿177 春节抽签",
+      "ref": {
+        "cards": [
+          "鹿177"
+        ]
+      },
+      "status": "草案",
+      "note": "除夕",
+      "review": "发前本人复看"
+    },
+    {
+      "date": "2027-02-08",
+      "kind": "short",
+      "title": "鹿179 情人节奶茶",
+      "ref": {
+        "cards": [
+          "鹿179"
+        ]
+      },
+      "status": "草案",
+      "note": "情人节前 6 天",
+      "review": "发前本人复看"
+    },
+    {
+      "date": "2027-02-10",
+      "kind": "short",
+      "title": "鹿186 成就解锁",
+      "ref": {
+        "cards": [
+          "鹿186"
+        ]
+      },
+      "status": "草案",
+      "note": "",
+      "review": "发前本人复看"
+    },
+    {
+      "date": "2027-02-12",
+      "kind": "short",
+      "title": "鹿192 卡皮巴拉学样",
+      "ref": {
+        "cards": [
+          "鹿192"
+        ]
+      },
+      "status": "草案",
+      "note": "",
+      "review": "发前本人复看"
+    },
+    {
+      "date": "2027-02-16",
+      "kind": "short",
+      "title": "鹿185 天气预报",
+      "ref": {
+        "cards": [
+          "鹿185"
+        ]
+      },
+      "status": "草案",
+      "note": "",
+      "review": "发前本人复看"
+    },
+    {
+      "date": "2027-02-18",
+      "kind": "short",
+      "title": "鹿191 续关倒数",
+      "ref": {
+        "cards": [
+          "鹿191"
+        ]
+      },
+      "status": "草案",
+      "note": "",
+      "review": "发前本人复看"
+    },
+    {
+      "date": "2027-02-20",
+      "kind": "short",
+      "title": "鹿204 开演前五步",
+      "ref": {
+        "cards": [
+          "鹿204"
+        ]
+      },
+      "status": "草案",
+      "note": "",
+      "review": "发前本人复看"
+    },
+    {
+      "date": "2027-02-23",
+      "kind": "short",
+      "title": "鹿207 跨框接伞",
+      "ref": {
+        "cards": [
+          "鹿207"
+        ]
+      },
+      "status": "草案",
+      "note": "",
+      "review": "发前本人复看"
+    },
+    {
+      "date": "2027-02-26",
+      "kind": "short",
+      "title": "鹿215 一封信",
+      "ref": {
+        "cards": [
+          "鹿215"
+        ]
+      },
+      "status": "草案",
+      "note": "『二人称』小说一周年",
+      "review": "发前本人复看"
+    },
+    {
+      "date": "2027-02-28",
+      "kind": "short",
+      "title": "鹿190 四格猫占麦",
+      "ref": {
+        "cards": [
+          "鹿190"
+        ]
+      },
+      "status": "草案",
+      "note": "",
+      "review": "发前本人复看"
+    }
+  ]
+}
