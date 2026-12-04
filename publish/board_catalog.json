@@ -195,8 +195,8 @@
       "id": "mg-shorts",
       "group": "active",
       "name": "MG 竖屏短片（suis 小剧场）",
-      "tagline": "10–20 秒竖屏短片：节日贺卡、魔性日常、小动物、氛围循环、歌名梗，共 37 支；点开看成片。",
-      "cover": "mg-20261130/_board封面/l214.png",
+      "tagline": "10–20 秒竖屏短片：节日贺卡、魔性日常、小动物、氛围循环、歌名梗，共 38 支；点开看成片。",
+      "cover": "mg-20261130/_board封面/l215.png",
       "cards_hint": "鹿141–鹿207 · H05／H06 · 片库页 mg-20261130/片库.html"
     },
     {
@@ -3598,6 +3598,26 @@
       "versions": 7,
       "disposition": "备选留存",
       "note": "已写入 VISUAL_GUIDE 第9节"
+    },
+    {
+      "id": "mg-l215",
+      "direction": "mg-shorts",
+      "batch": "节日贺卡",
+      "title": "鹿215 · 一封信：写好折成纸飞机寄出去，绕一圈寄回给自己",
+      "live": "",
+      "song": "",
+      "tc": null,
+      "card": "鹿215",
+      "media": "mg-20261130/_board封面/l215.png",
+      "alt_media": [
+        "mg-20261130/待验收-鹿215-第2版/鹿215-一封信-第2版.mp4",
+        "mg-20261130/待验收-鹿215-第2版/鹿215-每秒图.png",
+        "mg-20261130/待验收-鹿215-第2版/鹿215-道具特写.png"
+      ],
+      "versions": 2,
+      "disposition": "待排发",
+      "disposition_reason": "",
+      "note": "MG 片库「节日贺卡」，共 2 版，看板只收最新版；全部版本见 mg-20261130/片库.html"
     },
     {
       "id": "mg-l214",
