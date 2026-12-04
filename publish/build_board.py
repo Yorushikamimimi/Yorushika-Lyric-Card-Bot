@@ -473,6 +473,25 @@ def check_safe_media(rel: str, label: str) -> None:
         raise FileNotFoundError(f"[{label}] 媒体文件不存在: {p}")
 
 
+def derive_group(d: dict, counts: dict, group_ids: set[str]) -> tuple[str, str]:
+    """方向分栏默认按状态推导；catalog 里写了 group 视为特意钉栏，必须同时写 group_reason。
+
+    推导：有在制或收藏待排 → active；否则有可发 → ready；都没有 → archive。
+    """
+    pinned = d.get("group")
+    if pinned:
+        if pinned not in group_ids:
+            raise ValueError(f"[{d['id']}] 未知 group: {pinned}")
+        if not str(d.get("group_reason") or "").strip():
+            raise ValueError(f"[{d['id']}] 钉栏 group={pinned} 必须写 group_reason")
+        return pinned, "pinned"
+    if counts["in_progress"] or counts["queued_fav"]:
+        return "active", "auto"
+    if counts["ready_to_publish"]:
+        return "ready", "auto"
+    return "archive", "auto"
+
+
 def build_board(
     catalog_path: Path = CATALOG_PATH,
     vault_dir: Path = DEFAULT_VAULT_CARDS,
@@ -667,11 +686,14 @@ def build_board(
             "dropped": sum(1 for it in ditems if it["disposition"] == "已淘汰·搁置"),
             "total_items": len(ditems),
         }
-        if d.get("group") != "drawer":
+        group, group_source = derive_group(d, counts, {g["id"] for g in groups})
+        if group != "drawer":
             for k in ("ready_to_publish", "in_progress", "queued_fav", "reserve", "leftover", "dropped", "total_items"):
                 totals[k] += counts[k]
 
         dout = dict(d)
+        dout["group"] = group
+        dout["group_source"] = group_source
         dout["counts"] = counts
         directions_out.append(dout)
 

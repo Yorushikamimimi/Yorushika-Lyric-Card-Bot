@@ -1,38 +1,37 @@
 {
   "schemaVersion": 1,
-  "_说明": "夜鹿二创方向与素材看板 · 唯一进 Git 的人工标记与目录映射表。改动 disposition / reason / note / overrides 后运行 `python3 publish/build_board.py` 即重建 output/publish-20261118/board/board.json。",
+  "_说明": "夜鹿二创方向与素材看板 · 唯一进 Git 的人工标记与目录映射表。改动 disposition / reason / note / overrides 后运行 `python3 publish/build_board.py` 即重建 output/publish-20261118/board/board.json。 方向分栏（groups）由 build_board.py 按状态推导：有在制／收藏待排→active，否则有可发→ready，都没有→archive；只有要特意放某栏时才在方向上写 group 并必填 group_reason。tagline 只写内容，不写张数和发没发（数字由看板算）。",
   "groups": [
     {
       "id": "active",
       "name": "正在扩充的方向",
-      "desc": "以 8765 收藏母池（64 项不重复精选）＋ 3 场箱庭动图为优先扩充队列，按鹿102–鹿118 排卡推进。",
+      "desc": "有在制或待做卡的方向（自动：有在制／收藏待排）。",
       "collapsedDefault": false
     },
     {
       "id": "ready",
       "name": "已齐活 · 待排发专题",
-      "desc": "单轮素材已画完且终核全过，随时可直接排分批次发帖或按节点释放。",
+      "desc": "素材已过、还有可发项的方向（自动：无在制且有待排发）。",
       "collapsedDefault": false
     },
     {
       "id": "archive",
       "name": "已收官 · 历史与搁置",
-      "desc": "已发收官的旧系列、141 项旧 Live＋像素边角料（不再单发对照帖）以及明确搁置/淘汰的试验线。",
+      "desc": "没有在制也没有可发项的方向：已发完、搁置或留存（自动）。",
       "collapsedDefault": false
     },
     {
       "id": "drawer",
       "name": "底层角色素材库",
-      "desc": "5 场 suis 迷你／特写／乐手库与 鹿99 n-buna 双套库，供所有创作线统一复用。",
+      "desc": "角色素材库，供所有创作线复用（钉栏）。",
       "collapsedDefault": false
     }
   ],
   "directions": [
     {
       "id": "iso-stage",
-      "group": "active",
       "name": "Live 舞台像素箱庭",
-      "tagline": "45° 等距立体微缩舞台＋6 人同台站位；已过 5 场静图＋2 场动图，再扩 6 场景＋3 场补动图。",
+      "tagline": "45° 等距立体微缩舞台＋6 人同台站位，静图与动图两版。",
       "cover": "pixel-iso-20261125/待验收-鹿92/鹿92-1-tsukineko2024-箱庭.png",
       "cards_hint": "已过 鹿90/92/93/95/96 · 拟排 鹿102–105",
       "planned_cards": [
@@ -44,9 +43,8 @@
     },
     {
       "id": "fake-rpg",
-      "group": "active",
       "name": "假 RPG 界面（会話／存档／状态／过场 CG）",
-      "tagline": "Live 实景＋权威小人融合复古 RPG UI；已齐 14 张，再扩 16 幕会話＋12 幕朗诵过场 CG。",
+      "tagline": "Live 实景＋权威小人融合复古 RPG UI：会話、存档、状态与朗诵过场 CG。",
       "cover": "pixel-rpg-talk-20261125/待验收-鹿83/鹿83-2-前世-会話.png",
       "cards_hint": "已过 鹿80/83/84/87/88 · 拟排 鹿112–117",
       "planned_cards": [
@@ -60,9 +58,8 @@
     },
     {
       "id": "member-stage",
-      "group": "active",
       "name": "成员线与舞台细节",
-      "tagline": "n-buna 独唱特写、乐器近景、乐队纵深同框与机关名场面；已过 3 张，启用 鹿99 双套库再扩 10 项。",
+      "tagline": "n-buna 独唱特写、乐器近景、乐队纵深同框与机关名场面，用 鹿99 双套库。",
       "cover": "pixel-451-20261125/待验收-鹿100/鹿100-1-nbuna451.png",
       "cards_hint": "已过 鹿97/98-2/98-3/100 · 拟排 鹿106–108",
       "planned_cards": [
@@ -73,9 +70,8 @@
     },
     {
       "id": "live-anim",
-      "group": "active",
       "name": "会动 Live 舞台（GIF／实况）",
-      "tagline": "三景深＋粒子灯光呼吸小循环 GIF／实况；已过 鹿70 3 张，先补齐月光 2022 与月猫 2024 空白再扩共 12 项。",
+      "tagline": "三景深＋粒子灯光呼吸小循环 GIF／实况。",
       "cover": "pixel-live-anim-20261123/out/01-盗作2025-彩纸爆开与屋台.gif",
       "cards_hint": "已过 鹿70（3张） · 拟排 鹿109–111",
       "planned_cards": [
@@ -86,9 +82,8 @@
     },
     {
       "id": "emoji-pack",
-      "group": "active",
       "name": "Q 版表情包（静／动）",
-      "tagline": "第 1 弹 v2 12 枚已发小红书/抖音；另存 4 枚旧版动图；拟借 Live 道具与 n-buna 元素扩第 2 弹 12 枚。",
+      "tagline": "像素表情包，借 Live 道具与 n-buna 元素。",
       "cover": "pixel-emoji-20261121/定稿v2/总览-有字.png",
       "cards_hint": "已发 鹿58 · 拟排 鹿118",
       "planned_cards": [
@@ -97,63 +92,57 @@
     },
     {
       "id": "pixel-tarot",
-      "group": "ready",
       "name": "夜鹿像素塔罗卡（23 张全套）",
-      "tagline": "144×216 B 尺寸，牌背＋22 张大阿卡纳与鹿81官网考据配曲全部齐活，暂留不打包、待定分组重出图。",
+      "tagline": "144×216 B 尺寸，牌背＋22 张大阿卡纳，按鹿81官网考据配曲。",
       "cover": "pixel-tarot-20261124/待验收-鹿86/鹿86-00-全套总览.png",
       "cards_hint": "已过 鹿75/76/77/78/81/85/86"
     },
     {
       "id": "japan-spots",
-      "group": "ready",
       "name": "日本景点四季（6 张）",
-      "tagline": "镰仓/雨晴/宫岛＋富士山/金阁寺/小樽运河四季巡礼，suis 特写库全正面出镜，6 张全过待排发。",
+      "tagline": "镰仓/雨晴/宫岛＋富士山/金阁寺/小樽运河四季巡礼，suis 特写库全正面出镜。",
       "cover": "pixel-spots-20261124/out2/03-宫岛大鸟居-落日.png",
       "cards_hint": "已过 鹿74 / 鹿79"
     },
     {
       "id": "suis-avatars",
-      "group": "ready",
       "name": "suis 像素头像（15 张）",
-      "tagline": "1:1 头像终审删去 A03 留 15 张，小红书／抖音发帖图（含 4×4 圆框封面与暗码）已导出待发。",
+      "tagline": "1:1 suis 像素头像，小红书／抖音发帖图含 4×4 圆框封面与暗码。",
       "cover": "pixel-avatars-20261123/发帖原图/00-总览.png",
       "cards_hint": "已过 鹿71 · 已入发帖夹"
     },
     {
       "id": "cdj-event",
-      "group": "ready",
       "name": "CDJ 26/27 应景帖（12 月节点发）",
-      "tagline": "方案一「重返 CDJ」3 帖样稿已过：12-23 倒计时、12-26 开场前动图、12-27 歌单卡（待换今年歌单）。",
+      "tagline": "方案一「重返 CDJ」三帖：12-23 倒计时、12-26 开场前动图、12-27 歌单卡（待换今年歌单）。",
       "cover": "pixel-cdj-20261125/待验收-鹿91/鹿91-1-倒计时.png",
       "cards_hint": "已过 鹿89 / 鹿91"
     },
     {
       "id": "costume-evo",
-      "group": "archive",
       "name": "suis 五场造型演变（鹿57）",
-      "tagline": "总览＋5 场细节图共 6 张 3:4，小红书／抖音已发并入账（可补重发 X/IG）。",
+      "tagline": "服装演变：总览＋5 场细节图，3:4。",
       "cover": "pixel-evolution-20261121/out-v6/01-总览.png",
       "cards_hint": "已发 鹿57"
     },
     {
       "id": "legacy-live-pixel",
       "group": "archive",
+      "group_reason": "旧对照帖已收官，剩下的可发项不再单发，只读留存",
       "name": "原 Live＋像素对照＆四季小景（旧 141＋鹿101）",
-      "tagline": "Live＋像素对照帖已收官；旧 141 项自动只读归入本区（含已发 35 项＋四季小景 14 项＋边角料/跳过项）；含 鹿101 X 新造型 15 张。",
+      "tagline": "Live＋像素对照帖与四季小景旧系列；旧 141 项自动只读归入本区，含 鹿101 X 新造型。",
       "cover": "zense2024-x-20261125/out/ao-春泥棒・红花树大屏与洋楼-X.png",
       "cards_hint": "manifest 141 项（只读）＋ 鹿101（X 15张）"
     },
     {
       "id": "shelved-live-photo",
-      "group": "archive",
       "name": "原 Live 实拍苹果实况（鹿72 · 搁置）",
-      "tagline": "HLG→SDR 带原声实况 4 张；重开时由本人自选片源场景，不让 Agent 挑。",
+      "tagline": "HLG→SDR 带原声实况；重开时由本人自选片源场景，不让 Agent 挑。",
       "cover": "live-photo-real-20261124/待验收/鹿72-01-盗作2025-盗作彩纸爆开.gif",
       "cards_hint": "搁置 鹿72"
     },
     {
       "id": "shelved-luanru",
-      "group": "archive",
       "name": "实拍 × 像素小人乱入（鹿73 · 搁置）",
       "tagline": "第 1 版小人占比太小、互动感弱，本人定放到最后再说。",
       "cover": "live-luanru-20261124/待验收/鹿73-01-盗作2025-盗作-彩纸爆开-竖.jpg",
@@ -161,23 +150,20 @@
     },
     {
       "id": "shelved-alt-emoji",
-      "group": "archive",
       "name": "彩铅软萌表情包（鹿69 · 留存）",
-      "tagline": "非像素贴纸风 4 张静＋动图，本人定先留着不发。",
+      "tagline": "非像素贴纸风静＋动图，本人定先留着不发。",
       "cover": "emoji-alt-20261123/待验收/00-总览-静态.png",
       "cards_hint": "搁置 鹿69"
     },
     {
       "id": "shelved-lyric-card",
-      "group": "archive",
       "name": "像素歌词卡小试（鹿59 · 留存）",
-      "tagline": "3 张试作，本人评价好看但像炒冷饭，暂不发。",
+      "tagline": "歌词卡试作，本人评价好看但像炒冷饭，暂不发。",
       "cover": "pixel-lyric-20261121/待验收/01-春泥棒.png",
       "cards_hint": "留存 鹿59"
     },
     {
       "id": "shelved-retired",
-      "group": "archive",
       "name": "已封口与否决试验（图鉴／奇幻RPG／同曲对照）",
       "tagline": "记录已明确不过关或封口的方向：夜鹿图鉴（鹿65）、旧版/奇幻 RPG（鹿66/67）、同曲多场对照。",
       "cover": "pixel-zukan-20261121/待验收/000-总览.png",
@@ -186,6 +172,7 @@
     {
       "id": "char-libs",
       "group": "drawer",
+      "group_reason": "角色素材库，不是发帖方向",
       "name": "底层角色素材库",
       "tagline": "各场 Live 权威角色资产：前世 2024（含 鹿82 松弛裙摆）、盗作 2025 v2、月猫 2024、月光 2022、前世 2021（含 鹿94 迷你）、n-buna 双套终版（鹿99）。",
       "cover": "publish-20261118/lib-nbuna-20261125/待验收-鹿99-7/鹿99-4-与suis同框对照.png",
@@ -193,33 +180,29 @@
     },
     {
       "id": "mg-shorts",
-      "group": "active",
       "name": "MG 竖屏短片（suis 小剧场）",
-      "tagline": "10–20 秒竖屏短片：节日贺卡、魔性日常、小动物、氛围循环、歌名梗，共 38 支；点开看成片。",
+      "tagline": "10–20 秒竖屏短片：节日贺卡、魔性日常、小动物、氛围循环、歌名梗；点开看成片。",
       "cover": "mg-20261130/_board封面/l215.png",
       "cards_hint": "鹿141–鹿207 · H05／H06 · 片库页 mg-20261130/片库.html"
     },
     {
       "id": "xmas-kit",
-      "group": "ready",
       "name": "圣诞素材（戴帽头像＋表情包）",
-      "tagline": "15 张圣诞帽像素头像和 14 张圣诞表情包，12 月节点发。",
+      "tagline": "圣诞帽像素头像和圣诞表情包，12 月节点发。",
       "cover": "xmas-20261202/待验收-鹿148/鹿148-00-头像总览.png",
       "cards_hint": "已过 鹿148 / 鹿155"
     },
     {
       "id": "seasons-anim2",
-      "group": "ready",
       "name": "四季小景动图第二版（环境也动）",
-      "tagline": "7 个原创场景，背景、水面、樱花都会动，每场另有部分动版本。",
+      "tagline": "原创场景，背景、水面、樱花都会动，每场另有部分动版本。",
       "cover": "pixel-anim2-20261121/out/02-春日樱堤-全动-全景.gif",
       "cards_hint": "已过 鹿55 / 鹿56"
     },
     {
       "id": "mg-lab",
-      "group": "archive",
       "name": "MG 底料、样张与网页小玩具",
-      "tagline": "做片用的底料、定画风的样张、两个网页小玩具，共 18 张卡，留存备查。",
+      "tagline": "做片用的底料、定画风的样张、网页小玩具，留存备查。",
       "cover": "mg-20261130/待验收-H02/H02-01-待机.png",
       "cards_hint": "鹿126–鹿209 · H01／H02 · L01"
     }
@@ -2216,7 +2199,7 @@
       "media": "pixel-cdj-20261125/待验收-鹿91/鹿91-1-倒计时.png",
       "versions": 1,
       "disposition": "待排发",
-      "note": "12-23 前导出发帖图；无人物纯氛围"
+      "note": "【CDJ-1】12-23 前导出发帖图；无人物纯氛围"
     },
     {
       "id": "cdj-2",
@@ -2233,7 +2216,7 @@
       ],
       "versions": 1,
       "disposition": "待排发",
-      "note": "GIF + MP4，开场前夕发"
+      "note": "【CDJ-2】GIF + MP4，开场前夕发"
     },
     {
       "id": "cdj-3a",
@@ -2247,7 +2230,7 @@
       "media": "pixel-cdj-20261125/待验收-鹿91/鹿91-3a-歌单卡.png",
       "versions": 1,
       "disposition": "待排发",
-      "note": "12-26 晚查到官方歌单后只换文字层重新生成即可"
+      "note": "【CDJ-3】12-26 晚查到官方歌单后只换文字层重新生成即可"
     },
     {
       "id": "cdj-3b",
@@ -2261,7 +2244,7 @@
       "media": "pixel-cdj-20261125/待验收-鹿91/鹿91-3b-散场夜景.png",
       "versions": 1,
       "disposition": "备选留存",
-      "note": "如官方歌单未公开则改发本张"
+      "note": "【CDJ-3 备选】如官方歌单未公开则改发本张"
     },
     {
       "id": "evo-01",

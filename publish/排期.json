@@ -1,5 +1,5 @@
 {
-  "_说明": "每天发什么的排期表（出卡方维护数据，控制台只读展示；改排期先改这里）。status：草案／已定／已发；ref 指向看板帖号（post）、卡号（cards，对素材馆和看板）或看板方向（direction）。来源：publish/排期草案-20261205.md。",
+  "_说明": "每天发什么的排期表（出卡方维护数据，控制台只读展示；改排期先改这里）。status：草案／已定／已发；ref 指向看板帖号（post）、卡号（cards，对素材馆和看板）或看板方向（direction）。来源：publish/排期草案-20261205.md。 ref.items 是看板 item id，用于同一方向拆成多帖。",
   "updated": "2026-12-05",
   "rules": {
     "perWeek": "3-4",
@@ -68,7 +68,9 @@
       "title": "圣诞帽头像＋圣诞表情包＋圣诞树动图（鹿148、155、154）",
       "ref": {
         "cards": [
-          "鹿148"
+          "鹿148",
+          "鹿155",
+          "鹿154"
         ]
       },
       "status": "草案",
@@ -241,13 +243,15 @@
     },
     {
       "date": "2027-01-12",
-      "kind": "image",
-      "title": "四季小景动图第二版 7 张",
+      "kind": "short",
+      "title": "鹿206 天台一天",
       "ref": {
-        "direction": "seasons-anim2"
+        "cards": [
+          "鹿206"
+        ]
       },
       "status": "草案",
-      "note": "冬夜便利店当封面",
+      "note": "原排四季小景动图第二版，11-21 已发过，撤下换这条（从 3 月备用池提上来）",
       "review": ""
     },
     {
@@ -277,12 +281,27 @@
     {
       "date": "2027-01-19",
       "kind": "image",
-      "title": "塔罗（上）",
+      "title": "塔罗（上）：牌背＋0 愚者–10 命运之轮，12 张",
       "ref": {
-        "direction": "pixel-tarot"
+        "direction": "pixel-tarot",
+        "post": "塔-1",
+        "items": [
+          "tarot-00-back",
+          "tarot-00-fool",
+          "tarot-01-magician",
+          "tarot-02-priestess",
+          "tarot-03-empress",
+          "tarot-04-emperor",
+          "tarot-05-hierophant",
+          "tarot-06-lovers",
+          "tarot-07-chariot",
+          "tarot-08-strength",
+          "tarot-09-hermit",
+          "tarot-10-wheel"
+        ]
       },
       "status": "草案",
-      "note": "23 张拆两帖，怎么拆由发布方出草案",
+      "note": "默认按牌序拆，发布方可改",
       "review": ""
     },
     {
@@ -312,9 +331,23 @@
     {
       "date": "2027-01-26",
       "kind": "image",
-      "title": "塔罗（下）",
+      "title": "塔罗（下）：11 正义–21 世界，11 张",
       "ref": {
-        "direction": "pixel-tarot"
+        "direction": "pixel-tarot",
+        "post": "塔-2",
+        "items": [
+          "tarot-11-justice",
+          "tarot-12-hangedman",
+          "tarot-13-death",
+          "tarot-14-temperance",
+          "tarot-15-devil",
+          "tarot-16-tower",
+          "tarot-17-star",
+          "tarot-18-moon",
+          "tarot-19-sun",
+          "tarot-20-judgement",
+          "tarot-21-world"
+        ]
       },
       "status": "草案",
       "note": "",
