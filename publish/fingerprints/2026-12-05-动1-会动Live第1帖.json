@@ -1,0 +1,120 @@
+{
+ "post": "动-1：会动 Live 第 1 帖 8 张苹果实况（鹿70×3、鹿110-8、鹿111 9–12；01 花に亡霊满屏烟花当封面）",
+ "made": "2026-12-05",
+ "tool": "cp -p（原样复制，与源文件逐字节一致）",
+ "note": "实况不加暗码：改 JPG 像素会破坏和 MOV 的配对；两平台同一套；靠 sha256 与源文件对照",
+ "files": [
+  {
+   "platform": "小红书+抖音",
+   "code": null,
+   "file": "~/Pictures/发布/20261205-夜鹿会动Live第1帖/01-前世2024-花に亡霊-满屏烟花.JPG",
+   "sha256": "dceee3531a795842be964fa4cabb4a68fdc9360584579c299c5bfe9b9bf5f6c9",
+   "source": "output/pixel-live-anim-20261123/live/02-前世2024-花に亡霊满屏烟花.JPG"
+  },
+  {
+   "platform": "小红书+抖音",
+   "code": null,
+   "file": "~/Pictures/发布/20261205-夜鹿会动Live第1帖/01-前世2024-花に亡霊-满屏烟花.MOV",
+   "sha256": "d1d5b0e842efc7a4483be239572e74cf80e619dc110145e60f79292899b21133",
+   "source": "output/pixel-live-anim-20261123/live/02-前世2024-花に亡霊满屏烟花.MOV"
+  },
+  {
+   "platform": "小红书+抖音",
+   "code": null,
+   "file": "~/Pictures/发布/20261205-夜鹿会动Live第1帖/02-盗作2025-盗作-彩纸爆开与屋台.JPG",
+   "sha256": "265dc1c0aa8ee161574d3ffe509b5babc6ac070f504cd6337e121221711f2ffb",
+   "source": "output/pixel-live-anim-20261123/live/01-盗作2025-彩纸爆开与屋台.JPG"
+  },
+  {
+   "platform": "小红书+抖音",
+   "code": null,
+   "file": "~/Pictures/发布/20261205-夜鹿会动Live第1帖/02-盗作2025-盗作-彩纸爆开与屋台.MOV",
+   "sha256": "0eeaedf50f162b997c1709ce0ed91aebb752c667c980503b3588ad9a5706233a",
+   "source": "output/pixel-live-anim-20261123/live/01-盗作2025-彩纸爆开与屋台.MOV"
+  },
+  {
+   "platform": "小红书+抖音",
+   "code": null,
+   "file": "~/Pictures/发布/20261205-夜鹿会动Live第1帖/03-前世2024-ただ君に晴れ-蓝色激光矩阵.JPG",
+   "sha256": "3071dd378260c5d6786f9b6a51c1f92797b4d0597783834864c2bf7c2b739659",
+   "source": "output/pixel-live-anim3-20261126/待验收-鹿111/实况/鹿111-11-zense2024laser.JPG"
+  },
+  {
+   "platform": "小红书+抖音",
+   "code": null,
+   "file": "~/Pictures/发布/20261205-夜鹿会动Live第1帖/03-前世2024-ただ君に晴れ-蓝色激光矩阵.MOV",
+   "sha256": "c7eb402038b1b7a7f2a75c0f687ed040a34eb63345f03d91ffe08e13e514ce1c",
+   "source": "output/pixel-live-anim3-20261126/待验收-鹿111/实况/鹿111-11-zense2024laser.MOV"
+  },
+  {
+   "platform": "小红书+抖音",
+   "code": null,
+   "file": "~/Pictures/发布/20261205-夜鹿会动Live第1帖/04-盗作2025-風を食む-近处大红灯笼.JPG",
+   "sha256": "5ce9d363d7f8722f670b497f56f79adf9a01a58a718891d00c4aa7f2eaa5154a",
+   "source": "output/pixel-live-anim3-20261126/待验收-鹿111/实况/鹿111-9-tousaku2025lantern.JPG"
+  },
+  {
+   "platform": "小红书+抖音",
+   "code": null,
+   "file": "~/Pictures/发布/20261205-夜鹿会动Live第1帖/04-盗作2025-風を食む-近处大红灯笼.MOV",
+   "sha256": "c949265b3dae5d676ee88fb6862130024001f1d0c1a770af92fec7019884f766",
+   "source": "output/pixel-live-anim3-20261126/待验收-鹿111/实况/鹿111-9-tousaku2025lantern.MOV"
+  },
+  {
+   "platform": "小红书+抖音",
+   "code": null,
+   "file": "~/Pictures/发布/20261205-夜鹿会动Live第1帖/05-前世2024-春泥棒-红花树大屏与洋楼.JPG",
+   "sha256": "b2784ee15f579f1ab6346b36c029adccdc9530cbf7dcf8040f3ec39fb5fd9dfe",
+   "source": "output/pixel-live-anim-20261123/live/03-前世2024-春泥棒红花树大屏与洋楼.JPG"
+  },
+  {
+   "platform": "小红书+抖音",
+   "code": null,
+   "file": "~/Pictures/发布/20261205-夜鹿会动Live第1帖/05-前世2024-春泥棒-红花树大屏与洋楼.MOV",
+   "sha256": "49e0e546b9f9601f16cd40762c4cd32d0799f446055552fcd579a027a992f595",
+   "source": "output/pixel-live-anim-20261123/live/03-前世2024-春泥棒红花树大屏与洋楼.MOV"
+  },
+  {
+   "platform": "小红书+抖音",
+   "code": null,
+   "file": "~/Pictures/发布/20261205-夜鹿会动Live第1帖/06-盗作2025-盗作-蓝白激光白烟.JPG",
+   "sha256": "dd827abf4733326ea48be710fec127064541ae2fe7cb73a38a24c7bfa5e0dabf",
+   "source": "output/pixel-live-anim3-20261126/待验收-鹿110-3/实况/鹿110-8-tousaku2025laser.JPG"
+  },
+  {
+   "platform": "小红书+抖音",
+   "code": null,
+   "file": "~/Pictures/发布/20261205-夜鹿会动Live第1帖/06-盗作2025-盗作-蓝白激光白烟.MOV",
+   "sha256": "5e1738cc5add4e075937e99e7fc6592eabd556eb1e80b6f53b97a6c62a3b2542",
+   "source": "output/pixel-live-anim3-20261126/待验收-鹿110-3/实况/鹿110-8-tousaku2025laser.MOV"
+  },
+  {
+   "platform": "小红书+抖音",
+   "code": null,
+   "file": "~/Pictures/发布/20261205-夜鹿会动Live第1帖/07-前世2024-冬眠-秋林大屏与光柱.JPG",
+   "sha256": "37649f3d120907ff1616af34c4074d17328defd3bae780a0cd50477a82f4c8cd",
+   "source": "output/pixel-live-anim3-20261126/待验收-鹿111-2/实况/鹿111-12-zense2024autumn.JPG"
+  },
+  {
+   "platform": "小红书+抖音",
+   "code": null,
+   "file": "~/Pictures/发布/20261205-夜鹿会动Live第1帖/07-前世2024-冬眠-秋林大屏与光柱.MOV",
+   "sha256": "4cab9bf3a83b9efb0a7fe7b9eb86bfd407c5cd81b6542ed355f32b51f802b04f",
+   "source": "output/pixel-live-anim3-20261126/待验收-鹿111-2/实况/鹿111-12-zense2024autumn.MOV"
+  },
+  {
+   "platform": "小红书+抖音",
+   "code": null,
+   "file": "~/Pictures/发布/20261205-夜鹿会动Live第1帖/08-盗作2025-前世-红金烟花.JPG",
+   "sha256": "3ca3261d8d9296ff1d5daad5177bf13427409fa160e475166ee69e0b4b7ba416",
+   "source": "output/pixel-live-anim3-20261126/待验收-鹿111/实况/鹿111-10-tousaku2025hanabi.JPG"
+  },
+  {
+   "platform": "小红书+抖音",
+   "code": null,
+   "file": "~/Pictures/发布/20261205-夜鹿会动Live第1帖/08-盗作2025-前世-红金烟花.MOV",
+   "sha256": "05f5820d1480cd33f31a5fc20f8fd4ed8643de0af645c286e89505c7cca3997d",
+   "source": "output/pixel-live-anim3-20261126/待验收-鹿111/实况/鹿111-10-tousaku2025hanabi.MOV"
+  }
+ ]
+}
