@@ -2,7 +2,19 @@
   "schemaVersion": 1,
   "_说明": "夜灯素材馆报到单，按 Vault 50-Workflow/素材交付规范.md；清单由出卡方维护，控制台只读。",
   "sources": [
-    {"id": "mg", "name": "短片库", "source": "二创",
-     "root": "output/mg-20261130", "manifest": "output/mg-20261130/片库.json"}
+    {
+      "id": "mg",
+      "name": "短片库",
+      "source": "二创",
+      "root": "output/mg-20261130",
+      "manifest": "output/mg-20261130/片库.json"
+    },
+    {
+      "id": "aigen",
+      "name": "AI 生图",
+      "source": "二创",
+      "root": "output/mg-20261130",
+      "manifest": "output/mg-20261130/AI生图.json"
+    }
   ]
 }
