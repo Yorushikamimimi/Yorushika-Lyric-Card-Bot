@@ -2194,7 +2194,7 @@
       "id": "cdj-1",
       "direction": "cdj-event",
       "batch": "CDJ 26/27 节点 3 帖",
-      "title": "帖1 · 12-23 倒计时 3 天",
+      "title": "帖1 · 12-23 倒计时 3 天（合帖第 1 张）",
       "live": "CDJ 26/27",
       "song": "时隔三年重返 CDJ",
       "tc": "2026-12-23",
@@ -2202,16 +2202,44 @@
       "media": "pixel-cdj-20261125/待验收-鹿91/鹿91-1-倒计时.png",
       "versions": 1,
       "disposition": "待排发",
-      "note": "【CDJ-1】12-23 前导出发帖图；无人物纯氛围"
+      "note": "【CDJ-1】12-23 合帖第 1 张（顺序：倒计时→到场→随身物件→开场前，见鹿226-0）；无人物纯氛围"
+    },
+    {
+      "id": "cdj-1b",
+      "direction": "cdj-event",
+      "batch": "CDJ 26/27 节点 3 帖",
+      "title": "合帖第 2 张 · 到场（场馆外排队入场）",
+      "live": "CDJ 26/27",
+      "song": "到场",
+      "tc": "2026-12-23",
+      "card": "鹿226",
+      "media": "pixel-cdj-20261125/待验收-鹿226/鹿226-1-到场.png",
+      "versions": 1,
+      "disposition": "待排发",
+      "note": "【CDJ-1】鹿226 补图，本人 12-05 23:38 整卡过"
+    },
+    {
+      "id": "cdj-1c",
+      "direction": "cdj-event",
+      "batch": "CDJ 26/27 节点 3 帖",
+      "title": "合帖第 3 张 · 随身物件（12.26 票、手环、毛线帽等）",
+      "live": "CDJ 26/27",
+      "song": "随身物件",
+      "tc": "2026-12-23",
+      "card": "鹿226",
+      "media": "pixel-cdj-20261125/待验收-鹿226/鹿226-2-随身物件.png",
+      "versions": 1,
+      "disposition": "待排发",
+      "note": "【CDJ-1】鹿226 补图，本人 12-05 23:38 整卡过"
     },
     {
       "id": "cdj-2",
       "direction": "cdj-event",
       "batch": "CDJ 26/27 节点 3 帖",
-      "title": "帖2 · 12-26 17:45 开场前灯海动图",
+      "title": "帖2 · 开场前灯海动图（合帖第 4 张）",
       "live": "CDJ 26/27",
       "song": "EARTH STAGE",
-      "tc": "2026-12-26",
+      "tc": "2026-12-23",
       "card": "鹿91",
       "media": "pixel-cdj-20261125/待验收-鹿91/鹿91-2-开场前.gif",
       "alt_media": [
@@ -2219,7 +2247,7 @@
       ],
       "versions": 1,
       "disposition": "待排发",
-      "note": "【CDJ-2】GIF + MP4，开场前夕发"
+      "note": "【CDJ-1】12-05 本人定和帖1合发，12-23 合帖第 4 张；GIF + MP4"
     },
     {
       "id": "cdj-3a",
