@@ -74,6 +74,7 @@ X `x.com/compose/post`（11-28 第 4 帖 Claude 手动用 ego 整条跑通，暂
 - 发布键 `[role=dialog] [data-testid=tweetButton]`，成功弹「Your post was sent」。自回复：打开新帖页，回复框滚到可见后按坐标点击，贴【发完自己回复】段，点 `[data-testid=tweetButtonInline]`。
 - 发布、回复默认本人点；11-28 第 4 帖本人当轮授权 Claude 代点（试自动化，成功），11-29 第 5 帖同样当轮授权、整条跑通；以后每帖仍要本人当轮说。
 - ego 坑（11-29）：没有 `page.$`，查元素用 `page.evaluate`；旗子第一次 `mouse.click` 可能只出 tooltip，没弹框就再点一次；弹框里两个 `input[role=switch]`，按旁边文字找 Made with AI 那个点，再点 Done。新帖链接到主页取第一条非 Pinned 的 article。12-01 第 6 帖：截图别存进图片文件夹（只传 `.jpg`，否则代填截图会被一起上传）；发布键、回复键被透明遮罩挡住时用 `page.evaluate(() => el.click())`，点前核附件数。12-02 第 7 帖：网页开了双语翻译，按钮文字成「Done\n完成」，找按钮用开头匹配；刚发完主页可能还是旧帖，按正文关键词找新帖、找不到就重载。
+- 实况帖发 X（12-06 第 10 帖实测）：X 不认苹果实况，改发 GIF；一帖最多 4 张 GIF，超过就 4+3 串帖（主帖 4 张，自回复放剩下的，再回复场景清单）；GIF 要一张一张 `setInputFiles`，一次全选会一直转圈；回复框的上传要等 GIF 传完再点回复，不然点了不发（核主帖 `N Replies` 再判断，别重发）；主页和搜索刚发完常显示不出新帖，直接开主帖链接核。
 
 ## 账号
 
