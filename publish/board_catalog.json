@@ -6802,6 +6802,96 @@
       "versions": 3,
       "disposition": "待排发",
       "note": "鹿249 12-07 00:51 本人整卡过返修 2（12 枚真实夜鹿周边图标＋特写展台嵌对应场次像素 Live 与 suis）"
+    },
+    {
+      "id": "m12-all-00",
+      "direction": "seasons-anim2",
+      "batch": "十二月小景全年动图合集（鹿253）",
+      "title": "00 · 全年总览 3×4（12 个月同步 12 秒无缝，封面）",
+      "live": "原创十二月",
+      "song": "十二月小景动效",
+      "tc": "总览",
+      "card": "鹿253",
+      "media": "pixel-months-anim-20261206/鹿253/out/00-全年总览.gif",
+      "alt_media": [
+        "pixel-months-anim-20261206/鹿253/out/00-全年总览.mp4",
+        "pixel-months-anim-20261206/鹿253/out/00-全年总览-首帧.png"
+      ],
+      "versions": 2,
+      "disposition": "待排发",
+      "note": "鹿253 12-07 01:23 本人整卡过；带数字版，无数字版同目录加后缀「-无数字」；总览 GIF 仅 756×524 有轻微偏色，发帖优先用 2268×1572 MP4（1 页＝1 张图，轮播顺序 00→04）"
+    },
+    {
+      "id": "m12-all-01",
+      "direction": "seasons-anim2",
+      "batch": "十二月小景全年动图合集（鹿253）",
+      "title": "01 · 冬春页（1–3 月竖排，3:4）",
+      "live": "原创十二月",
+      "song": "十二月小景动效",
+      "tc": "1–3月",
+      "card": "鹿253",
+      "media": "pixel-months-anim-20261206/鹿253/out/01-冬春.gif",
+      "alt_media": [
+        "pixel-months-anim-20261206/鹿253/out/01-冬春.mp4",
+        "pixel-months-anim-20261206/鹿253/out/01-冬春-首帧.png"
+      ],
+      "versions": 2,
+      "disposition": "待排发",
+      "note": "鹿253 12-07 01:23 本人整卡过；带数字版，无数字版同目录加后缀「-无数字」（1 页＝1 张图，轮播顺序 00→04）"
+    },
+    {
+      "id": "m12-all-02",
+      "direction": "seasons-anim2",
+      "batch": "十二月小景全年动图合集（鹿253）",
+      "title": "02 · 春夏页（4–6 月竖排，3:4）",
+      "live": "原创十二月",
+      "song": "十二月小景动效",
+      "tc": "4–6月",
+      "card": "鹿253",
+      "media": "pixel-months-anim-20261206/鹿253/out/02-春夏.gif",
+      "alt_media": [
+        "pixel-months-anim-20261206/鹿253/out/02-春夏.mp4",
+        "pixel-months-anim-20261206/鹿253/out/02-春夏-首帧.png"
+      ],
+      "versions": 2,
+      "disposition": "待排发",
+      "note": "鹿253 12-07 01:23 本人整卡过；带数字版，无数字版同目录加后缀「-无数字」（1 页＝1 张图，轮播顺序 00→04）"
+    },
+    {
+      "id": "m12-all-03",
+      "direction": "seasons-anim2",
+      "batch": "十二月小景全年动图合集（鹿253）",
+      "title": "03 · 夏秋页（7–9 月竖排，3:4）",
+      "live": "原创十二月",
+      "song": "十二月小景动效",
+      "tc": "7–9月",
+      "card": "鹿253",
+      "media": "pixel-months-anim-20261206/鹿253/out/03-夏秋.gif",
+      "alt_media": [
+        "pixel-months-anim-20261206/鹿253/out/03-夏秋.mp4",
+        "pixel-months-anim-20261206/鹿253/out/03-夏秋-首帧.png"
+      ],
+      "versions": 2,
+      "disposition": "待排发",
+      "note": "鹿253 12-07 01:23 本人整卡过；带数字版，无数字版同目录加后缀「-无数字」（1 页＝1 张图，轮播顺序 00→04）"
+    },
+    {
+      "id": "m12-all-04",
+      "direction": "seasons-anim2",
+      "batch": "十二月小景全年动图合集（鹿253）",
+      "title": "04 · 秋冬页（10–12 月竖排，3:4）",
+      "live": "原创十二月",
+      "song": "十二月小景动效",
+      "tc": "10–12月",
+      "card": "鹿253",
+      "media": "pixel-months-anim-20261206/鹿253/out/04-秋冬.gif",
+      "alt_media": [
+        "pixel-months-anim-20261206/鹿253/out/04-秋冬.mp4",
+        "pixel-months-anim-20261206/鹿253/out/04-秋冬-首帧.png"
+      ],
+      "versions": 2,
+      "disposition": "待排发",
+      "note": "鹿253 12-07 01:23 本人整卡过；带数字版，无数字版同目录加后缀「-无数字」（1 页＝1 张图，轮播顺序 00→04）"
     }
   ],
   "overrides": {
