@@ -197,7 +197,7 @@
       "name": "四季小景动图第二版（环境也动）",
       "tagline": "原创场景，背景、水面、樱花都会动，每场另有部分动版本。",
       "cover": "pixel-anim2-20261121/out/02-春日樱堤-全动-全景.gif",
-      "cards_hint": "已过 鹿55 / 鹿56"
+      "cards_hint": "已过 鹿55 / 鹿56 / 鹿247（全年 12 个月动图齐活）"
     },
     {
       "id": "mg-lab",
@@ -216,7 +216,7 @@
     {
       "id": "seasons-months",
       "name": "十二月像素小景（2:1 静图）",
-      "tagline": "补齐 2/5/7/9/11 月 5 张新月小景，与旧 7 张拼成全年十二月成套（下一步考虑做动效版）。",
+      "tagline": "补齐 2/5/7/9/11 月 5 张新月小景，与旧 7 张拼成全年十二月成套（同源动效版见 seasons-anim2 鹿247）。",
       "cover": "pixel-months-20261206/鹿245/out/grid-12.png",
       "cards_hint": "已过 鹿245（配旧 7 张 鹿55/鹿56）"
     }
@@ -6213,6 +6213,111 @@
       "versions": 2,
       "disposition": "待排发",
       "note": "鹿244 返修 1 12-06 21:16 本人整卡过（1080×1440 硬边 ×4）"
+    },
+    {
+      "id": "m12-anim-00-preview",
+      "direction": "seasons-anim2",
+      "batch": "十二月小景补五月·动效版（鹿247）",
+      "title": "00-补五月动效关键帧总览（5×3，t=0/32/64）",
+      "live": "原创十二月",
+      "song": "十二月小景动效",
+      "tc": "总览 5/5",
+      "card": "鹿247",
+      "media": "pixel-months-anim-20261206/鹿247/out/preview-frames.png",
+      "alt_media": [],
+      "versions": 1,
+      "disposition": "待排发",
+      "note": "鹿247 12-06 22:21 本人整卡过：「没问题 这个系列可以多出 很好看」（与旧 7 张凑齐全年 12 个月动效）"
+    },
+    {
+      "id": "m12-anim-02",
+      "direction": "seasons-anim2",
+      "batch": "十二月小景补五月·动效版（鹿247）",
+      "title": "02 月 · 早梅薄冰 · 全部动（12 秒无缝）",
+      "live": "原创十二月",
+      "song": "十二月小景动效",
+      "tc": "02月",
+      "card": "鹿247",
+      "media": "pixel-months-anim-20261206/鹿247/out/02月-早梅薄冰.gif",
+      "alt_media": [
+        "pixel-months-anim-20261206/鹿247/out/02月-早梅薄冰.mp4",
+        "pixel-months-anim-20261206/鹿247/out/02月-早梅薄冰-首帧-1x.png"
+      ],
+      "versions": 1,
+      "disposition": "待排发",
+      "note": "鹿247 12-06 22:21 本人整卡过（96 帧 12s，1200×600 GIF＋1920×960 MP4）"
+    },
+    {
+      "id": "m12-anim-05",
+      "direction": "seasons-anim2",
+      "batch": "十二月小景补五月·动效版（鹿247）",
+      "title": "05 月 · 早苗水田鲤鱼旗 · 全部动（12 秒无缝）",
+      "live": "原创十二月",
+      "song": "十二月小景动效",
+      "tc": "05月",
+      "card": "鹿247",
+      "media": "pixel-months-anim-20261206/鹿247/out/05月-早苗水田鲤鱼旗.gif",
+      "alt_media": [
+        "pixel-months-anim-20261206/鹿247/out/05月-早苗水田鲤鱼旗.mp4",
+        "pixel-months-anim-20261206/鹿247/out/05月-早苗水田鲤鱼旗-首帧-1x.png"
+      ],
+      "versions": 1,
+      "disposition": "待排发",
+      "note": "鹿247 12-06 22:21 本人整卡过（96 帧 12s，鲤鱼旗起伏＋水田波纹，1200×600 GIF＋1920×960 MP4）"
+    },
+    {
+      "id": "m12-anim-07",
+      "direction": "seasons-anim2",
+      "batch": "十二月小景补五月·动效版（鹿247）",
+      "title": "07 月 · 七夕笹竹短册 · 全部动（12 秒无缝）",
+      "live": "原创十二月",
+      "song": "十二月小景动效",
+      "tc": "07月",
+      "card": "鹿247",
+      "media": "pixel-months-anim-20261206/鹿247/out/07月-七夕笹竹短册.gif",
+      "alt_media": [
+        "pixel-months-anim-20261206/鹿247/out/07月-七夕笹竹短册.mp4",
+        "pixel-months-anim-20261206/鹿247/out/07月-七夕笹竹短册-首帧-1x.png"
+      ],
+      "versions": 1,
+      "disposition": "待排发",
+      "note": "鹿247 12-06 22:21 本人整卡过（96 帧 12s，短册竹叶轻摆＋萤火虫＋双人眨眼）"
+    },
+    {
+      "id": "m12-anim-09",
+      "direction": "seasons-anim2",
+      "batch": "十二月小景补五月·动效版（鹿247）",
+      "title": "09 月 · 月台波斯菊归燕 · 全部动（12 秒无缝）",
+      "live": "原创十二月",
+      "song": "十二月小景动效",
+      "tc": "09月",
+      "card": "鹿247",
+      "media": "pixel-months-anim-20261206/鹿247/out/09月-月台波斯菊归燕.gif",
+      "alt_media": [
+        "pixel-months-anim-20261206/鹿247/out/09月-月台波斯菊归燕.mp4",
+        "pixel-months-anim-20261206/鹿247/out/09月-月台波斯菊归燕-首帧-1x.png"
+      ],
+      "versions": 1,
+      "disposition": "待排发",
+      "note": "鹿247 12-06 22:21 本人整卡过（96 帧 12s，归燕掠过＋波斯菊稻浪）"
+    },
+    {
+      "id": "m12-anim-11",
+      "direction": "seasons-anim2",
+      "batch": "十二月小景补五月·动效版（鹿247）",
+      "title": "11 月 · 山茶篱笆银杏 · 全部动（12 秒无缝）",
+      "live": "原创十二月",
+      "song": "十二月小景动效",
+      "tc": "11月",
+      "card": "鹿247",
+      "media": "pixel-months-anim-20261206/鹿247/out/11月-山茶篱笆银杏.gif",
+      "alt_media": [
+        "pixel-months-anim-20261206/鹿247/out/11月-山茶篱笆银杏.mp4",
+        "pixel-months-anim-20261206/鹿247/out/11月-山茶篱笆银杏-首帧-1x.png"
+      ],
+      "versions": 1,
+      "disposition": "待排发",
+      "note": "鹿247 12-06 22:21 本人整卡过（96 帧 12s，银杏落叶＋暖窗呼吸＋suis 眨眼）"
     }
   ],
   "overrides": {
