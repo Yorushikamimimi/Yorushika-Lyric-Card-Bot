@@ -6636,6 +6636,172 @@
       "versions": 1,
       "disposition": "待排发",
       "note": "鹿252 12-06 23:24 本人整卡过（96 帧 12s，裸枝顶面积雪＋星夜冬月＋暖灯呼吸光池＋双层飘雪＋SUIS_Z_OPEN）"
+    },
+    {
+      "id": "desk-01",
+      "direction": "iso-stage",
+      "batch": "散场归来·深夜书桌（鹿248 · 嵌五场 Live 版）",
+      "title": "01 深夜书桌 · 台灯＋屏幕里的 Live",
+      "live": "五场 Live 合集",
+      "song": "散场归来",
+      "tc": "01/4",
+      "card": "鹿248",
+      "media": "pixel-unpacking-20261206/鹿248-3/out/01-散场归来-深夜书桌.png",
+      "alt_media": [
+        "pixel-unpacking-20261206/鹿248-3/1x/01-散场归来-深夜书桌-1x.png"
+      ],
+      "versions": 3,
+      "disposition": "待排发",
+      "note": "鹿248 12-07 00:51 本人整卡过返修 2（嵌五场像素 Live：屏幕盗作2025／海报月光2022／相框前世2024 三个 suis；周边当彩蛋）"
+    },
+    {
+      "id": "desk-02",
+      "direction": "iso-stage",
+      "batch": "散场归来·深夜书桌（鹿248 · 嵌五场 Live 版）",
+      "title": "02 次日清晨 · 锁骨架收拾好",
+      "live": "五场 Live 合集",
+      "song": "散场归来",
+      "tc": "02/4",
+      "card": "鹿248",
+      "media": "pixel-unpacking-20261206/鹿248-3/out/02-散场归来-次日清晨.png",
+      "alt_media": [
+        "pixel-unpacking-20261206/鹿248-3/1x/02-散场归来-次日清晨-1x.png"
+      ],
+      "versions": 3,
+      "disposition": "待排发",
+      "note": "鹿248 12-07 00:51 本人整卡过返修 2（嵌五场像素 Live：屏幕盗作2025／海报月光2022／相框前世2024 三个 suis；周边当彩蛋）"
+    },
+    {
+      "id": "desk-03",
+      "direction": "iso-stage",
+      "batch": "散场归来·深夜书桌（鹿248 · 嵌五场 Live 版）",
+      "title": "03 桌面单物特写四格",
+      "live": "五场 Live 合集",
+      "song": "散场归来",
+      "tc": "03/4",
+      "card": "鹿248",
+      "media": "pixel-unpacking-20261206/鹿248-3/out/03-散场归来-桌面细节特写.png",
+      "alt_media": [],
+      "versions": 3,
+      "disposition": "待排发",
+      "note": "鹿248 12-07 00:51 本人整卡过返修 2（嵌五场像素 Live：屏幕盗作2025／海报月光2022／相框前世2024 三个 suis；周边当彩蛋）；③④两格偏弱"
+    },
+    {
+      "id": "desk-04-anim",
+      "direction": "iso-stage",
+      "batch": "散场归来·深夜书桌（鹿248 · 嵌五场 Live 版）",
+      "title": "04 深夜书桌微动（12 秒无缝）",
+      "live": "五场 Live 合集",
+      "song": "散场归来",
+      "tc": "04/4",
+      "card": "鹿248",
+      "media": "pixel-unpacking-20261206/鹿248-3/out/04-散场归来-深夜书桌-微动.gif",
+      "alt_media": [
+        "pixel-unpacking-20261206/鹿248-3/out/04-散场归来-深夜书桌-微动.mp4"
+      ],
+      "versions": 3,
+      "disposition": "待排发",
+      "note": "鹿248 12-07 00:51 本人整卡过返修 2（嵌五场像素 Live：屏幕盗作2025／海报月光2022／相框前世2024 三个 suis；周边当彩蛋）"
+    },
+    {
+      "id": "items-00",
+      "direction": "fake-rpg",
+      "batch": "KEY ITEMS 收藏道具图鉴（鹿249 · 掉落场次版）",
+      "title": "00-图标资产总览",
+      "live": "",
+      "song": "道具图鉴",
+      "tc": "00/05",
+      "card": "鹿249",
+      "media": "pixel-rpg-items-20261206/鹿249-3/out/00-图标资产总览.png",
+      "alt_media": [],
+      "versions": 3,
+      "disposition": "待排发",
+      "note": "鹿249 12-07 00:51 本人整卡过返修 2（12 枚真实夜鹿周边图标＋特写展台嵌对应场次像素 Live 与 suis）"
+    },
+    {
+      "id": "items-01",
+      "direction": "fake-rpg",
+      "batch": "KEY ITEMS 收藏道具图鉴（鹿249 · 掉落场次版）",
+      "title": "01-道具图鉴-全览",
+      "live": "五场 Live 合集",
+      "song": "道具图鉴",
+      "tc": "01/05",
+      "card": "鹿249",
+      "media": "pixel-rpg-items-20261206/鹿249-3/out/01-道具图鉴-全览.png",
+      "alt_media": [
+        "pixel-rpg-items-20261206/鹿249-3/1x/01-道具图鉴-全览.png"
+      ],
+      "versions": 3,
+      "disposition": "待排发",
+      "note": "鹿249 12-07 00:51 本人整卡过返修 2（12 枚真实夜鹿周边图标＋特写展台嵌对应场次像素 Live 与 suis）"
+    },
+    {
+      "id": "items-02",
+      "direction": "fake-rpg",
+      "batch": "KEY ITEMS 收藏道具图鉴（鹿249 · 掉落场次版）",
+      "title": "02-特写-无字木纹信箱",
+      "live": "月光 2022",
+      "song": "道具图鉴",
+      "tc": "02/05",
+      "card": "鹿249",
+      "media": "pixel-rpg-items-20261206/鹿249-3/out/02-特写-无字木纹信箱.png",
+      "alt_media": [
+        "pixel-rpg-items-20261206/鹿249-3/1x/02-特写-无字木纹信箱.png"
+      ],
+      "versions": 3,
+      "disposition": "待排发",
+      "note": "鹿249 12-07 00:51 本人整卡过返修 2（12 枚真实夜鹿周边图标＋特写展台嵌对应场次像素 Live 与 suis）"
+    },
+    {
+      "id": "items-03",
+      "direction": "fake-rpg",
+      "batch": "KEY ITEMS 收藏道具图鉴（鹿249 · 掉落场次版）",
+      "title": "03-特写-单声道卡带机",
+      "live": "盗作 2025",
+      "song": "道具图鉴",
+      "tc": "03/05",
+      "card": "鹿249",
+      "media": "pixel-rpg-items-20261206/鹿249-3/out/03-特写-单声道卡带机.png",
+      "alt_media": [
+        "pixel-rpg-items-20261206/鹿249-3/1x/03-特写-单声道卡带机.png"
+      ],
+      "versions": 3,
+      "disposition": "待排发",
+      "note": "鹿249 12-07 00:51 本人整卡过返修 2（12 枚真实夜鹿周边图标＋特写展台嵌对应场次像素 Live 与 suis）"
+    },
+    {
+      "id": "items-04",
+      "direction": "fake-rpg",
+      "batch": "KEY ITEMS 收藏道具图鉴（鹿249 · 掉落场次版）",
+      "title": "04-特写-黑外蓝里绗缝托特",
+      "live": "前世 2024",
+      "song": "道具图鉴",
+      "tc": "04/05",
+      "card": "鹿249",
+      "media": "pixel-rpg-items-20261206/鹿249-3/out/04-特写-黑外蓝里绗缝托特.png",
+      "alt_media": [
+        "pixel-rpg-items-20261206/鹿249-3/1x/04-特写-黑外蓝里绗缝托特.png"
+      ],
+      "versions": 3,
+      "disposition": "待排发",
+      "note": "鹿249 12-07 00:51 本人整卡过返修 2（12 枚真实夜鹿周边图标＋特写展台嵌对应场次像素 Live 与 suis）"
+    },
+    {
+      "id": "items-05",
+      "direction": "fake-rpg",
+      "batch": "KEY ITEMS 收藏道具图鉴（鹿249 · 掉落场次版）",
+      "title": "05-特写-宽口矮胖动物杯",
+      "live": "月猫 2024",
+      "song": "道具图鉴",
+      "tc": "05/05",
+      "card": "鹿249",
+      "media": "pixel-rpg-items-20261206/鹿249-3/out/05-特写-宽口矮胖动物杯.png",
+      "alt_media": [
+        "pixel-rpg-items-20261206/鹿249-3/1x/05-特写-宽口矮胖动物杯.png"
+      ],
+      "versions": 3,
+      "disposition": "待排发",
+      "note": "鹿249 12-07 00:51 本人整卡过返修 2（12 枚真实夜鹿周边图标＋特写展台嵌对应场次像素 Live 与 suis）"
     }
   ],
   "overrides": {
