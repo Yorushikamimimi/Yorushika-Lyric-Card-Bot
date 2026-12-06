@@ -33,7 +33,7 @@
       "name": "Live 舞台像素箱庭",
       "tagline": "45° 等距立体微缩舞台＋6 人同台站位，静图与动图两版。",
       "cover": "pixel-iso-20261125/待验收-鹿92/鹿92-1-tsukineko2024-箱庭.png",
-      "cards_hint": "已过 鹿90/92/93/95/96 · 拟排 鹿102–105",
+      "cards_hint": "已过 鹿90/92/93/95/96 · 拟排 鹿102–105 / 鹿244 散场版",
       "planned_cards": [
         "鹿102",
         "鹿103",
@@ -46,7 +46,7 @@
       "name": "假 RPG 界面（会話／存档／状态／过场 CG）",
       "tagline": "Live 实景＋权威小人融合复古 RPG UI：会話、存档、状态与朗诵过场 CG。",
       "cover": "pixel-rpg-talk-20261125/待验收-鹿83/鹿83-2-前世-会話.png",
-      "cards_hint": "已过 鹿80/83/84/87/88 · 拟排 鹿112–117",
+      "cards_hint": "已过 鹿80/83/84/87/88 · 拟排 鹿112–117 / 鹿246 像素卡带",
       "planned_cards": [
         "鹿112",
         "鹿113",
@@ -85,7 +85,7 @@
       "name": "Q 版表情包（静／动）",
       "tagline": "像素表情包，借 Live 道具与 n-buna 元素。",
       "cover": "pixel-emoji-20261121/定稿v2/总览-有字.png",
-      "cards_hint": "已发 鹿58 · 拟排 鹿118",
+      "cards_hint": "已发 鹿58 · 拟排 鹿118 / 鹿242 春节12枚",
       "planned_cards": [
         "鹿118"
       ]
@@ -212,6 +212,13 @@
       "tagline": "手写 SVG 的原创海报和白边贴纸：冬夜写信、灯亮之前、元旦第一封信、围巾兔子。",
       "cover": "poster-20261206/鹿227B/poster.png",
       "cards_hint": "已过 鹿227 / 鹿228 / 鹿229 / 鹿236 / 鹿237 · 12-06 持续扩充"
+    },
+    {
+      "id": "seasons-months",
+      "name": "十二月像素小景（2:1 静图）",
+      "tagline": "补齐 2/5/7/9/11 月 5 张新月小景，与旧 7 张拼成全年十二月成套（下一步考虑做动效版）。",
+      "cover": "pixel-months-20261206/鹿245/out/grid-12.png",
+      "cards_hint": "已过 鹿245（配旧 7 张 鹿55/鹿56）"
     }
   ],
   "planned_cards": [
@@ -5677,6 +5684,535 @@
       "versions": 3,
       "disposition": "待排发",
       "note": "12-06 18:45 本人整卡过 v3（返修 2 次：v2 加 60fps 物理摇签前奏，v3 前摇加长到 5.05s＋提示「截屏停下的那支，就是你的新年签」＋3-2-1 倒数）。1080×1920 60fps 13.5s 无声（站内配元旦 BGM），8 支签各 7 次硬切零叠化；轮播签面顶条仍写「随时截图」与新文案「截屏」不统一，未改。原版鹿236 保留给 X"
+    },
+    {
+      "id": "emo-cny-00",
+      "direction": "emoji-pack",
+      "batch": "春节表情包 12 枚·粗线扁平 Q 版白边（鹿242，赶 2027-02-06）",
+      "title": "00-春节表情包 12 枚总览（白底／深底／240 缩图）",
+      "live": "前世 2024 / 盗作 2025",
+      "song": "2027 羊年春节表情包",
+      "tc": "总览",
+      "card": "鹿242",
+      "media": "emoji-cny-20261206/鹿242-2/鹿242-00-预览-白底.png",
+      "alt_media": [
+        "emoji-cny-20261206/鹿242-2/鹿242-00-预览-深底.png",
+        "emoji-cny-20261206/鹿242-2/鹿242-00-预览-240.png"
+      ],
+      "versions": 2,
+      "disposition": "待排发",
+      "note": "12-06 19:46 本人整卡过返修 1（Gemini 4 Neon Low，纯 SVG 480² 透明白边）；suis 8 枚换前世 2024 红白服、n-buna 4 枚带盗作宽檐帽/红吉他、统一右上小金弯月＋花瓣"
+    },
+    {
+      "id": "emo-cny-01",
+      "direction": "emoji-pack",
+      "batch": "春节表情包 12 枚·粗线扁平 Q 版白边（鹿242，赶 2027-02-06）",
+      "title": "01-守岁「守岁中」· n-buna（抱红吉他打瞌睡＋小羊）",
+      "live": "前世 2024 / 盗作 2025",
+      "song": "2027 羊年春节表情包",
+      "tc": "01/12",
+      "card": "鹿242",
+      "media": "emoji-cny-20261206/鹿242-2/鹿242-01-守岁.png",
+      "alt_media": [
+        "emoji-cny-20261206/鹿242-2/鹿242-01-守岁.svg"
+      ],
+      "versions": 2,
+      "disposition": "待排发",
+      "note": "鹿242 返修 1（12-06 19:46 本人整卡过）；480×480 RGBA 透明白边，留白 ≥15px"
+    },
+    {
+      "id": "emo-cny-02",
+      "direction": "emoji-pack",
+      "batch": "春节表情包 12 枚·粗线扁平 Q 版白边（鹿242，赶 2027-02-06）",
+      "title": "02-烟花「新年快乐」· suis（全身仰头看烟花＋小羊）",
+      "live": "前世 2024 / 盗作 2025",
+      "song": "2027 羊年春节表情包",
+      "tc": "02/12",
+      "card": "鹿242",
+      "media": "emoji-cny-20261206/鹿242-2/鹿242-02-烟花.png",
+      "alt_media": [
+        "emoji-cny-20261206/鹿242-2/鹿242-02-烟花.svg"
+      ],
+      "versions": 2,
+      "disposition": "待排发",
+      "note": "鹿242 返修 1（12-06 19:46 本人整卡过）；480×480 RGBA 透明白边，留白 ≥15px"
+    },
+    {
+      "id": "emo-cny-03",
+      "direction": "emoji-pack",
+      "batch": "春节表情包 12 枚·粗线扁平 Q 版白边（鹿242，赶 2027-02-06）",
+      "title": "03-拜年「过年好」· suis（全身作揖＋灯笼＋小羊）",
+      "live": "前世 2024 / 盗作 2025",
+      "song": "2027 羊年春节表情包",
+      "tc": "03/12",
+      "card": "鹿242",
+      "media": "emoji-cny-20261206/鹿242-2/鹿242-03-拜年.png",
+      "alt_media": [
+        "emoji-cny-20261206/鹿242-2/鹿242-03-拜年.svg"
+      ],
+      "versions": 2,
+      "disposition": "待排发",
+      "note": "鹿242 返修 1（12-06 19:46 本人整卡过）；480×480 RGBA 透明白边，留白 ≥15px"
+    },
+    {
+      "id": "emo-cny-04",
+      "direction": "emoji-pack",
+      "batch": "春节表情包 12 枚·粗线扁平 Q 版白边（鹿242，赶 2027-02-06）",
+      "title": "04-发红包「收好了」· n-buna（压宽檐帽递红包，接 06）",
+      "live": "前世 2024 / 盗作 2025",
+      "song": "2027 羊年春节表情包",
+      "tc": "04/12",
+      "card": "鹿242",
+      "media": "emoji-cny-20261206/鹿242-2/鹿242-04-发红包.png",
+      "alt_media": [
+        "emoji-cny-20261206/鹿242-2/鹿242-04-发红包.svg"
+      ],
+      "versions": 2,
+      "disposition": "待排发",
+      "note": "鹿242 返修 1（12-06 19:46 本人整卡过）；480×480 RGBA 透明白边，留白 ≥15px"
+    },
+    {
+      "id": "emo-cny-05",
+      "direction": "emoji-pack",
+      "batch": "春节表情包 12 枚·粗线扁平 Q 版白边（鹿242，赶 2027-02-06）",
+      "title": "05-抢红包「红包呢」· suis（特写探头扒边星星眼）",
+      "live": "前世 2024 / 盗作 2025",
+      "song": "2027 羊年春节表情包",
+      "tc": "05/12",
+      "card": "鹿242",
+      "media": "emoji-cny-20261206/鹿242-2/鹿242-05-抢红包.png",
+      "alt_media": [
+        "emoji-cny-20261206/鹿242-2/鹿242-05-抢红包.svg"
+      ],
+      "versions": 2,
+      "disposition": "待排发",
+      "note": "鹿242 返修 1（12-06 19:46 本人整卡过）；480×480 RGBA 透明白边，留白 ≥15px"
+    },
+    {
+      "id": "emo-cny-06",
+      "direction": "emoji-pack",
+      "batch": "春节表情包 12 枚·粗线扁平 Q 版白边（鹿242，赶 2027-02-06）",
+      "title": "06-收红包「谢谢啦」· suis（捧开封红包贴脸＋音符，接 04）",
+      "live": "前世 2024 / 盗作 2025",
+      "song": "2027 羊年春节表情包",
+      "tc": "06/12",
+      "card": "鹿242",
+      "media": "emoji-cny-20261206/鹿242-2/鹿242-06-收红包.png",
+      "alt_media": [
+        "emoji-cny-20261206/鹿242-2/鹿242-06-收红包.svg"
+      ],
+      "versions": 2,
+      "disposition": "待排发",
+      "note": "鹿242 返修 1（12-06 19:46 本人整卡过）；480×480 RGBA 透明白边，留白 ≥15px"
+    },
+    {
+      "id": "emo-cny-07",
+      "direction": "emoji-pack",
+      "batch": "春节表情包 12 枚·粗线扁平 Q 版白边（鹿242，赶 2027-02-06）",
+      "title": "07-接福「接福啦」· suis（全身蹦起举福牌＋小羊）",
+      "live": "前世 2024 / 盗作 2025",
+      "song": "2027 羊年春节表情包",
+      "tc": "07/12",
+      "card": "鹿242",
+      "media": "emoji-cny-20261206/鹿242-2/鹿242-07-接福.png",
+      "alt_media": [
+        "emoji-cny-20261206/鹿242-2/鹿242-07-接福.svg"
+      ],
+      "versions": 2,
+      "disposition": "待排发",
+      "note": "鹿242 返修 1（12-06 19:46 本人整卡过）；480×480 RGBA 透明白边，留白 ≥15px"
+    },
+    {
+      "id": "emo-cny-08",
+      "direction": "emoji-pack",
+      "batch": "春节表情包 12 枚·粗线扁平 Q 版白边（鹿242，赶 2027-02-06）",
+      "title": "08-吃撑「吃撑了」· suis（衬衫撑圆＋小羊）",
+      "live": "前世 2024 / 盗作 2025",
+      "song": "2027 羊年春节表情包",
+      "tc": "08/12",
+      "card": "鹿242",
+      "media": "emoji-cny-20261206/鹿242-2/鹿242-08-吃撑.png",
+      "alt_media": [
+        "emoji-cny-20261206/鹿242-2/鹿242-08-吃撑.svg"
+      ],
+      "versions": 2,
+      "disposition": "待排发",
+      "note": "鹿242 返修 1（12-06 19:46 本人整卡过）；480×480 RGBA 透明白边，留白 ≥15px"
+    },
+    {
+      "id": "emo-cny-09",
+      "direction": "emoji-pack",
+      "batch": "春节表情包 12 枚·粗线扁平 Q 版白边（鹿242，赶 2027-02-06）",
+      "title": "09-社恐「我不在」· n-buna（特写躲春联门框后露半脸）",
+      "live": "前世 2024 / 盗作 2025",
+      "song": "2027 羊年春节表情包",
+      "tc": "09/12",
+      "card": "鹿242",
+      "media": "emoji-cny-20261206/鹿242-2/鹿242-09-社恐.png",
+      "alt_media": [
+        "emoji-cny-20261206/鹿242-2/鹿242-09-社恐.svg"
+      ],
+      "versions": 2,
+      "disposition": "待排发",
+      "note": "鹿242 返修 1（12-06 19:46 本人整卡过）；480×480 RGBA 透明白边，留白 ≥15px"
+    },
+    {
+      "id": "emo-cny-10",
+      "direction": "emoji-pack",
+      "batch": "春节表情包 12 枚·粗线扁平 Q 版白边（鹿242，赶 2027-02-06）",
+      "title": "10-捧茶「身体安康」· suis（双手捧热茶）",
+      "live": "前世 2024 / 盗作 2025",
+      "song": "2027 羊年春节表情包",
+      "tc": "10/12",
+      "card": "鹿242",
+      "media": "emoji-cny-20261206/鹿242-2/鹿242-10-捧茶.png",
+      "alt_media": [
+        "emoji-cny-20261206/鹿242-2/鹿242-10-捧茶.svg"
+      ],
+      "versions": 2,
+      "disposition": "待排发",
+      "note": "鹿242 返修 1（12-06 19:46 本人整卡过）；480×480 RGBA 透明白边，留白 ≥15px"
+    },
+    {
+      "id": "emo-cny-11",
+      "direction": "emoji-pack",
+      "batch": "春节表情包 12 枚·粗线扁平 Q 版白边（鹿242，赶 2027-02-06）",
+      "title": "11-不想开工「不想上班」· n-buna（特写瘫桌＋红吉他＋咖啡杯）",
+      "live": "前世 2024 / 盗作 2025",
+      "song": "2027 羊年春节表情包",
+      "tc": "11/12",
+      "card": "鹿242",
+      "media": "emoji-cny-20261206/鹿242-2/鹿242-11-不想开工.png",
+      "alt_media": [
+        "emoji-cny-20261206/鹿242-2/鹿242-11-不想开工.svg"
+      ],
+      "versions": 2,
+      "disposition": "待排发",
+      "note": "鹿242 返修 1（12-06 19:46 本人整卡过）；480×480 RGBA 透明白边，留白 ≥15px"
+    },
+    {
+      "id": "emo-cny-12",
+      "direction": "emoji-pack",
+      "batch": "春节表情包 12 枚·粗线扁平 Q 版白边（鹿242，赶 2027-02-06）",
+      "title": "12-汤圆「团团圆圆」· suis（端碗舀汤圆＋小羊）",
+      "live": "前世 2024 / 盗作 2025",
+      "song": "2027 羊年春节表情包",
+      "tc": "12/12",
+      "card": "鹿242",
+      "media": "emoji-cny-20261206/鹿242-2/鹿242-12-汤圆.png",
+      "alt_media": [
+        "emoji-cny-20261206/鹿242-2/鹿242-12-汤圆.svg"
+      ],
+      "versions": 2,
+      "disposition": "待排发",
+      "note": "鹿242 返修 1（12-06 19:46 本人整卡过）；480×480 RGBA 透明白边，留白 ≥15px"
+    },
+    {
+      "id": "m12-00-grid",
+      "direction": "seasons-months",
+      "batch": "十二月像素小景·补五月（鹿245，与旧 7 张凑齐全年）",
+      "title": "00-全年十二月像素小景总览（3×4，旧 7 张＋新 5 张）",
+      "live": "原创十二月",
+      "song": "十二月像素小景",
+      "tc": "总览 12/12",
+      "card": "鹿245",
+      "media": "pixel-months-20261206/鹿245/out/grid-12.png",
+      "alt_media": [],
+      "versions": 1,
+      "disposition": "待排发",
+      "note": "12-06 19:48 本人整卡过：「这个没问题 后面应该考虑做动效版的了」"
+    },
+    {
+      "id": "m12-02",
+      "direction": "seasons-months",
+      "batch": "十二月像素小景·补五月（鹿245，与旧 7 张凑齐全年）",
+      "title": "02 月 · 黑瓦白墙早梅薄冰（月猫 suis）",
+      "live": "原创十二月",
+      "song": "十二月像素小景",
+      "tc": "02月",
+      "card": "鹿245",
+      "media": "pixel-months-20261206/鹿245/out/02月-早梅薄冰.png",
+      "alt_media": [
+        "pixel-months-20261206/鹿245/out/02月-早梅薄冰-1x.png",
+        "pixel-months-20261206/鹿245/bg/02-ume-ice.png"
+      ],
+      "versions": 1,
+      "disposition": "待排发",
+      "note": "鹿245 12-06 19:48 本人整卡过（1200×600 硬边 ×5；后续拟做动效版）"
+    },
+    {
+      "id": "m12-05",
+      "direction": "seasons-months",
+      "batch": "十二月像素小景·补五月（鹿245，与旧 7 张凑齐全年）",
+      "title": "05 月 · 镜面早苗水田与鲤鱼旗（月光白裙 suis）",
+      "live": "原创十二月",
+      "song": "十二月像素小景",
+      "tc": "05月",
+      "card": "鹿245",
+      "media": "pixel-months-20261206/鹿245/out/05月-早苗水田鲤鱼旗.png",
+      "alt_media": [
+        "pixel-months-20261206/鹿245/out/05月-早苗水田鲤鱼旗-1x.png",
+        "pixel-months-20261206/鹿245/bg/05-satsuki-paddy.png"
+      ],
+      "versions": 1,
+      "disposition": "待排发",
+      "note": "鹿245 12-06 19:48 本人整卡过（1200×600 硬边 ×5；后续拟做动效版）"
+    },
+    {
+      "id": "m12-07",
+      "direction": "seasons-months",
+      "batch": "十二月像素小景·补五月（鹿245，与旧 7 张凑齐全年）",
+      "title": "07 月 · 七夕老屋缘侧笹竹短册（盗作 suis＋戴帽 n-buna）",
+      "live": "原创十二月",
+      "song": "十二月像素小景",
+      "tc": "07月",
+      "card": "鹿245",
+      "media": "pixel-months-20261206/鹿245/out/07月-七夕笹竹短册.png",
+      "alt_media": [
+        "pixel-months-20261206/鹿245/out/07月-七夕笹竹短册-1x.png",
+        "pixel-months-20261206/鹿245/bg/07-tanabata-bamboo.png"
+      ],
+      "versions": 1,
+      "disposition": "待排发",
+      "note": "鹿245 12-06 19:48 本人整卡过（1200×600 硬边 ×5；后续拟做动效版）"
+    },
+    {
+      "id": "m12-09",
+      "direction": "seasons-months",
+      "batch": "十二月像素小景·补五月（鹿245，与旧 7 张凑齐全年）",
+      "title": "09 月 · 乡间月台波斯菊与归燕（2021 宝蓝裙 suis）",
+      "live": "原创十二月",
+      "song": "十二月像素小景",
+      "tc": "09月",
+      "card": "鹿245",
+      "media": "pixel-months-20261206/鹿245/out/09月-月台波斯菊归燕.png",
+      "alt_media": [
+        "pixel-months-20261206/鹿245/out/09月-月台波斯菊归燕-1x.png",
+        "pixel-months-20261206/鹿245/bg/09-cosmos-swallows.png"
+      ],
+      "versions": 1,
+      "disposition": "待排发",
+      "note": "鹿245 12-06 19:48 本人整卡过（1200×600 硬边 ×5；后续拟做动效版）"
+    },
+    {
+      "id": "m12-11",
+      "direction": "seasons-months",
+      "batch": "十二月像素小景·补五月（鹿245，与旧 7 张凑齐全年）",
+      "title": "11 月 · 暮光山茶绿篱银杏暖窗（月猫眨眼 suis）",
+      "live": "原创十二月",
+      "song": "十二月像素小景",
+      "tc": "11月",
+      "card": "鹿245",
+      "media": "pixel-months-20261206/鹿245/out/11月-山茶篱笆银杏.png",
+      "alt_media": [
+        "pixel-months-20261206/鹿245/out/11月-山茶篱笆银杏-1x.png",
+        "pixel-months-20261206/鹿245/bg/11-sazanka-ginkgo.png"
+      ],
+      "versions": 1,
+      "disposition": "待排发",
+      "note": "鹿245 12-06 19:48 本人整卡过（1200×600 硬边 ×5；后续拟做动效版）"
+    },
+    {
+      "id": "cart-00-shelf",
+      "direction": "fake-rpg",
+      "batch": "五场巡演像素卡带（鹿246 · 5 张＋收藏架）",
+      "title": "00-五场巡演复古像素卡带收藏架（NO.01–05 并排）",
+      "live": "五场 Live 合集",
+      "song": "实体像素卡带",
+      "tc": "总览 5/5",
+      "card": "鹿246",
+      "media": "pixel-cart-20261206/鹿246/shelf.png",
+      "alt_media": [
+        "pixel-cart-20261206/鹿246/1x/shelf.png"
+      ],
+      "versions": 1,
+      "disposition": "待排发",
+      "note": "12-06 19:50 本人整卡过：「这个想法也很不错 可以」"
+    },
+    {
+      "id": "cart-01",
+      "direction": "fake-rpg",
+      "batch": "五场巡演像素卡带（鹿246 · 5 张＋收藏架）",
+      "title": "NO.01 NEKO · 墨蓝外壳＋洋房暖木舞台",
+      "live": "月猫 2024",
+      "song": "实体像素卡带",
+      "tc": "NO.01",
+      "card": "鹿246",
+      "media": "pixel-cart-20261206/鹿246/01-月猫2024.png",
+      "alt_media": [
+        "pixel-cart-20261206/鹿246/1x/01-月猫2024.png"
+      ],
+      "versions": 1,
+      "disposition": "待排发",
+      "note": "鹿246 12-06 19:50 本人整卡过（1080×1440 硬边 ×4，纯手写像素字）"
+    },
+    {
+      "id": "cart-02",
+      "direction": "fake-rpg",
+      "batch": "五场巡演像素卡带（鹿246 · 5 张＋收藏架）",
+      "title": "NO.02 LUNA · 象牙白外壳＋欧式街灯石阶",
+      "live": "月光 2022",
+      "song": "实体像素卡带",
+      "tc": "NO.02",
+      "card": "鹿246",
+      "media": "pixel-cart-20261206/鹿246/02-月光2022.png",
+      "alt_media": [
+        "pixel-cart-20261206/鹿246/1x/02-月光2022.png"
+      ],
+      "versions": 1,
+      "disposition": "待排发",
+      "note": "鹿246 12-06 19:50 本人整卡过（1080×1440 硬边 ×4，纯手写像素字）"
+    },
+    {
+      "id": "cart-03",
+      "direction": "fake-rpg",
+      "batch": "五场巡演像素卡带（鹿246 · 5 张＋收藏架）",
+      "title": "NO.03 FES-X · 梅紫外壳＋祭典屋台篝火",
+      "live": "盗作 2025",
+      "song": "实体像素卡带",
+      "tc": "NO.03",
+      "card": "鹿246",
+      "media": "pixel-cart-20261206/鹿246/03-盗作2025.png",
+      "alt_media": [
+        "pixel-cart-20261206/鹿246/1x/03-盗作2025.png"
+      ],
+      "versions": 1,
+      "disposition": "待排发",
+      "note": "鹿246 12-06 19:50 本人整卡过（1080×1440 硬边 ×4，纯手写像素字）"
+    },
+    {
+      "id": "cart-04",
+      "direction": "fake-rpg",
+      "batch": "五场巡演像素卡带（鹿246 · 5 张＋收藏架）",
+      "title": "NO.04 DUSK · 绯红外壳＋落日巨幕绿树",
+      "live": "前世 2024",
+      "song": "实体像素卡带",
+      "tc": "NO.04",
+      "card": "鹿246",
+      "media": "pixel-cart-20261206/鹿246/04-前世2024.png",
+      "alt_media": [
+        "pixel-cart-20261206/鹿246/1x/04-前世2024.png"
+      ],
+      "versions": 1,
+      "disposition": "待排发",
+      "note": "鹿246 12-06 19:50 本人整卡过（1080×1440 硬边 ×4，纯手写像素字）"
+    },
+    {
+      "id": "cart-05",
+      "direction": "fake-rpg",
+      "batch": "五场巡演像素卡带（鹿246 · 5 张＋收藏架）",
+      "title": "NO.05 AQUA · 宝蓝外壳＋深海水槽光柱",
+      "live": "前世 2021",
+      "song": "实体像素卡带",
+      "tc": "NO.05",
+      "card": "鹿246",
+      "media": "pixel-cart-20261206/鹿246/05-前世2021.png",
+      "alt_media": [
+        "pixel-cart-20261206/鹿246/1x/05-前世2021.png"
+      ],
+      "versions": 1,
+      "disposition": "待排发",
+      "note": "鹿246 12-06 19:50 本人整卡过（1080×1440 硬边 ×4，纯手写像素字）"
+    },
+    {
+      "id": "iso-after-00-compare",
+      "direction": "iso-stage",
+      "batch": "散场后的箱庭（鹿244 · 五场工作灯余温版）",
+      "title": "00-演出中 vs 散场后五场 10 格对照总览",
+      "live": "五场 Live 合集",
+      "song": "散场后的箱庭",
+      "tc": "总览 5/5",
+      "card": "鹿244",
+      "media": "pixel-iso-after-20261206/鹿244-2/compare.png",
+      "alt_media": [],
+      "versions": 2,
+      "disposition": "待排发",
+      "note": "12-06 21:16 本人整卡过返修 1（Gemini 4 Neon Low，Bayer 抖动光晕＋长投影＋空立麦散场余温）；可与原箱庭成对发或单发"
+    },
+    {
+      "id": "iso-after-01",
+      "direction": "iso-stage",
+      "batch": "散场后的箱庭（鹿244 · 五场工作灯余温版）",
+      "title": "月猫 2024 · 散场后的洋房客厅（空立麦＋歪琴凳＋冷月窗光）",
+      "live": "月猫 2024",
+      "song": "散场后的箱庭",
+      "tc": "01/5",
+      "card": "鹿244",
+      "media": "pixel-iso-after-20261206/鹿244-2/01-月猫2024-散场.png",
+      "alt_media": [
+        "pixel-iso-after-20261206/鹿244-2/1x/01-月猫2024-散场-1x.png"
+      ],
+      "versions": 2,
+      "disposition": "待排发",
+      "note": "鹿244 返修 1 12-06 21:16 本人整卡过（1080×1440 硬边 ×4）"
+    },
+    {
+      "id": "iso-after-02",
+      "direction": "iso-stage",
+      "batch": "散场后的箱庭（鹿244 · 五场工作灯余温版）",
+      "title": "月光 2022 · 散场后的大新月广场（清冷银月＋唯一未熄暖街灯）",
+      "live": "月光 2022",
+      "song": "散场后的箱庭",
+      "tc": "02/5",
+      "card": "鹿244",
+      "media": "pixel-iso-after-20261206/鹿244-2/02-月光2022-散场.png",
+      "alt_media": [
+        "pixel-iso-after-20261206/鹿244-2/1x/02-月光2022-散场-1x.png"
+      ],
+      "versions": 2,
+      "disposition": "待排发",
+      "note": "鹿244 返修 1 12-06 21:16 本人整卡过（1080×1440 硬边 ×4）"
+    },
+    {
+      "id": "iso-after-03",
+      "direction": "iso-stage",
+      "batch": "散场后的箱庭（鹿244 · 五场工作灯余温版）",
+      "title": "盗作 2025 · 散场后的祭典屋台（彩纸挂栏杆＋熄灭火柱余烟＋航空箱）",
+      "live": "盗作 2025",
+      "song": "散场后的箱庭",
+      "tc": "03/5",
+      "card": "鹿244",
+      "media": "pixel-iso-after-20261206/鹿244-2/03-盗作2025-散场.png",
+      "alt_media": [
+        "pixel-iso-after-20261206/鹿244-2/1x/03-盗作2025-散场-1x.png"
+      ],
+      "versions": 2,
+      "disposition": "待排发",
+      "note": "鹿244 返修 1 12-06 21:16 本人整卡过（1080×1440 硬边 ×4）"
+    },
+    {
+      "id": "iso-after-04",
+      "direction": "iso-stage",
+      "batch": "散场后的箱庭（鹿244 · 五场工作灯余温版）",
+      "title": "前世 2024 · 散场后的落日巨幕舞台（圆台空立麦＋落叶长影）",
+      "live": "前世 2024",
+      "song": "散场后的箱庭",
+      "tc": "04/5",
+      "card": "鹿244",
+      "media": "pixel-iso-after-20261206/鹿244-2/04-前世2024-散场.png",
+      "alt_media": [
+        "pixel-iso-after-20261206/鹿244-2/1x/04-前世2024-散场-1x.png"
+      ],
+      "versions": 2,
+      "disposition": "待排发",
+      "note": "鹿244 返修 1 12-06 21:16 本人整卡过（1080×1440 硬边 ×4）"
+    },
+    {
+      "id": "iso-after-05",
+      "direction": "iso-stage",
+      "batch": "散场后的箱庭（鹿244 · 五场工作灯余温版）",
+      "title": "前世 2021 · 散场后的深夜水族馆（幽蓝水光柱＋空圆台暖灯＋防尘布鼓组）",
+      "live": "前世 2021",
+      "song": "散场后的箱庭",
+      "tc": "05/5",
+      "card": "鹿244",
+      "media": "pixel-iso-after-20261206/鹿244-2/05-前世2021-散场.png",
+      "alt_media": [
+        "pixel-iso-after-20261206/鹿244-2/1x/05-前世2021-散场-1x.png"
+      ],
+      "versions": 2,
+      "disposition": "待排发",
+      "note": "鹿244 返修 1 12-06 21:16 本人整卡过（1080×1440 硬边 ×4）"
     }
   ],
   "overrides": {
