@@ -1,0 +1,148 @@
+{
+ "post": "成员线第 1 帖【员-1】（7 张 3:4：爆弾魔火柱全乐队首帧、451 n-buna、春ひさぎ粉月剪影 v5、ヒッチコック红键盘、夜行双吉他、靴の花火四人剪影、CRT 电视与红圆凳）",
+ "made": "2026-12-07",
+ "tool": "publish/watermark.py",
+ "note": "clean 为未加码原图（output/ 不进 git，别删）；读码：python3 publish/watermark.py read <clean> <可疑图> --k <k>（02/07 用 k=8，其余 k=4）",
+ "files": [
+  {
+   "platform": "小红书",
+   "code": 1241,
+   "k": 4,
+   "work_id": "mem-l98-2",
+   "file": "~/Pictures/发布/20261207-夜鹿成员线第1帖/小红书/01-盗作2025-爆弾魔火柱全乐队.png",
+   "sha256": "8092df6f4d53fb52b70122644fc9b193673b87108be19ca98b2284dcbb58da59",
+   "clean": "output/pixel-member-20261125/待验收-鹿98/鹿98-2-bakudanma-首帧.png",
+   "clean_sha256": "e8817d8d60d72bcd90b8271ece6ef910a2e35212a4b71583829c2dc2bcb27868"
+  },
+  {
+   "platform": "抖音",
+   "code": 1242,
+   "k": 4,
+   "work_id": "mem-l98-2",
+   "file": "~/Pictures/发布/20261207-夜鹿成员线第1帖/抖音/01-盗作2025-爆弾魔火柱全乐队.png",
+   "sha256": "7781a94bdb4e623e4c95bd134391720ced7fecbc6ac69cfa6f2f3cc43de794de",
+   "clean": "output/pixel-member-20261125/待验收-鹿98/鹿98-2-bakudanma-首帧.png",
+   "clean_sha256": "e8817d8d60d72bcd90b8271ece6ef910a2e35212a4b71583829c2dc2bcb27868"
+  },
+  {
+   "platform": "小红书",
+   "code": 1241,
+   "k": 8,
+   "work_id": "mem-l100-1",
+   "file": "~/Pictures/发布/20261207-夜鹿成员线第1帖/小红书/02-月猫2024-451-nbuna.png",
+   "sha256": "9433d23251d832f5f99a278efb3d905a13f8ab06ae27bf248fbd2678196bc1e0",
+   "clean": "output/pixel-451-20261125/待验收-鹿100/鹿100-1-nbuna451.png",
+   "clean_sha256": "0cc0b910793181160e83483f4cb5b66489b78d98fec785662f09e3e6185ea39e"
+  },
+  {
+   "platform": "抖音",
+   "code": 1242,
+   "k": 8,
+   "work_id": "mem-l100-1",
+   "file": "~/Pictures/发布/20261207-夜鹿成员线第1帖/抖音/02-月猫2024-451-nbuna.png",
+   "sha256": "ffe1e8bcf8acf908aa65babd0a21473a1f9aa68248af6f04d76ed94649714ed7",
+   "clean": "output/pixel-451-20261125/待验收-鹿100/鹿100-1-nbuna451.png",
+   "clean_sha256": "0cc0b910793181160e83483f4cb5b66489b78d98fec785662f09e3e6185ea39e"
+  },
+  {
+   "platform": "小红书",
+   "code": 1241,
+   "k": 4,
+   "work_id": "fav-m01",
+   "file": "~/Pictures/发布/20261207-夜鹿成员线第1帖/小红书/03-盗作2025-春ひさぎ粉月剪影.png",
+   "sha256": "85ec8e2b74af1daf8131a014c67cabfe1a8c2b0a78175f6c17fc2816cf04db1e",
+   "clean": "output/pixel-member2-20261126/待验收-鹿106-5/鹿106-1-tousaku2025moon.png",
+   "clean_sha256": "e8d7c399683225f8e3d1c122718c8f4b1f5bf332a52bcbefd762626b8905aea5"
+  },
+  {
+   "platform": "抖音",
+   "code": 1242,
+   "k": 4,
+   "work_id": "fav-m01",
+   "file": "~/Pictures/发布/20261207-夜鹿成员线第1帖/抖音/03-盗作2025-春ひさぎ粉月剪影.png",
+   "sha256": "7f505abcd205fd5e88755d052b9b2df20c7a190f0ac426ceda2ebcba7dc6f044",
+   "clean": "output/pixel-member2-20261126/待验收-鹿106-5/鹿106-1-tousaku2025moon.png",
+   "clean_sha256": "e8d7c399683225f8e3d1c122718c8f4b1f5bf332a52bcbefd762626b8905aea5"
+  },
+  {
+   "platform": "小红书",
+   "code": 1241,
+   "k": 4,
+   "work_id": "fav-m07",
+   "file": "~/Pictures/发布/20261207-夜鹿成员线第1帖/小红书/04-前世2024-ヒッチコック红键盘.png",
+   "sha256": "05ba2fdd56e2844a3bac49c44cc72965ea0a1460b34dc0c594d67fd470b42341",
+   "clean": "output/pixel-member2-20261126/待验收-鹿107-2/鹿107-5-zense2024nord.png",
+   "clean_sha256": "06e843aef384255c657b285411fc69562dc4d3e565b1c7504c53a7c838a58899"
+  },
+  {
+   "platform": "抖音",
+   "code": 1242,
+   "k": 4,
+   "work_id": "fav-m07",
+   "file": "~/Pictures/发布/20261207-夜鹿成员线第1帖/抖音/04-前世2024-ヒッチコック红键盘.png",
+   "sha256": "d20e3db9a6bc34a2162eb1be89986a9eadd44d1591c12e4dad3e0c700474a712",
+   "clean": "output/pixel-member2-20261126/待验收-鹿107-2/鹿107-5-zense2024nord.png",
+   "clean_sha256": "06e843aef384255c657b285411fc69562dc4d3e565b1c7504c53a7c838a58899"
+  },
+  {
+   "platform": "小红书",
+   "code": 1241,
+   "k": 4,
+   "work_id": "fav-m02",
+   "file": "~/Pictures/发布/20261207-夜鹿成员线第1帖/小红书/05-盗作2025-夜行屋台双吉他.png",
+   "sha256": "b3de5a0a0626ff2f6c106234e72166fcb5f37e7179abf77e3f2ded05164cfda4",
+   "clean": "output/pixel-member2-20261126/待验收-鹿108-2/鹿108-7-tousaku2025yatai2.png",
+   "clean_sha256": "b6be1519c5d23f0909ab33b6e6f38c16ecce0bae356e67b3c7c44191493a42e5"
+  },
+  {
+   "platform": "抖音",
+   "code": 1242,
+   "k": 4,
+   "work_id": "fav-m02",
+   "file": "~/Pictures/发布/20261207-夜鹿成员线第1帖/抖音/05-盗作2025-夜行屋台双吉他.png",
+   "sha256": "c4260ac3685e553be7a12f3acd6f6e5f330ea538886a1f1cecd79d364efe587f",
+   "clean": "output/pixel-member2-20261126/待验收-鹿108-2/鹿108-7-tousaku2025yatai2.png",
+   "clean_sha256": "b6be1519c5d23f0909ab33b6e6f38c16ecce0bae356e67b3c7c44191493a42e5"
+  },
+  {
+   "platform": "小红书",
+   "code": 1241,
+   "k": 4,
+   "work_id": "fav-m09",
+   "file": "~/Pictures/发布/20261207-夜鹿成员线第1帖/小红书/06-前世2024-靴の花火四人剪影.png",
+   "sha256": "f13f7788b4a47921516d6052ac2fbefea06ec02e9affefd982793f5665024dbb",
+   "clean": "output/pixel-member2-20261126/待验收-鹿108-2/鹿108-9-zense2024silhouette.png",
+   "clean_sha256": "20cd3ad3864eb0677a2e5901b92163c0db65b1743d88f9a46ce1b9700fd178ab"
+  },
+  {
+   "platform": "抖音",
+   "code": 1242,
+   "k": 4,
+   "work_id": "fav-m09",
+   "file": "~/Pictures/发布/20261207-夜鹿成员线第1帖/抖音/06-前世2024-靴の花火四人剪影.png",
+   "sha256": "2a6f359656458843e9658bc96a4b89877d0f09211a99a857dee11d2768fa63e3",
+   "clean": "output/pixel-member2-20261126/待验收-鹿108-2/鹿108-9-zense2024silhouette.png",
+   "clean_sha256": "20cd3ad3864eb0677a2e5901b92163c0db65b1743d88f9a46ce1b9700fd178ab"
+  },
+  {
+   "platform": "小红书",
+   "code": 1241,
+   "k": 8,
+   "work_id": "mem-l98-3",
+   "file": "~/Pictures/发布/20261207-夜鹿成员线第1帖/小红书/07-前世2021-CRT电视与红圆凳.png",
+   "sha256": "93f2e5adbbce7262eea14da5efaf5419410292826c1846eba879876f721b4a3a",
+   "clean": "output/pixel-member-20261125/待验收-鹿98/鹿98-3-crt2021.png",
+   "clean_sha256": "14e088233481ef57a80f304ee3f7c612b84dfb19ac031637817192009ebd391f"
+  },
+  {
+   "platform": "抖音",
+   "code": 1242,
+   "k": 8,
+   "work_id": "mem-l98-3",
+   "file": "~/Pictures/发布/20261207-夜鹿成员线第1帖/抖音/07-前世2021-CRT电视与红圆凳.png",
+   "sha256": "fb42b00e6cbf51e0cbff18a8734ca6df1bac42a4d2e3f0cd66ae5f0b868662c3",
+   "clean": "output/pixel-member-20261125/待验收-鹿98/鹿98-3-crt2021.png",
+   "clean_sha256": "14e088233481ef57a80f304ee3f7c612b84dfb19ac031637817192009ebd391f"
+  }
+ ]
+}
