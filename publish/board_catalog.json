@@ -7877,6 +7877,323 @@
       "versions": 2,
       "disposition": "待排发",
       "note": "鹿259 返修 1 12-07 16:35 本人整卡过（1080×1440 ×6 硬边，桐花宝塔花序＋流金飞鸟暖金祥云双人压轴）"
+    },
+    {
+      "id": "rpg-l260-00-grid",
+      "direction": "fake-rpg",
+      "batch": "巡演陈列馆与深夜物贩吧台（鹿260 · P09）",
+      "title": "00-总览-巡演陈列馆与物贩吧台",
+      "live": "五场合集",
+      "song": "巡演陈列馆与物贩吧台",
+      "tc": "00/05",
+      "card": "鹿260",
+      "media": "pixel-rpg-museum-20261207/鹿260/out/00-总览-巡演陈列馆与物贩吧台.png",
+      "versions": 1,
+      "disposition": "待排发",
+      "note": "鹿260 12-07 17:16 本人第 1 版整卡直过（3+2 全套合集总览板，180×240 ×6 新金标准）"
+    },
+    {
+      "id": "rpg-l260-01",
+      "direction": "fake-rpg",
+      "batch": "巡演陈列馆与深夜物贩吧台（鹿260 · P09）",
+      "title": "01-巡演全收集陈列馆-全景",
+      "live": "五场合集",
+      "song": "巡演陈列馆与物贩吧台",
+      "tc": "01/05",
+      "card": "鹿260",
+      "media": "pixel-rpg-museum-20261207/鹿260/out/01-巡演全收集陈列馆-全景.png",
+      "versions": 1,
+      "disposition": "待排发",
+      "note": "鹿260 12-07 17:16 本人整卡直过（Stardew 博物馆展厅：12 枚真实周边＋五场挂画＋2 空展台 TO BE CONTINUED...＋suis/n-buna）",
+      "alt_media": [
+        "pixel-rpg-museum-20261207/鹿260/1x/01.png"
+      ]
+    },
+    {
+      "id": "rpg-l260-02",
+      "direction": "fake-rpg",
+      "batch": "巡演陈列馆与深夜物贩吧台（鹿260 · P09）",
+      "title": "02-陈列馆特写-实体盘与手稿展柜",
+      "live": "五场合集",
+      "song": "巡演陈列馆与物贩吧台",
+      "tc": "02/05",
+      "card": "鹿260",
+      "media": "pixel-rpg-museum-20261207/鹿260/out/02-陈列馆特写-实体盘与手稿展柜.png",
+      "versions": 1,
+      "disposition": "待排发",
+      "note": "鹿260 12-07 17:16 本人整卡直过（玻璃展柜斜反光特写：木纹信箱、日记本、单声道卡带机、幻燈画集、红批茶封筒＋suis）",
+      "alt_media": [
+        "pixel-rpg-museum-20261207/鹿260/1x/02.png"
+      ]
+    },
+    {
+      "id": "rpg-l260-03",
+      "direction": "fake-rpg",
+      "batch": "巡演陈列馆与深夜物贩吧台（鹿260 · P09）",
+      "title": "03-LiveHouse物贩柜台-开演前",
+      "live": "五场合集",
+      "song": "巡演陈列馆与物贩吧台",
+      "tc": "03/05",
+      "card": "鹿260",
+      "media": "pixel-rpg-museum-20261207/鹿260/out/03-LiveHouse物贩柜台-开演前.png",
+      "versions": 1,
+      "disposition": "待排发",
+      "note": "鹿260 12-07 17:16 本人整卡直过（JRPG 道具店风物贩 Booth：真实周边＋双 SOLD OUT 朱红章＋suis/n-buna）",
+      "alt_media": [
+        "pixel-rpg-museum-20261207/鹿260/1x/03.png"
+      ]
+    },
+    {
+      "id": "rpg-l260-04",
+      "direction": "fake-rpg",
+      "batch": "巡演陈列馆与深夜物贩吧台（鹿260 · P09）",
+      "title": "04-深夜Drink吧台-散场余韵",
+      "live": "五场合集",
+      "song": "巡演陈列馆与物贩吧台",
+      "tc": "04/05",
+      "card": "鹿260",
+      "media": "pixel-rpg-museum-20261207/鹿260/out/04-深夜Drink吧台-散场余韵.png",
+      "versions": 1,
+      "disposition": "待排发",
+      "note": "鹿260 12-07 17:16 本人整卡直过（VA-11 Hall-A 复古 PC-98 深夜 Drink 吧台：Drink Ticket＋五场色特调苏打＋suis/n-buna 散场对话）",
+      "alt_media": [
+        "pixel-rpg-museum-20261207/鹿260/1x/04.png"
+      ]
+    },
+    {
+      "id": "rpg-l260-05",
+      "direction": "fake-rpg",
+      "batch": "巡演陈列馆与深夜物贩吧台（鹿260 · P09）",
+      "title": "05-深夜吧台物贩角落-纯画壁纸",
+      "live": "五场合集",
+      "song": "巡演陈列馆与物贩吧台",
+      "tc": "05/05",
+      "card": "鹿260",
+      "media": "pixel-rpg-museum-20261207/鹿260/out/05-深夜吧台物贩角落-纯画壁纸.png",
+      "versions": 1,
+      "disposition": "待排发",
+      "note": "鹿260 12-07 17:16 本人整卡直过（零文字 3:4 像素收藏壁纸，6×6 硬边 0 坏块：雨窗、香烛、黑胶唱机、五场挂画＋双人）",
+      "alt_media": [
+        "pixel-rpg-museum-20261207/鹿260/1x/05.png"
+      ]
+    },
+    {
+      "id": "cs-l261-00-grid",
+      "direction": "vector-poster",
+      "batch": "暗房印样 Contact Sheet · 同机位四季双卷档案（鹿261 · P02）",
+      "title": "00-总览-暗房印样双卷档案",
+      "live": "四季双卷",
+      "song": "暗房印样四季双卷",
+      "tc": "00/06",
+      "card": "鹿261",
+      "media": "poster-20261207/鹿261/out/00-总览-暗房印样双卷档案.png",
+      "alt_media": [
+        "poster-20261207/鹿261/svg/00.svg"
+      ],
+      "versions": 1,
+      "disposition": "待排发",
+      "note": "鹿261 12-07 17:38 本人第 1 版整卡直过（暗房灯光台 3×2 总览，仅作归档/预览，发帖建议用 01/02 封面＋单张大图）"
+    },
+    {
+      "id": "cs-l261-01",
+      "direction": "vector-poster",
+      "batch": "暗房印样 Contact Sheet · 同机位四季双卷档案（鹿261 · P02）",
+      "title": "01-卷01-海边电车小站-暗房印样总览",
+      "live": "同机位四季·卷01",
+      "song": "暗房印样四季双卷",
+      "tc": "01/06",
+      "card": "鹿261",
+      "media": "poster-20261207/鹿261/out/01-卷01-海边电车小站-暗房印样总览.png",
+      "alt_media": [
+        "poster-20261207/鹿261/svg/01.svg"
+      ],
+      "versions": 1,
+      "disposition": "待排发",
+      "note": "鹿261 12-07 17:38 本人整卡直过（35mm 2×2 暗房印样封面，严格 ×2 贴窗鹿252，红蜡笔圈 03A 秋暮双人）"
+    },
+    {
+      "id": "cs-l261-02",
+      "direction": "vector-poster",
+      "batch": "暗房印样 Contact Sheet · 同机位四季双卷档案（鹿261 · P02）",
+      "title": "02-卷02-朱红鸟居望海石阶-暗房印样总览",
+      "live": "同机位四季·卷02",
+      "song": "暗房印样四季双卷",
+      "tc": "02/06",
+      "card": "鹿261",
+      "media": "poster-20261207/鹿261/out/02-卷02-朱红鸟居望海石阶-暗房印样总览.png",
+      "alt_media": [
+        "poster-20261207/鹿261/svg/02.svg"
+      ],
+      "versions": 1,
+      "disposition": "待排发",
+      "note": "鹿261 12-07 17:38 本人整卡直过（35mm 2×2 暗房印样封面，严格 ×2 贴窗鹿257-2，红蜡笔圈 04A 冬雪鸟居）"
+    },
+    {
+      "id": "cs-l261-03",
+      "direction": "vector-poster",
+      "batch": "暗房印样 Contact Sheet · 同机位四季双卷档案（鹿261 · P02）",
+      "title": "03-卷01-选帧精放-秋暮电车小站",
+      "live": "同机位四季·卷01",
+      "song": "暗房印样四季双卷",
+      "tc": "03/06",
+      "card": "鹿261",
+      "media": "poster-20261207/鹿261/out/03-卷01-选帧精放-秋暮电车小站.png",
+      "alt_media": [
+        "poster-20261207/鹿261/svg/03.svg"
+      ],
+      "versions": 1,
+      "disposition": "待排发",
+      "note": "鹿261 12-07 17:38 本人整卡直过（暗房手工银盐精放单页，严格 ×4=960×480 硬边贴窗鹿252 秋暮双人）"
+    },
+    {
+      "id": "cs-l261-04",
+      "direction": "vector-poster",
+      "batch": "暗房印样 Contact Sheet · 同机位四季双卷档案（鹿261 · P02）",
+      "title": "04-卷01-选帧精放-冬夜微灯小站",
+      "live": "同机位四季·卷01",
+      "song": "暗房印样四季双卷",
+      "tc": "04/06",
+      "card": "鹿261",
+      "media": "poster-20261207/鹿261/out/04-卷01-选帧精放-冬夜微灯小站.png",
+      "alt_media": [
+        "poster-20261207/鹿261/svg/04.svg"
+      ],
+      "versions": 1,
+      "disposition": "待排发",
+      "note": "鹿261 12-07 17:38 本人整卡直过（暗房手工银盐精放单页，严格 ×4=960×480 硬边贴窗鹿252 冬夜微灯）"
+    },
+    {
+      "id": "cs-l261-05",
+      "direction": "vector-poster",
+      "batch": "暗房印样 Contact Sheet · 同机位四季双卷档案（鹿261 · P02）",
+      "title": "05-卷02-选帧精放-秋暮鸟居望海",
+      "live": "同机位四季·卷02",
+      "song": "暗房印样四季双卷",
+      "tc": "05/06",
+      "card": "鹿261",
+      "media": "poster-20261207/鹿261/out/05-卷02-选帧精放-秋暮鸟居望海.png",
+      "alt_media": [
+        "poster-20261207/鹿261/svg/05.svg"
+      ],
+      "versions": 1,
+      "disposition": "待排发",
+      "note": "鹿261 12-07 17:38 本人整卡直过（暗房手工银盐精放单页，严格 ×4=960×480 硬边贴窗鹿257-2 秋暮鸟居双人）"
+    },
+    {
+      "id": "cs-l261-06",
+      "direction": "vector-poster",
+      "batch": "暗房印样 Contact Sheet · 同机位四季双卷档案（鹿261 · P02）",
+      "title": "06-卷02-选帧精放-冬雪暖灯鸟居",
+      "live": "同机位四季·卷02",
+      "song": "暗房印样四季双卷",
+      "tc": "06/06",
+      "card": "鹿261",
+      "media": "poster-20261207/鹿261/out/06-卷02-选帧精放-冬雪暖灯鸟居.png",
+      "alt_media": [
+        "poster-20261207/鹿261/svg/06.svg"
+      ],
+      "versions": 1,
+      "disposition": "待排发",
+      "note": "鹿261 12-07 17:38 本人整卡直过（暗房手工银盐精放单页，严格 ×4=960×480 硬边贴窗鹿257-2 冬雪暖灯鸟居）"
+    },
+    {
+      "id": "map-l262-00-grid",
+      "direction": "fake-rpg",
+      "batch": "五场巡演·假 RPG 像素世界大地图（鹿262 · E08）",
+      "title": "00-总览-五场巡演世界大地图",
+      "live": "五场合集",
+      "song": "巡演世界大地图",
+      "tc": "00/05",
+      "card": "鹿262",
+      "media": "pixel-rpg-worldmap-20261207/鹿262/out/00-总览-五场巡演世界大地图.png",
+      "versions": 1,
+      "disposition": "待排发",
+      "note": "鹿262 12-07 18:14 本人第 1 版整卡直过（“这个题材也很不错啊 好看的”；仅作归档验收总览，发帖用单张大图）"
+    },
+    {
+      "id": "map-l262-01",
+      "direction": "fake-rpg",
+      "batch": "五场巡演·假 RPG 像素世界大地图（鹿262 · E08）",
+      "title": "01-五场巡演世界大地图-横版全景",
+      "live": "五场合集",
+      "song": "巡演世界大地图",
+      "tc": "01/05",
+      "card": "鹿262",
+      "media": "pixel-rpg-worldmap-20261207/鹿262/out/01-五场巡演世界大地图-横版全景.png",
+      "versions": 1,
+      "disposition": "待排发",
+      "note": "鹿262 12-07 18:14 本人整卡直过（1920×1080 横版全景大地图，320×180 ×6 硬边，五座巡演微缩地标＋亮黄虚线＋新干线＋海洋罗盘）",
+      "alt_media": [
+        "pixel-rpg-worldmap-20261207/鹿262/1x/01.png"
+      ]
+    },
+    {
+      "id": "map-l262-02",
+      "direction": "fake-rpg",
+      "batch": "五场巡演·假 RPG 像素世界大地图（鹿262 · E08）",
+      "title": "02-五场巡演世界大地图-竖版海报",
+      "live": "五场合集",
+      "song": "巡演世界大地图",
+      "tc": "02/05",
+      "card": "鹿262",
+      "media": "pixel-rpg-worldmap-20261207/鹿262/out/02-五场巡演世界大地图-竖版海报.png",
+      "versions": 1,
+      "disposition": "待排发",
+      "note": "鹿262 12-07 18:14 本人整卡直过（1080×1440 独立重排 S 形五岛竖版大地图海报，180×240 ×6）",
+      "alt_media": [
+        "pixel-rpg-worldmap-20261207/鹿262/1x/02.png"
+      ]
+    },
+    {
+      "id": "map-l262-03",
+      "direction": "fake-rpg",
+      "batch": "五场巡演·假 RPG 像素世界大地图（鹿262 · E08）",
+      "title": "03-西海巡礼-前世2021与月光2022-局部放大",
+      "live": "前世21＋月光22",
+      "song": "巡演世界大地图",
+      "tc": "03/05",
+      "card": "鹿262",
+      "media": "pixel-rpg-worldmap-20261207/鹿262/out/03-西海巡礼-前世2021与月光2022-局部放大.png",
+      "versions": 1,
+      "disposition": "待排发",
+      "note": "鹿262 12-07 18:14 本人整卡直过（西海蓝海岬水族馆＋石阶丘弯月钟楼局部放大，suis ×2 清晰入画）",
+      "alt_media": [
+        "pixel-rpg-worldmap-20261207/鹿262/1x/03.png"
+      ]
+    },
+    {
+      "id": "map-l262-04",
+      "direction": "fake-rpg",
+      "batch": "五场巡演·假 RPG 像素世界大地图（鹿262 · E08）",
+      "title": "04-东岸终章-月猫与前世2024与盗作2025-局部放大",
+      "live": "月猫24＋前世24＋盗作25",
+      "song": "巡演世界大地图",
+      "tc": "04/05",
+      "card": "鹿262",
+      "media": "pixel-rpg-worldmap-20261207/鹿262/out/04-东岸终章-月猫与前世2024与盗作2025-局部放大.png",
+      "versions": 1,
+      "disposition": "待排发",
+      "note": "鹿262 12-07 18:14 本人整卡直过（东岸三岛连桥与跨海新干线局部放大，三场 suis＋盗作 n-buna）",
+      "alt_media": [
+        "pixel-rpg-worldmap-20261207/鹿262/1x/04.png"
+      ]
+    },
+    {
+      "id": "map-l262-05",
+      "direction": "fake-rpg",
+      "batch": "五场巡演·假 RPG 像素世界大地图（鹿262 · E08）",
+      "title": "05-五岛巡演大陆-纯画竖版壁纸",
+      "live": "五场合集",
+      "song": "巡演世界大地图",
+      "tc": "05/05",
+      "card": "鹿262",
+      "media": "pixel-rpg-worldmap-20261207/鹿262/out/05-五岛巡演大陆-纯画竖版壁纸.png",
+      "versions": 1,
+      "disposition": "待排发",
+      "note": "鹿262 12-07 18:14 本人整卡直过（零文字 3:4 像素锁屏壁纸，严格 6×6 硬边 0 坏块，上方大海自然避锁屏时钟）",
+      "alt_media": [
+        "pixel-rpg-worldmap-20261207/鹿262/1x/05.png"
+      ]
     }
   ],
   "overrides": {
