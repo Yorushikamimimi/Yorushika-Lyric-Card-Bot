@@ -85,7 +85,7 @@
       "name": "Q 版表情包（静／动）",
       "tagline": "像素表情包，借 Live 道具与 n-buna 元素。",
       "cover": "pixel-emoji-20261121/定稿v2/总览-有字.png",
-      "cards_hint": "已发 鹿58 · 拟排 鹿118 / 鹿242 春节12枚",
+      "cards_hint": "已发 鹿58 · 拟排 鹿118 / 鹿242 春节12枚 / 鹿256 追星日常12枚",
       "planned_cards": [
         "鹿118"
       ]
@@ -197,7 +197,7 @@
       "name": "四季小景动图第二版（环境也动）",
       "tagline": "原创场景，背景、水面、樱花都会动，每场另有部分动版本。",
       "cover": "pixel-anim2-20261121/out/02-春日樱堤-全动-全景.gif",
-      "cards_hint": "已过 鹿55 / 鹿56 / 鹿247（12 个月全动齐活） / 鹿252（同机位四季全动）"
+      "cards_hint": "已过 鹿55 / 鹿56 / 鹿247（12 个月全动齐活） / 鹿252（同机位四季全动） / 鹿257（同机位四季第 2 弹·鸟居望海石阶）"
     },
     {
       "id": "mg-lab",
@@ -7142,6 +7142,336 @@
       "versions": 1,
       "disposition": "待排发",
       "note": "鹿255 12-07 13:48 本人整卡过（200×160 ×5 硬边独立构图，左下暗海避头像）"
+    },
+    {
+      "id": "emo-fan-00",
+      "direction": "emoji-pack",
+      "batch": "追星日常表情包 12 枚·粗线扁平 Q 版白边（鹿256，日常高复用）",
+      "title": "00-追星日常表情包 12 枚总览（白底／深底／240 缩图）",
+      "live": "前世 2024 / 盗作 2025",
+      "song": "追星日常表情包（suis 7＋n-buna 5）",
+      "tc": "总览",
+      "card": "鹿256",
+      "media": "emoji-fan-20261207/鹿256-2/鹿256-00-预览-白底.png",
+      "alt_media": [
+        "emoji-fan-20261207/鹿256-2/鹿256-00-预览-深底.png",
+        "emoji-fan-20261207/鹿256-2/鹿256-00-预览-240.png"
+      ],
+      "versions": 2,
+      "disposition": "待排发",
+      "note": "12-07 14:30 本人授权精修 06/07/09 三处后直过（Opus 5.5 第 1 版＋出卡方第 2 版精修，纯 SVG 480² 透明白边，留白 19–22px，严格零荧光棒）；延续鹿242-2 粗线扁平 Q 版白边风"
+    },
+    {
+      "id": "emo-fan-01",
+      "direction": "emoji-pack",
+      "batch": "追星日常表情包 12 枚·粗线扁平 Q 版白边（鹿256，日常高复用）",
+      "title": "01-求中·suis（抽选祈愿合十＋暖光票根）",
+      "live": "前世 2024 / 盗作 2025",
+      "song": "追星日常表情包（suis 7＋n-buna 5）",
+      "tc": "01/12",
+      "card": "鹿256",
+      "media": "emoji-fan-20261207/鹿256-2/鹿256-01-求中.png",
+      "alt_media": [
+        "emoji-fan-20261207/鹿256-2/鹿256-01-求中.svg"
+      ],
+      "versions": 2,
+      "disposition": "待排发",
+      "note": "鹿256 第 2 版精修定稿（12-07 14:30 本人授权修复后直过）；480×480 RGBA 透明白边，留白 ≥19px，零荧光棒"
+    },
+    {
+      "id": "emo-fan-02",
+      "direction": "emoji-pack",
+      "batch": "追星日常表情包 12 枚·粗线扁平 Q 版白边（鹿256，日常高复用）",
+      "title": "02-中了！·suis（当选喜极踮脚贴胸门票）",
+      "live": "前世 2024 / 盗作 2025",
+      "song": "追星日常表情包（suis 7＋n-buna 5）",
+      "tc": "02/12",
+      "card": "鹿256",
+      "media": "emoji-fan-20261207/鹿256-2/鹿256-02-中了.png",
+      "alt_media": [
+        "emoji-fan-20261207/鹿256-2/鹿256-02-中了.svg"
+      ],
+      "versions": 2,
+      "disposition": "待排发",
+      "note": "鹿256 第 2 版精修定稿（12-07 14:30 本人授权修复后直过）；480×480 RGBA 透明白边，留白 ≥19px，零荧光棒"
+    },
+    {
+      "id": "emo-fan-03",
+      "direction": "emoji-pack",
+      "batch": "追星日常表情包 12 枚·粗线扁平 Q 版白边（鹿256，日常高复用）",
+      "title": "03-落选…·n-buna（扶额捏折角「落」票＋小乌云）",
+      "live": "前世 2024 / 盗作 2025",
+      "song": "追星日常表情包（suis 7＋n-buna 5）",
+      "tc": "03/12",
+      "card": "鹿256",
+      "media": "emoji-fan-20261207/鹿256-2/鹿256-03-落选.png",
+      "alt_media": [
+        "emoji-fan-20261207/鹿256-2/鹿256-03-落选.svg"
+      ],
+      "versions": 2,
+      "disposition": "待排发",
+      "note": "鹿256 第 2 版精修定稿（12-07 14:30 本人授权修复后直过）；480×480 RGBA 透明白边，留白 ≥19px，零荧光棒"
+    },
+    {
+      "id": "emo-fan-04",
+      "direction": "emoji-pack",
+      "batch": "追星日常表情包 12 枚·粗线扁平 Q 版白边（鹿256，日常高复用）",
+      "title": "04-循环中·n-buna（盘坐琴箱戴耳机打拍＋红吉他）",
+      "live": "前世 2024 / 盗作 2025",
+      "song": "追星日常表情包（suis 7＋n-buna 5）",
+      "tc": "04/12",
+      "card": "鹿256",
+      "media": "emoji-fan-20261207/鹿256-2/鹿256-04-循环中.png",
+      "alt_media": [
+        "emoji-fan-20261207/鹿256-2/鹿256-04-循环中.svg"
+      ],
+      "versions": 2,
+      "disposition": "待排发",
+      "note": "鹿256 第 2 版精修定稿（12-07 14:30 本人授权修复后直过）；480×480 RGBA 透明白边，留白 ≥19px，零荧光棒"
+    },
+    {
+      "id": "emo-fan-05",
+      "direction": "emoji-pack",
+      "batch": "追星日常表情包 12 枚·粗线扁平 Q 版白边（鹿256，日常高复用）",
+      "title": "05-听歌中·suis（复古头戴耳机沉浸特写）",
+      "live": "前世 2024 / 盗作 2025",
+      "song": "追星日常表情包（suis 7＋n-buna 5）",
+      "tc": "05/12",
+      "card": "鹿256",
+      "media": "emoji-fan-20261207/鹿256-2/鹿256-05-听歌中.png",
+      "alt_media": [
+        "emoji-fan-20261207/鹿256-2/鹿256-05-听歌中.svg"
+      ],
+      "versions": 2,
+      "disposition": "待排发",
+      "note": "鹿256 第 2 版精修定稿（12-07 14:30 本人授权修复后直过）；480×480 RGBA 透明白边，留白 ≥19px，零荧光棒"
+    },
+    {
+      "id": "emo-fan-06",
+      "direction": "emoji-pack",
+      "batch": "追星日常表情包 12 枚·粗线扁平 Q 版白边（鹿256，日常高复用）",
+      "title": "06-听哭了·suis（垂眉清透泪珠＋素帕按眼角＋诗集）",
+      "live": "前世 2024 / 盗作 2025",
+      "song": "追星日常表情包（suis 7＋n-buna 5）",
+      "tc": "06/12",
+      "card": "鹿256",
+      "media": "emoji-fan-20261207/鹿256-2/鹿256-06-听哭了.png",
+      "alt_media": [
+        "emoji-fan-20261207/鹿256-2/鹿256-06-听哭了.svg"
+      ],
+      "versions": 2,
+      "disposition": "待排发",
+      "note": "鹿256 第 2 版精修定稿（12-07 14:30 本人授权修复后直过）；480×480 RGBA 透明白边，留白 ≥19px，零荧光棒"
+    },
+    {
+      "id": "emo-fan-07",
+      "direction": "emoji-pack",
+      "batch": "追星日常表情包 12 枚·粗线扁平 Q 版白边（鹿256，日常高复用）",
+      "title": "07-请听！·suis（朝右递有线耳机安利＋迷你黑胶）",
+      "live": "前世 2024 / 盗作 2025",
+      "song": "追星日常表情包（suis 7＋n-buna 5）",
+      "tc": "07/12",
+      "card": "鹿256",
+      "media": "emoji-fan-20261207/鹿256-2/鹿256-07-请听.png",
+      "alt_media": [
+        "emoji-fan-20261207/鹿256-2/鹿256-07-请听.svg"
+      ],
+      "versions": 2,
+      "disposition": "待排发",
+      "note": "鹿256 第 2 版精修定稿（12-07 14:30 本人授权修复后直过）；480×480 RGBA 透明白边，留白 ≥19px，零荧光棒"
+    },
+    {
+      "id": "emo-fan-08",
+      "direction": "emoji-pack",
+      "batch": "追星日常表情包 12 枚·粗线扁平 Q 版白边（鹿256，日常高复用）",
+      "title": "08-发歌了！·n-buna（宽檐帽背红吉他举拨片）",
+      "live": "前世 2024 / 盗作 2025",
+      "song": "追星日常表情包（suis 7＋n-buna 5）",
+      "tc": "08/12",
+      "card": "鹿256",
+      "media": "emoji-fan-20261207/鹿256-2/鹿256-08-发歌了.png",
+      "alt_media": [
+        "emoji-fan-20261207/鹿256-2/鹿256-08-发歌了.svg"
+      ],
+      "versions": 2,
+      "disposition": "待排发",
+      "note": "鹿256 第 2 版精修定稿（12-07 14:30 本人授权修复后直过）；480×480 RGBA 透明白边，留白 ≥19px，零荧光棒"
+    },
+    {
+      "id": "emo-fan-09",
+      "direction": "emoji-pack",
+      "batch": "追星日常表情包 12 枚·粗线扁平 Q 版白边（鹿256，日常高复用）",
+      "title": "09-不睡了·n-buna（深夜冷蓝屏光＋热咖啡熬夜看 Live）",
+      "live": "前世 2024 / 盗作 2025",
+      "song": "追星日常表情包（suis 7＋n-buna 5）",
+      "tc": "09/12",
+      "card": "鹿256",
+      "media": "emoji-fan-20261207/鹿256-2/鹿256-09-不睡了.png",
+      "alt_media": [
+        "emoji-fan-20261207/鹿256-2/鹿256-09-不睡了.svg"
+      ],
+      "versions": 2,
+      "disposition": "待排发",
+      "note": "鹿256 第 2 版精修定稿（12-07 14:30 本人授权修复后直过）；480×480 RGBA 透明白边，留白 ≥19px，零荧光棒"
+    },
+    {
+      "id": "emo-fan-10",
+      "direction": "emoji-pack",
+      "batch": "追星日常表情包 12 枚·粗线扁平 Q 版白边（鹿256，日常高复用）",
+      "title": "10-空了…·n-buna（倒扣空钱包飞出小蛾＋卡带 CD 盒）",
+      "live": "前世 2024 / 盗作 2025",
+      "song": "追星日常表情包（suis 7＋n-buna 5）",
+      "tc": "10/12",
+      "card": "鹿256",
+      "media": "emoji-fan-20261207/鹿256-2/鹿256-10-空了.png",
+      "alt_media": [
+        "emoji-fan-20261207/鹿256-2/鹿256-10-空了.svg"
+      ],
+      "versions": 2,
+      "disposition": "待排发",
+      "note": "鹿256 第 2 版精修定稿（12-07 14:30 本人授权修复后直过）；480×480 RGBA 透明白边，留白 ≥19px，零荧光棒"
+    },
+    {
+      "id": "emo-fan-11",
+      "direction": "emoji-pack",
+      "batch": "追星日常表情包 12 枚·粗线扁平 Q 版白边（鹿256，日常高复用）",
+      "title": "11-太绝了·suis（神曲震撼按胸星眼小圆唇）",
+      "live": "前世 2024 / 盗作 2025",
+      "song": "追星日常表情包（suis 7＋n-buna 5）",
+      "tc": "11/12",
+      "card": "鹿256",
+      "media": "emoji-fan-20261207/鹿256-2/鹿256-11-太绝了.png",
+      "alt_media": [
+        "emoji-fan-20261207/鹿256-2/鹿256-11-太绝了.svg"
+      ],
+      "versions": 2,
+      "disposition": "待排发",
+      "note": "鹿256 第 2 版精修定稿（12-07 14:30 本人授权修复后直过）；480×480 RGBA 透明白边，留白 ≥19px，零荧光棒"
+    },
+    {
+      "id": "emo-fan-12",
+      "direction": "emoji-pack",
+      "batch": "追星日常表情包 12 枚·粗线扁平 Q 版白边（鹿256，日常高复用）",
+      "title": "12-戒断中·suis（趴桌贴巡演场刊与茶封筒）",
+      "live": "前世 2024 / 盗作 2025",
+      "song": "追星日常表情包（suis 7＋n-buna 5）",
+      "tc": "12/12",
+      "card": "鹿256",
+      "media": "emoji-fan-20261207/鹿256-2/鹿256-12-戒断中.png",
+      "alt_media": [
+        "emoji-fan-20261207/鹿256-2/鹿256-12-戒断中.svg"
+      ],
+      "versions": 2,
+      "disposition": "待排发",
+      "note": "鹿256 第 2 版精修定稿（12-07 14:30 本人授权修复后直过）；480×480 RGBA 透明白边，留白 ≥19px，零荧光棒"
+    },
+    {
+      "id": "s4-torii-00-grid",
+      "direction": "seasons-anim2",
+      "batch": "同机位四季第 2 弹·朱红鸟居望海石阶（鹿257）",
+      "title": "同机位四季第 2 弹·朱红鸟居望海石阶 · 2×2 四季对照总览",
+      "live": "原创同机位四季",
+      "song": "同机位四季鸟居望海石阶",
+      "tc": "四季总览",
+      "card": "鹿257",
+      "media": "pixel-4seasons-20261207/鹿257-2/out/grid-4seasons.png",
+      "alt_media": [
+        "pixel-4seasons-20261207/鹿257-2/out/preview-frames.png"
+      ],
+      "versions": 2,
+      "disposition": "待排发",
+      "note": "鹿257 返修 1 12-07 15:20 本人整卡过（纵深望海青石阶＋朱红鸟居＋老树石灯笼＋木窗邮筒骨架锁死，四季结构真重绘，极简无外框拼接）"
+    },
+    {
+      "id": "s4-torii-00-preview",
+      "direction": "seasons-anim2",
+      "batch": "同机位四季第 2 弹·朱红鸟居望海石阶（鹿257）",
+      "title": "同机位四季第 2 弹·朱红鸟居望海石阶 · 4×3 动效关键帧总览",
+      "live": "原创同机位四季",
+      "song": "同机位四季鸟居望海石阶",
+      "tc": "关键帧",
+      "card": "鹿257",
+      "media": "pixel-4seasons-20261207/鹿257-2/out/preview-frames.png",
+      "alt_media": [],
+      "versions": 2,
+      "disposition": "待排发",
+      "note": "鹿257 返修 1 12-07 15:20 本人整卡过（0/32/64 帧动效核对条）"
+    },
+    {
+      "id": "s4-torii-01-spring",
+      "direction": "seasons-anim2",
+      "batch": "同机位四季第 2 弹·朱红鸟居望海石阶（鹿257）",
+      "title": "春 · 樱吹雪鸟居坂 · 全部动（12 秒无缝）",
+      "live": "原创同机位四季",
+      "song": "同机位四季鸟居望海石阶",
+      "tc": "春",
+      "card": "鹿257",
+      "media": "pixel-4seasons-20261207/鹿257-2/out/01-春-樱吹雪鸟居坂.gif",
+      "alt_media": [
+        "pixel-4seasons-20261207/鹿257-2/out/01-春-樱吹雪鸟居坂.mp4",
+        "pixel-4seasons-20261207/鹿257-2/out/01-春-樱吹雪鸟居坂.png",
+        "pixel-4seasons-20261207/鹿257-2/out/01-春-樱吹雪鸟居坂-首帧-1x.png"
+      ],
+      "versions": 2,
+      "disposition": "待排发",
+      "note": "鹿257 返修 1 12-07 15:20 本人整卡过（96 帧 12s，满树繁樱 1.3x 丰茂无秃枝＋双层落樱＋海面波光＋SUIS_G_OPEN）"
+    },
+    {
+      "id": "s4-torii-02-summer",
+      "direction": "seasons-anim2",
+      "batch": "同机位四季第 2 弹·朱红鸟居望海石阶（鹿257）",
+      "title": "夏 · 盛夏望海鸟居坂 · 全部动（12 秒无缝）",
+      "live": "原创同机位四季",
+      "song": "同机位四季鸟居望海石阶",
+      "tc": "夏",
+      "card": "鹿257",
+      "media": "pixel-4seasons-20261207/鹿257-2/out/02-夏-盛夏望海鸟居坂.gif",
+      "alt_media": [
+        "pixel-4seasons-20261207/鹿257-2/out/02-夏-盛夏望海鸟居坂.mp4",
+        "pixel-4seasons-20261207/鹿257-2/out/02-夏-盛夏望海鸟居坂.png",
+        "pixel-4seasons-20261207/鹿257-2/out/02-夏-盛夏望海鸟居坂-首帧-1x.png"
+      ],
+      "versions": 2,
+      "disposition": "待排发",
+      "note": "鹿257 返修 1 12-07 15:20 本人整卡过（96 帧 12s，1.45x 浓荫树冠＋积雨云＋檐下青蓝风铃微晃＋海鸥＋SUIS_M_OPEN）"
+    },
+    {
+      "id": "s4-torii-03-autumn",
+      "direction": "seasons-anim2",
+      "batch": "同机位四季第 2 弹·朱红鸟居望海石阶（鹿257）",
+      "title": "秋 · 夕暮枫叶鸟居坂 · 全部动（12 秒无缝）",
+      "live": "原创同机位四季",
+      "song": "同机位四季鸟居望海石阶",
+      "tc": "秋",
+      "card": "鹿257",
+      "media": "pixel-4seasons-20261207/鹿257-2/out/03-秋-夕暮枫叶鸟居坂.gif",
+      "alt_media": [
+        "pixel-4seasons-20261207/鹿257-2/out/03-秋-夕暮枫叶鸟居坂.mp4",
+        "pixel-4seasons-20261207/鹿257-2/out/03-秋-夕暮枫叶鸟居坂.png",
+        "pixel-4seasons-20261207/鹿257-2/out/03-秋-夕暮枫叶鸟居坂-首帧-1x.png"
+      ],
+      "versions": 2,
+      "disposition": "待排发",
+      "note": "鹿257 返修 1 12-07 15:20 本人整卡过（96 帧 12s，左右均衡饱满红橙金枫冠＋夕阳正落鸟居门洞金波＋石灯笼初亮＋SUIS_T_OPEN＆NBUNA_HAT）"
+    },
+    {
+      "id": "s4-torii-04-winter",
+      "direction": "seasons-anim2",
+      "batch": "同机位四季第 2 弹·朱红鸟居望海石阶（鹿257）",
+      "title": "冬 · 雪夜暖灯鸟居坂 · 全部动（12 秒无缝）",
+      "live": "原创同机位四季",
+      "song": "同机位四季鸟居望海石阶",
+      "tc": "冬",
+      "card": "鹿257",
+      "media": "pixel-4seasons-20261207/鹿257-2/out/04-冬-雪夜暖灯鸟居坂.gif",
+      "alt_media": [
+        "pixel-4seasons-20261207/鹿257-2/out/04-冬-雪夜暖灯鸟居坂.mp4",
+        "pixel-4seasons-20261207/鹿257-2/out/04-冬-雪夜暖灯鸟居坂.png",
+        "pixel-4seasons-20261207/鹿257-2/out/04-冬-雪夜暖灯鸟居坂-首帧-1x.png"
+      ],
+      "versions": 2,
+      "disposition": "待排发",
+      "note": "鹿257 返修 1 12-07 15:20 本人整卡过（96 帧 12s，裸枝重力顶面积雪＋石灯笼与木格窗双 Bayer 暖晕＋双层细雪＋SUIS_Z_OPEN）"
     }
   ],
   "overrides": {
