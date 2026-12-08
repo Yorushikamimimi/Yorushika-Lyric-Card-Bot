@@ -1,0 +1,98 @@
+{
+ "post": "箱动-1：箱庭动图第 1 期 5 张苹果实况（鹿105×3、鹿96×2；01 月猫2024 樱花林落樱当封面）",
+ "made": "2026-12-08",
+ "tool": "output/pixel-anim2-20261121/src/makelive.swift",
+ "note": "实况不加暗码：改 JPG 像素会破坏和 MOV 的配对；两平台同一套；靠 sha256 与源文件对照",
+ "files": [
+  {
+   "platform": "小红书+抖音",
+   "code": null,
+   "board_id": "iso-plan-105-tsukineko",
+   "file": "~/Pictures/发布/20261208-夜鹿箱庭动图第1期/01-月猫2024-春泥棒-樱花林与小屋.JPG",
+   "sha256": "b744f74af9ba6abedf64a1f4ff7787a7b79d95e2290590df9cc50afed35b87ab",
+   "source": "output/pixel-iso-anim2-20261126/待验收-鹿105/鹿105-1-tsukineko2024-首帧.png",
+   "source_sha256": "12b3c5b633fa233a29ef8b7a0dcf7159f63b535948c98596424cf0146ef5a1f6"
+  },
+  {
+   "platform": "小红书+抖音",
+   "code": null,
+   "board_id": "iso-plan-105-tsukineko",
+   "file": "~/Pictures/发布/20261208-夜鹿箱庭动图第1期/01-月猫2024-春泥棒-樱花林与小屋.MOV",
+   "sha256": "c81139a640753cc239aa2313fb0a7a6db63331e4aeadbb7bec6fa04815bf3d1e",
+   "source": "output/pixel-iso-anim2-20261126/待验收-鹿105/鹿105-1-tsukineko2024-灯光.mp4",
+   "source_sha256": "2896c1f01d111e457c0d7b116b0a4531f8e379204f965f53d68ffbd687e6fe89"
+  },
+  {
+   "platform": "小红书+抖音",
+   "code": null,
+   "board_id": "iso-plan-105-gekkou",
+   "file": "~/Pictures/发布/20261208-夜鹿箱庭动图第1期/02-月光2022-雨晴る-洋楼台阶全景.JPG",
+   "sha256": "3dcff0bdbecd63b5437dc23a2b5e2c9a48b5bf7fe7698feeebf33ec7100a46ba",
+   "source": "output/pixel-iso-anim2-20261126/待验收-鹿105/鹿105-2-gekkou2022-首帧.png",
+   "source_sha256": "cd9ab3b9b4fa1d13da891201cf77245e2afbc6eba1e22cf15c2bd90a82b841b1"
+  },
+  {
+   "platform": "小红书+抖音",
+   "code": null,
+   "board_id": "iso-plan-105-gekkou",
+   "file": "~/Pictures/发布/20261208-夜鹿箱庭动图第1期/02-月光2022-雨晴る-洋楼台阶全景.MOV",
+   "sha256": "810606d416b785868cd64697832595c59a4b41814e3c3a73a58e53c847fd2268",
+   "source": "output/pixel-iso-anim2-20261126/待验收-鹿105/鹿105-2-gekkou2022-灯光.mp4",
+   "source_sha256": "05564d21eeeaf8e0a89d8f73548f59dd56e1a428a8d09be4425aa45249eea67f"
+  },
+  {
+   "platform": "小红书+抖音",
+   "code": null,
+   "board_id": "iso-l96-1",
+   "file": "~/Pictures/发布/20261208-夜鹿箱庭动图第1期/03-盗作2025-祭典屋台与火柱.JPG",
+   "sha256": "738fe8bb8702cdf45492f4c4779b0cba5ce3e8458099352c27ed6b9236faa550",
+   "source": "output/pixel-iso-anim-20261125/待验收-鹿96/鹿96-1-tousaku2025-首帧.png",
+   "source_sha256": "90831dc8ab46b42574d8e6b5092d44994833e7aefa7c8417fe379337806c5686"
+  },
+  {
+   "platform": "小红书+抖音",
+   "code": null,
+   "board_id": "iso-l96-1",
+   "file": "~/Pictures/发布/20261208-夜鹿箱庭动图第1期/03-盗作2025-祭典屋台与火柱.MOV",
+   "sha256": "5dbb43caf4e9462b420926b813d16bfce8b2653abe81faa685c937d5e5624ff7",
+   "source": "output/pixel-iso-anim-20261125/待验收-鹿96/鹿96-1-tousaku2025-灯光.mp4",
+   "source_sha256": "3b38aecbdb51dcab5aed91682e3e32ce1f0f084436d51a61e3fa4a9c608d7e43"
+  },
+  {
+   "platform": "小红书+抖音",
+   "code": null,
+   "board_id": "iso-l96-2",
+   "file": "~/Pictures/发布/20261208-夜鹿箱庭动图第1期/04-前世2024-靴の花火-大屏与真树.JPG",
+   "sha256": "745d7fdd3f471245d8012cdf61ea1a72287b866dcdd56f296586d17e2bee5ddf",
+   "source": "output/pixel-iso-anim-20261125/待验收-鹿96/鹿96-2-zense2024-首帧.png",
+   "source_sha256": "9d3e492dd63973ec5410f9e576fe0f2d7fd5a8831ad1d27ac0199046a499df4a"
+  },
+  {
+   "platform": "小红书+抖音",
+   "code": null,
+   "board_id": "iso-l96-2",
+   "file": "~/Pictures/发布/20261208-夜鹿箱庭动图第1期/04-前世2024-靴の花火-大屏与真树.MOV",
+   "sha256": "570220b42699b1de9abb1105fadbe484c4eee7cd07575c09aad04238e656d8de",
+   "source": "output/pixel-iso-anim-20261125/待验收-鹿96/鹿96-2-zense2024-灯光.mp4",
+   "source_sha256": "c57f3cacc5a677c5aaea1619511009b6a2d8e4f9426ce502b5d914c187f2c2d6"
+  },
+  {
+   "platform": "小红书+抖音",
+   "code": null,
+   "board_id": "iso-plan-105-zense2021",
+   "file": "~/Pictures/发布/20261208-夜鹿箱庭动图第1期/05-前世2021-冬眠-水族馆弧形玻璃.JPG",
+   "sha256": "8b8febddb38d8b863ec1b8f8f864dc94d0809223f024266ce726295847980633",
+   "source": "output/pixel-iso-anim2-20261126/待验收-鹿105/鹿105-3-zense2021-首帧.png",
+   "source_sha256": "98da5d1ff3be49cf7e6700deaf286d7e232eb196db084de02fedd20f2a6b8d54"
+  },
+  {
+   "platform": "小红书+抖音",
+   "code": null,
+   "board_id": "iso-plan-105-zense2021",
+   "file": "~/Pictures/发布/20261208-夜鹿箱庭动图第1期/05-前世2021-冬眠-水族馆弧形玻璃.MOV",
+   "sha256": "6cba6a98f53a5966b46e96c03ef41d31cef10e2c5a50b9721194b1dfe92ee3df",
+   "source": "output/pixel-iso-anim2-20261126/待验收-鹿105/鹿105-3-zense2021-灯光.mp4",
+   "source_sha256": "b25209ed8025ec3b2b25d060bdeb639aec0e141828c166480a692174157768a0"
+  }
+ ]
+}

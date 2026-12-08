@@ -661,7 +661,8 @@
       ],
       "versions": 1,
       "disposition": "待排发",
-      "note": "【箱动-1】分帖定稿 11-27 本人，见 publish/分帖草案-20261127.md"
+      "note": "【箱动-1】分帖定稿 11-27 本人，见 publish/分帖草案-20261127.md",
+      "ledger_match": "iso-l96-1"
     },
     {
       "id": "iso-l96-2",
@@ -679,7 +680,8 @@
       ],
       "versions": 1,
       "disposition": "待排发",
-      "note": "【箱动-1】分帖定稿 11-27 本人，见 publish/分帖草案-20261127.md"
+      "note": "【箱动-1】分帖定稿 11-27 本人，见 publish/分帖草案-20261127.md",
+      "ledger_match": "iso-l96-2"
     },
     {
       "id": "iso-plan-105-tsukineko",
@@ -699,7 +701,8 @@
         "pixel-iso-anim2-20261126/待验收-鹿105/鹿105-1-tsukineko2024-灯光.mp4",
         "pixel-iso-anim2-20261126/待验收-鹿105/鹿105-1-tsukineko2024-逐帧条.png",
         "pixel-iso-20261125/待验收-鹿92/鹿92-1-tsukineko2024-箱庭.png"
-      ]
+      ],
+      "ledger_match": "iso-plan-105-tsukineko"
     },
     {
       "id": "iso-plan-105-gekkou",
@@ -719,7 +722,8 @@
         "pixel-iso-anim2-20261126/待验收-鹿105/鹿105-2-gekkou2022-灯光.mp4",
         "pixel-iso-anim2-20261126/待验收-鹿105/鹿105-2-gekkou2022-逐帧条.png",
         "pixel-iso-20261125/待验收-鹿92/鹿92-2-gekkou2022-箱庭.png"
-      ]
+      ],
+      "ledger_match": "iso-plan-105-gekkou"
     },
     {
       "id": "iso-plan-105-zense2021",
@@ -739,7 +743,8 @@
         "pixel-iso-anim2-20261126/待验收-鹿105/鹿105-3-zense2021-灯光.mp4",
         "pixel-iso-anim2-20261126/待验收-鹿105/鹿105-3-zense2021-逐帧条.png",
         "pixel-iso3-20261125/待验收-鹿95/鹿95-3-zense2021-箱庭.png"
-      ]
+      ],
+      "ledger_match": "iso-plan-105-zense2021"
     },
     {
       "id": "iso-plan-119-zense2024fire",
