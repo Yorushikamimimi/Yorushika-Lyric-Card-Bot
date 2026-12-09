@@ -1,0 +1,104 @@
+{
+ "post": "箱静-2：Live 舞台像素箱庭（2）6 张（鹿102×2、鹿103×2、鹿104×2）",
+ "made": "2026-12-09",
+ "tool": "publish/watermark.py",
+ "note": "clean 为未加码原图（output/ 不进 git，发帖前别删）；读码：python3 publish/watermark.py read <clean> <可疑图> --k 4；编号 125＝分帖方案第 6 批静态帖（小红书 1251、抖音 1252）",
+ "files": [
+  {
+   "platform": "小红书",
+   "code": 1251,
+   "k": 4,
+   "file": "~/Pictures/发布/20261209-夜鹿箱庭静图第2期/小红书/01-前世2024-花に亡霊-书房烟花.png",
+   "sha256": "25bb43547355657f58e074a956eaf6133ebb4f5a5cb1453f966dddcc6e43d872",
+   "clean": "output/pixel-iso4-20261126/待验收-鹿102/鹿102-1-zense2024fire-箱庭.png"
+  },
+  {
+   "platform": "小红书",
+   "code": 1251,
+   "k": 4,
+   "file": "~/Pictures/发布/20261209-夜鹿箱庭静图第2期/小红书/02-前世2024-春泥棒-洋楼红花树.png",
+   "sha256": "915a9675ace4eaa695ef3c04834ae96b7d81a315a7e1083617622593d2558a81",
+   "clean": "output/pixel-iso4-20261126/待验收-鹿103/鹿103-3-zense2024tree-箱庭.png"
+  },
+  {
+   "platform": "小红书",
+   "code": 1251,
+   "k": 4,
+   "file": "~/Pictures/发布/20261209-夜鹿箱庭静图第2期/小红书/03-月猫2024-ブレーメン-黄光小屋.png",
+   "sha256": "709dfe7223cc9d61a4b14c95d0a53fa149ea81af4d0c0d3f6f9c98bc3b56bad2",
+   "clean": "output/pixel-iso4-20261126/待验收-鹿102/鹿102-2-tsukineko2024suit-箱庭.png"
+  },
+  {
+   "platform": "小红书",
+   "code": 1251,
+   "k": 4,
+   "file": "~/Pictures/发布/20261209-夜鹿箱庭静图第2期/小红书/04-月光2022-憂一乗-大新月长椅.png",
+   "sha256": "49dd9bad4e415a3ad7cb7d5b4d9ae032ac1ee134e8efe4d6ab53284978cbcc2a",
+   "clean": "output/pixel-iso4-20261126/待验收-鹿103/鹿103-4-gekkou2022moon-箱庭.png"
+  },
+  {
+   "platform": "小红书",
+   "code": 1251,
+   "k": 4,
+   "file": "~/Pictures/发布/20261209-夜鹿箱庭静图第2期/小红书/05-盗作2025-逃亡-灯笼台阶.png",
+   "sha256": "f8aae10c3d2ca9a1841fa24f41ba4c42ef0b5f3aba56219c94fe478000ad9a7d",
+   "clean": "output/pixel-iso4-20261126/待验收-鹿104/鹿104-5-tousaku2025steps-箱庭.png"
+  },
+  {
+   "platform": "小红书",
+   "code": 1251,
+   "k": 4,
+   "file": "~/Pictures/发布/20261209-夜鹿箱庭静图第2期/小红书/06-盗作2025-夜行-苹果糖屋台.png",
+   "sha256": "7dba76375aeac04e8c55476f7ba38b20b0742bcece298ea2427e66bb6c120a53",
+   "clean": "output/pixel-iso4-20261126/待验收-鹿104/鹿104-6-tousaku2025yatai-箱庭.png"
+  },
+  {
+   "platform": "抖音",
+   "code": 1252,
+   "k": 4,
+   "file": "~/Pictures/发布/20261209-夜鹿箱庭静图第2期/抖音/01-前世2024-花に亡霊-书房烟花.png",
+   "sha256": "9c10353a546b26f75a9d4963651811dfbe53a32380be9938568f91ac45317f53",
+   "clean": "output/pixel-iso4-20261126/待验收-鹿102/鹿102-1-zense2024fire-箱庭.png"
+  },
+  {
+   "platform": "抖音",
+   "code": 1252,
+   "k": 4,
+   "file": "~/Pictures/发布/20261209-夜鹿箱庭静图第2期/抖音/02-前世2024-春泥棒-洋楼红花树.png",
+   "sha256": "d8c28a90effc3da343ecdc5b7810b8ce7720caf196370dcf32387383834b8a39",
+   "clean": "output/pixel-iso4-20261126/待验收-鹿103/鹿103-3-zense2024tree-箱庭.png"
+  },
+  {
+   "platform": "抖音",
+   "code": 1252,
+   "k": 4,
+   "file": "~/Pictures/发布/20261209-夜鹿箱庭静图第2期/抖音/03-月猫2024-ブレーメン-黄光小屋.png",
+   "sha256": "103e5db02e756b64cd146c99e39ac3560b02b1363a39376079ecb8275fe5a1f0",
+   "clean": "output/pixel-iso4-20261126/待验收-鹿102/鹿102-2-tsukineko2024suit-箱庭.png"
+  },
+  {
+   "platform": "抖音",
+   "code": 1252,
+   "k": 4,
+   "file": "~/Pictures/发布/20261209-夜鹿箱庭静图第2期/抖音/04-月光2022-憂一乗-大新月长椅.png",
+   "sha256": "fdbebdb91e7e5a351bb5daa82b3d208670bd45a53fed515ef87c226dba6c70ed",
+   "clean": "output/pixel-iso4-20261126/待验收-鹿103/鹿103-4-gekkou2022moon-箱庭.png"
+  },
+  {
+   "platform": "抖音",
+   "code": 1252,
+   "k": 4,
+   "file": "~/Pictures/发布/20261209-夜鹿箱庭静图第2期/抖音/05-盗作2025-逃亡-灯笼台阶.png",
+   "sha256": "58b89bb2028c3e9c9399f43142b58b7ae46c08170ef9822c246c7b51aa4c5687",
+   "clean": "output/pixel-iso4-20261126/待验收-鹿104/鹿104-5-tousaku2025steps-箱庭.png"
+  },
+  {
+   "platform": "抖音",
+   "code": 1252,
+   "k": 4,
+   "file": "~/Pictures/发布/20261209-夜鹿箱庭静图第2期/抖音/06-盗作2025-夜行-苹果糖屋台.png",
+   "sha256": "d84fa70f9ba5ff5587efaf56b48384d6dcf5b447599bd48a604391c8dee26da5",
+   "clean": "output/pixel-iso4-20261126/待验收-鹿104/鹿104-6-tousaku2025yatai-箱庭.png"
+  }
+ ]
+}
