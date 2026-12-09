@@ -219,6 +219,13 @@
       "tagline": "补齐 2/5/7/9/11 月 5 张新月小景，与旧 7 张拼成全年十二月成套（同源动效版见 seasons-anim2 鹿247）。",
       "cover": "pixel-months-20261206/鹿245/out/grid-12.png",
       "cards_hint": "已过 鹿245（配旧 7 张 鹿55/鹿56）"
+    },
+    {
+      "id": "live-fisheye",
+      "name": "Live 鱼眼海报",
+      "tagline": "五场 Live 箱庭舞台居中，外圈把这一场的屋台、灯笼、乐手横条绕成一圈，4 色＋米白限色竖版海报。",
+      "cover": "live-fisheye-20261209/鹿272-2/鹿272-2-3-tousaku2025.png",
+      "cards_hint": "已过 鹿272（返修 1；本人更喜欢第 1 版的简约）"
     }
   ],
   "planned_cards": [
@@ -8432,6 +8439,91 @@
       "versions": 1,
       "disposition": "待排发",
       "note": "鹿264 12-07 19:42 本人整卡直过（1080×1440 硬边 ×4 独立无字大图，银月余烟＋斜角暖白工作灯长投影＋围栏残留彩带＋极小绿光EXIT）"
+    },
+    {
+      "id": "fisheye-l272-1",
+      "direction": "live-fisheye",
+      "batch": "五场 Live 鱼眼海报（鹿272 返修 1）",
+      "title": "01 TSUKINEKO 2024 鱼眼海报",
+      "live": "月猫 2024",
+      "song": "Live 鱼眼海报",
+      "tc": "01/5",
+      "card": "鹿272",
+      "media": "live-fisheye-20261209/鹿272-2/鹿272-2-1-tsukineko2024.png",
+      "alt_media": [
+        "live-fisheye-20261209/鹿272/鹿272-1-tsukineko2024-B.png"
+      ],
+      "versions": 2,
+      "disposition": "待排发",
+      "note": "鹿272 12-10 01:09 本人整卡过：“还可以 不过这一版没有之前那么简约 我喜欢简约一点的…边缘的鱼眼特效感觉怪怪的 先这样吧”。alt_media 是第 1 版（更简约）。"
+    },
+    {
+      "id": "fisheye-l272-2",
+      "direction": "live-fisheye",
+      "batch": "五场 Live 鱼眼海报（鹿272 返修 1）",
+      "title": "02 GEKKOU 2022 鱼眼海报",
+      "live": "月光 2022",
+      "song": "Live 鱼眼海报",
+      "tc": "02/5",
+      "card": "鹿272",
+      "media": "live-fisheye-20261209/鹿272-2/鹿272-2-2-gekkou2022.png",
+      "alt_media": [
+        "live-fisheye-20261209/鹿272/鹿272-2-gekkou2022-B.png"
+      ],
+      "versions": 2,
+      "disposition": "待排发",
+      "note": "鹿272 12-10 01:09 本人整卡过：“还可以 不过这一版没有之前那么简约 我喜欢简约一点的…边缘的鱼眼特效感觉怪怪的 先这样吧”。alt_media 是第 1 版（更简约）。"
+    },
+    {
+      "id": "fisheye-l272-3",
+      "direction": "live-fisheye",
+      "batch": "五场 Live 鱼眼海报（鹿272 返修 1）",
+      "title": "03 TOUSAKU 2025 鱼眼海报",
+      "live": "盗作 2025",
+      "song": "Live 鱼眼海报",
+      "tc": "03/5",
+      "card": "鹿272",
+      "media": "live-fisheye-20261209/鹿272-2/鹿272-2-3-tousaku2025.png",
+      "alt_media": [
+        "live-fisheye-20261209/鹿272/鹿272-3-tousaku2025-B.png"
+      ],
+      "versions": 2,
+      "disposition": "待排发",
+      "note": "鹿272 12-10 01:09 本人整卡过：“还可以 不过这一版没有之前那么简约 我喜欢简约一点的…边缘的鱼眼特效感觉怪怪的 先这样吧”。alt_media 是第 1 版（更简约）。"
+    },
+    {
+      "id": "fisheye-l272-4",
+      "direction": "live-fisheye",
+      "batch": "五场 Live 鱼眼海报（鹿272 返修 1）",
+      "title": "04 ZENSE 2024 鱼眼海报",
+      "live": "前世 2024",
+      "song": "Live 鱼眼海报",
+      "tc": "04/5",
+      "card": "鹿272",
+      "media": "live-fisheye-20261209/鹿272-2/鹿272-2-4-zense2024.png",
+      "alt_media": [
+        "live-fisheye-20261209/鹿272/鹿272-4-zense2024-B.png"
+      ],
+      "versions": 2,
+      "disposition": "待排发",
+      "note": "鹿272 12-10 01:09 本人整卡过：“还可以 不过这一版没有之前那么简约 我喜欢简约一点的…边缘的鱼眼特效感觉怪怪的 先这样吧”。alt_media 是第 1 版（更简约）。"
+    },
+    {
+      "id": "fisheye-l272-5",
+      "direction": "live-fisheye",
+      "batch": "五场 Live 鱼眼海报（鹿272 返修 1）",
+      "title": "05 ZENSE 2021 鱼眼海报",
+      "live": "前世 2021",
+      "song": "Live 鱼眼海报",
+      "tc": "05/5",
+      "card": "鹿272",
+      "media": "live-fisheye-20261209/鹿272-2/鹿272-2-5-zense2021.png",
+      "alt_media": [
+        "live-fisheye-20261209/鹿272/鹿272-5-zense2021-B.png"
+      ],
+      "versions": 2,
+      "disposition": "待排发",
+      "note": "鹿272 12-10 01:09 本人整卡过：“还可以 不过这一版没有之前那么简约 我喜欢简约一点的…边缘的鱼眼特效感觉怪怪的 先这样吧”。alt_media 是第 1 版（更简约）。"
     }
   ],
   "overrides": {
