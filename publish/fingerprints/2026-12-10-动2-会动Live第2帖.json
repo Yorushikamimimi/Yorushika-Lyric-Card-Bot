@@ -1,0 +1,120 @@
+{
+ "post": "动-2：会动 Live 第 2 帖 7 张苹果实况（鹿109×4、鹿110×3；01 月猫春泥棒落樱屋子当封面，月猫／月光交替）",
+ "made": "2026-12-10",
+ "tool": "cp -p（原样复制自已验收实况源文件，逐字节一致）",
+ "note": "实况不加暗码：改 JPG 像素会破坏和 MOV 的配对；两平台同一套；靠 sha256 与源文件对照；7/7 已核 UUID 与 still-image-time 轨一致",
+ "files": [
+  {
+   "platform": "小红书+抖音",
+   "code": null,
+   "work_id": "fav-a07",
+   "file": "~/Pictures/发布/20261210-夜鹿会动Live第2帖/01-月猫2024-春泥棒-落樱屋子.JPG",
+   "sha256": "6f9339e9839b5ee2f11677fa028d3c7c86e45af315045bc3b6b721a52c229440",
+   "source": "output/pixel-live-anim3-20261126/待验收-鹿109/实况/鹿109-4-tsukineko2024sakura.JPG"
+  },
+  {
+   "platform": "小红书+抖音",
+   "code": null,
+   "work_id": "fav-a07",
+   "file": "~/Pictures/发布/20261210-夜鹿会动Live第2帖/01-月猫2024-春泥棒-落樱屋子.MOV",
+   "sha256": "6f638043572ca39ceca6f2ec100ca8d752b131aa5c7f1b23967b8a22574b9713",
+   "source": "output/pixel-live-anim3-20261126/待验收-鹿109/实况/鹿109-4-tsukineko2024sakura.MOV"
+  },
+  {
+   "platform": "小红书+抖音",
+   "code": null,
+   "work_id": "fav-a02",
+   "file": "~/Pictures/发布/20261210-夜鹿会动Live第2帖/02-月光2022-憂一乗-大新月街灯.JPG",
+   "sha256": "04acc7ea64a5d2cace8577e8916e3115b6294732ce1f536ec61e210b63584c69",
+   "source": "output/pixel-live-anim3-20261126/待验收-鹿109-2/实况/鹿109-2-gekkou2022moon.JPG"
+  },
+  {
+   "platform": "小红书+抖音",
+   "code": null,
+   "work_id": "fav-a02",
+   "file": "~/Pictures/发布/20261210-夜鹿会动Live第2帖/02-月光2022-憂一乗-大新月街灯.MOV",
+   "sha256": "4357092ff8e2c32d24cd13c1c369561dfa38824717e6c51801b0eec650d752d5",
+   "source": "output/pixel-live-anim3-20261126/待验收-鹿109-2/实况/鹿109-2-gekkou2022moon.MOV"
+  },
+  {
+   "platform": "小红书+抖音",
+   "code": null,
+   "work_id": "fav-a04",
+   "file": "~/Pictures/发布/20261210-夜鹿会动Live第2帖/03-月猫2024-ブレーメン-金光屋子扫光.JPG",
+   "sha256": "95dc15fdfbe94fa025f846ca833c62a7db4aff138f13a09e5b34864456534149",
+   "source": "output/pixel-live-anim3-20261126/待验收-鹿109-2/实况/鹿109-3-tsukineko2024bremen.JPG"
+  },
+  {
+   "platform": "小红书+抖音",
+   "code": null,
+   "work_id": "fav-a04",
+   "file": "~/Pictures/发布/20261210-夜鹿会动Live第2帖/03-月猫2024-ブレーメン-金光屋子扫光.MOV",
+   "sha256": "de6eb88c2a2e101c4ac54cf50084336569dd90f5d583405d71072bc12e8a9d1f",
+   "source": "output/pixel-live-anim3-20261126/待验收-鹿109-2/实况/鹿109-3-tsukineko2024bremen.MOV"
+  },
+  {
+   "platform": "小红书+抖音",
+   "code": null,
+   "work_id": "fav-a03",
+   "file": "~/Pictures/发布/20261210-夜鹿会动Live第2帖/04-月光2022-パレード-光柱与光环.JPG",
+   "sha256": "d53b4b994acc52b19b85167aa2476cf294031f304639151b2c29ba674d5ee488",
+   "source": "output/pixel-live-anim3-20261126/待验收-鹿110-4/实况/鹿110-5-gekkou2022ring.JPG"
+  },
+  {
+   "platform": "小红书+抖音",
+   "code": null,
+   "work_id": "fav-a03",
+   "file": "~/Pictures/发布/20261210-夜鹿会动Live第2帖/04-月光2022-パレード-光柱与光环.MOV",
+   "sha256": "8554ce525a1778736bd241a472b28c1a56d122a3ab71c09db8d3212f29aaf45f",
+   "source": "output/pixel-live-anim3-20261126/待验收-鹿110-4/实况/鹿110-5-gekkou2022ring.MOV"
+  },
+  {
+   "platform": "小红书+抖音",
+   "code": null,
+   "work_id": "fav-a05",
+   "file": "~/Pictures/发布/20261210-夜鹿会动Live第2帖/05-月猫2024-紫色光束扇面.JPG",
+   "sha256": "4ec1c839aabf13ef042edf5b2680416798d2008cdc0494566ed04a5da17126f5",
+   "source": "output/pixel-live-anim3-20261126/待验收-鹿110/实况/鹿110-6-tsukineko2024fan.JPG"
+  },
+  {
+   "platform": "小红书+抖音",
+   "code": null,
+   "work_id": "fav-a05",
+   "file": "~/Pictures/发布/20261210-夜鹿会动Live第2帖/05-月猫2024-紫色光束扇面.MOV",
+   "sha256": "6deb3acf8f5bcf624e7ec785d0e9ac5d0f5b66307d27ab2b0d014f14130edef2",
+   "source": "output/pixel-live-anim3-20261126/待验收-鹿110/实况/鹿110-6-tsukineko2024fan.MOV"
+  },
+  {
+   "platform": "小红书+抖音",
+   "code": null,
+   "work_id": "fav-a01",
+   "file": "~/Pictures/发布/20261210-夜鹿会动Live第2帖/06-月光2022-放射白光.JPG",
+   "sha256": "573e1dd0fc5b8ba56251e707c18dc6bd51caa95153a0deebb503648a5df44254",
+   "source": "output/pixel-live-anim3-20261126/待验收-鹿109-2/实况/鹿109-1-gekkou2022radiance.JPG"
+  },
+  {
+   "platform": "小红书+抖音",
+   "code": null,
+   "work_id": "fav-a01",
+   "file": "~/Pictures/发布/20261210-夜鹿会动Live第2帖/06-月光2022-放射白光.MOV",
+   "sha256": "5dd3a7212b1398051485dfbb190b3af7e064022bbc30e806ad10b7b52a9040e2",
+   "source": "output/pixel-live-anim3-20261126/待验收-鹿109-2/实况/鹿109-1-gekkou2022radiance.MOV"
+  },
+  {
+   "platform": "小红书+抖音",
+   "code": null,
+   "work_id": "fav-a06",
+   "file": "~/Pictures/发布/20261210-夜鹿会动Live第2帖/07-月猫2024-雨とカプチーノ-蓝雨.JPG",
+   "sha256": "e9b2999c2971d5f0b9d292ced067f14479a8841e56d5ccf6a33299ce575a22be",
+   "source": "output/pixel-live-anim3-20261126/待验收-鹿110-2/实况/鹿110-7-tsukineko2024rain.JPG"
+  },
+  {
+   "platform": "小红书+抖音",
+   "code": null,
+   "work_id": "fav-a06",
+   "file": "~/Pictures/发布/20261210-夜鹿会动Live第2帖/07-月猫2024-雨とカプチーノ-蓝雨.MOV",
+   "sha256": "c24ce3510c4b2b7701a0428b541c5dbee94f652ccf78580fcfe9d5bdcc2b114d",
+   "source": "output/pixel-live-anim3-20261126/待验收-鹿110-2/实况/鹿110-7-tsukineko2024rain.MOV"
+  }
+ ]
+}
