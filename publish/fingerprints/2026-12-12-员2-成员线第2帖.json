@@ -1,0 +1,118 @@
+{
+ "post": "成员线第 2 帖【员-2】（5 张 3:4：春泥棒逆光抱吉他、春泥棒纵深同框、逃亡换乐器全乐队、パレード鼓组前景、月光追光 suis 与高台；12-05 本人已删鹿106-3）",
+ "made": "2026-12-12",
+ "tool": "publish/watermark.py",
+ "note": "clean 为未加码原图（output/ 不进 git，别删）；读码：python3 publish/watermark.py read <clean> <可疑图> --k 4",
+ "files": [
+  {
+   "platform": "小红书",
+   "code": 1271,
+   "k": 4,
+   "work_id": "fav-m04",
+   "file": "~/Pictures/发布/20261212-夜鹿成员线第2帖/小红书/01-月猫2024-春泥棒逆光抱吉他.png",
+   "sha256": "94b7bc098cc79b56bb15f74b8de6fcb10acc9d1c5d1bcc6f950ae877d12f33e7",
+   "clean": "output/pixel-member2-20261126/待验收-鹿106/鹿106-2-tsukineko2024backlit.png",
+   "clean_sha256": "5138eed96ac6a5ea9f98951939fc14b3d97f5814d900d5ab3d5cf08fa9bcb4be",
+   "jpeg75_agree": 0.958
+  },
+  {
+   "platform": "抖音",
+   "code": 1272,
+   "k": 4,
+   "work_id": "fav-m04",
+   "file": "~/Pictures/发布/20261212-夜鹿成员线第2帖/抖音/01-月猫2024-春泥棒逆光抱吉他.png",
+   "sha256": "d0d364e362f19e4d4d4ec8404edd521ac283b3e42f726cfc2b9fdafe00ad1e62",
+   "clean": "output/pixel-member2-20261126/待验收-鹿106/鹿106-2-tsukineko2024backlit.png",
+   "clean_sha256": "5138eed96ac6a5ea9f98951939fc14b3d97f5814d900d5ab3d5cf08fa9bcb4be",
+   "jpeg75_agree": 0.958
+  },
+  {
+   "platform": "小红书",
+   "code": 1271,
+   "k": 4,
+   "work_id": "fav-m06",
+   "file": "~/Pictures/发布/20261212-夜鹿成员线第2帖/小红书/02-月猫2024-春泥棒纵深同框.png",
+   "sha256": "532c339992f91c074835ea0daec475d94a80d965ea5737c3c781a86526354929",
+   "clean": "output/pixel-member2-20261126/待验收-鹿107-2/鹿107-4-tsukineko2024depth.png",
+   "clean_sha256": "9dd82fd470ec26f6fe8b707e8b371a21f051546e4e94f0946ca93105864a7cd8",
+   "jpeg75_agree": 0.979
+  },
+  {
+   "platform": "抖音",
+   "code": 1272,
+   "k": 4,
+   "work_id": "fav-m06",
+   "file": "~/Pictures/发布/20261212-夜鹿成员线第2帖/抖音/02-月猫2024-春泥棒纵深同框.png",
+   "sha256": "4d834ea46860c32d2aff8957180be5f9cbc769d08f854f338646640b8d6287b0",
+   "clean": "output/pixel-member2-20261126/待验收-鹿107-2/鹿107-4-tsukineko2024depth.png",
+   "clean_sha256": "9dd82fd470ec26f6fe8b707e8b371a21f051546e4e94f0946ca93105864a7cd8",
+   "jpeg75_agree": 1.0
+  },
+  {
+   "platform": "小红书",
+   "code": 1271,
+   "k": 4,
+   "work_id": "fav-m03",
+   "file": "~/Pictures/发布/20261212-夜鹿成员线第2帖/小红书/03-盗作2025-逃亡换乐器全乐队.png",
+   "sha256": "4c97a0cfb596bb985e1ac1e7de0f1d1e496973fba2cfbc878260409ea8ba5ce9",
+   "clean": "output/pixel-member2-20261126/待验收-鹿108-2/鹿108-8-tousaku2025swap.png",
+   "clean_sha256": "0e0cea566d0601efe6fc32046f00b336a7f6d5783d72bdd6735191c25a689a13",
+   "jpeg75_agree": 1.0
+  },
+  {
+   "platform": "抖音",
+   "code": 1272,
+   "k": 4,
+   "work_id": "fav-m03",
+   "file": "~/Pictures/发布/20261212-夜鹿成员线第2帖/抖音/03-盗作2025-逃亡换乐器全乐队.png",
+   "sha256": "4be17fcfe9013f6222a1e24b0c0af5101ab9cc999817d85430df580693e4ceb2",
+   "clean": "output/pixel-member2-20261126/待验收-鹿108-2/鹿108-8-tousaku2025swap.png",
+   "clean_sha256": "0e0cea566d0601efe6fc32046f00b336a7f6d5783d72bdd6735191c25a689a13",
+   "jpeg75_agree": 1.0
+  },
+  {
+   "platform": "小红书",
+   "code": 1271,
+   "k": 4,
+   "work_id": "fav-m08",
+   "file": "~/Pictures/发布/20261212-夜鹿成员线第2帖/小红书/04-前世2024-パレード鼓组前景.png",
+   "sha256": "bbc2d873f9fd9c2b885b663e063121c65aa2046aa584af61bdeb084b259dfdf7",
+   "clean": "output/pixel-member2-20261126/待验收-鹿107-2/鹿107-6-zense2024drums.png",
+   "clean_sha256": "597127b6cc03f2e4062193663c04efe32fae75f1d9e15866fb4feb1c2490b11c",
+   "jpeg75_agree": 0.958
+  },
+  {
+   "platform": "抖音",
+   "code": 1272,
+   "k": 4,
+   "work_id": "fav-m08",
+   "file": "~/Pictures/发布/20261212-夜鹿成员线第2帖/抖音/04-前世2024-パレード鼓组前景.png",
+   "sha256": "4185dea62aea5c8e17856bbce3b8357e9fd0c346247854542e397ced81ece08b",
+   "clean": "output/pixel-member2-20261126/待验收-鹿107-2/鹿107-6-zense2024drums.png",
+   "clean_sha256": "597127b6cc03f2e4062193663c04efe32fae75f1d9e15866fb4feb1c2490b11c",
+   "jpeg75_agree": 0.979
+  },
+  {
+   "platform": "小红书",
+   "code": 1271,
+   "k": 4,
+   "work_id": "fav-m10",
+   "file": "~/Pictures/发布/20261212-夜鹿成员线第2帖/小红书/05-月光2022-追光suis与高台.png",
+   "sha256": "37e3b07627c796fd352f3bcadd41060df684937c309e423b5d4a7193df323271",
+   "clean": "output/pixel-member2-20261126/待验收-鹿108-2/鹿108-10-gekkou2022spot.png",
+   "clean_sha256": "d4a617a79b466d535152afb3b16691198fd25aedce8d9e55db110681d6be33e7",
+   "jpeg75_agree": 0.958
+  },
+  {
+   "platform": "抖音",
+   "code": 1272,
+   "k": 4,
+   "work_id": "fav-m10",
+   "file": "~/Pictures/发布/20261212-夜鹿成员线第2帖/抖音/05-月光2022-追光suis与高台.png",
+   "sha256": "3a1964c350051c54aa24a8ff39f25c436c673cb96c8c7136f0f9efd7d4f6cd29",
+   "clean": "output/pixel-member2-20261126/待验收-鹿108-2/鹿108-10-gekkou2022spot.png",
+   "clean_sha256": "d4a617a79b466d535152afb3b16691198fd25aedce8d9e55db110681d6be33e7",
+   "jpeg75_agree": 0.958
+  }
+ ]
+}
