@@ -1,0 +1,116 @@
+{
+ "post": "箱动-2：箱庭动图第 2 期 6 张苹果实况（鹿119×6；01 前世 2024 书房烟花当封面）",
+ "made": "2026-12-13",
+ "tool": "output/pixel-anim2-20261121/src/makelive.swift",
+ "note": "实况不加暗码：改 JPG 像素会破坏和 MOV 的配对；两平台同一套；靠 sha256 与源文件对照",
+ "files": [
+  {
+   "platform": "小红书+抖音",
+   "code": null,
+   "board_id": "iso-plan-119-zense2024fire",
+   "file": "~/Pictures/发布/20261213-夜鹿箱庭动图第2期/01-前世2024-花に亡霊-书房烟花.JPG",
+   "sha256": "d3fe4fa347240ccccfaa32831308d30eb7776687dccb4cfdf66866c7227ea981",
+   "source": "output/pixel-iso-anim3-20261126/待验收-鹿119/鹿119-1-zense2024fire-首帧.png",
+   "source_sha256": "4e2df4493d0d20038ff35fb1ec52d9738f001645fab09f057ddae13c8f5b781f"
+  },
+  {
+   "platform": "小红书+抖音",
+   "code": null,
+   "board_id": "iso-plan-119-zense2024fire",
+   "file": "~/Pictures/发布/20261213-夜鹿箱庭动图第2期/01-前世2024-花に亡霊-书房烟花.MOV",
+   "sha256": "f58ae30f619a0644c73d7a24b3087575831195de792d363f108fa4bfec79db6f",
+   "source": "output/pixel-iso-anim3-20261126/待验收-鹿119/鹿119-1-zense2024fire-灯光.mp4",
+   "source_sha256": "4b4d40e959050a8c2761201782faded93fe194fce7cff915f11f96045be0d1af"
+  },
+  {
+   "platform": "小红书+抖音",
+   "code": null,
+   "board_id": "iso-plan-119-zense2024tree",
+   "file": "~/Pictures/发布/20261213-夜鹿箱庭动图第2期/02-前世2024-春泥棒-洋楼红花树.JPG",
+   "sha256": "4242336a177672630f4968ad6d20337506892ad3d4f3c4c460e376ea9c9569db",
+   "source": "output/pixel-iso-anim3-20261126/待验收-鹿119/鹿119-3-zense2024tree-首帧.png",
+   "source_sha256": "2a52fc8950cf1d010ea6876e2182f868b2bfe21b4f8b874410bf34bc52ec6b04"
+  },
+  {
+   "platform": "小红书+抖音",
+   "code": null,
+   "board_id": "iso-plan-119-zense2024tree",
+   "file": "~/Pictures/发布/20261213-夜鹿箱庭动图第2期/02-前世2024-春泥棒-洋楼红花树.MOV",
+   "sha256": "51a4fc404a41259dc0e919c8b4d01b3d5cf43cdd43e527c10b412e7e262f0a5e",
+   "source": "output/pixel-iso-anim3-20261126/待验收-鹿119/鹿119-3-zense2024tree-灯光.mp4",
+   "source_sha256": "463d94fcd8f1d15491e796870632aa5276587e5753a10b794a162928b040aef6"
+  },
+  {
+   "platform": "小红书+抖音",
+   "code": null,
+   "board_id": "iso-plan-119-tsukineko2024suit",
+   "file": "~/Pictures/发布/20261213-夜鹿箱庭动图第2期/03-月猫2024-ブレーメン-黄光小屋.JPG",
+   "sha256": "c95afe8678d22e062b8b68cffff3c693bd6d4dde8507231f09a2801083a3d991",
+   "source": "output/pixel-iso-anim3-20261126/待验收-鹿119/鹿119-2-tsukineko2024suit-首帧.png",
+   "source_sha256": "a4f433e71b3a55e2d5b9d5467de47ad9f56d92e1a9437da321d3c3766c6c1ae7"
+  },
+  {
+   "platform": "小红书+抖音",
+   "code": null,
+   "board_id": "iso-plan-119-tsukineko2024suit",
+   "file": "~/Pictures/发布/20261213-夜鹿箱庭动图第2期/03-月猫2024-ブレーメン-黄光小屋.MOV",
+   "sha256": "c852ba87e953112182adb09cc33954ff68a07d230f84e62e352bf61965a5c321",
+   "source": "output/pixel-iso-anim3-20261126/待验收-鹿119/鹿119-2-tsukineko2024suit-灯光.mp4",
+   "source_sha256": "67d7ea8488c397850cca8f5877d3a0944f6038d59b62ee782766e1fe00957d4a"
+  },
+  {
+   "platform": "小红书+抖音",
+   "code": null,
+   "board_id": "iso-plan-119-gekkou2022moon",
+   "file": "~/Pictures/发布/20261213-夜鹿箱庭动图第2期/04-月光2022-憂一乗-大新月长椅.JPG",
+   "sha256": "50547c3fddb7d98493bff7c48e0f8952b28733af798a843dc0b6e154cc88f9ba",
+   "source": "output/pixel-iso-anim3-20261126/待验收-鹿119/鹿119-4-gekkou2022moon-首帧.png",
+   "source_sha256": "a564f3d0314dee87e1811805745ca33ce266ba98ea5321690f656330da220c64"
+  },
+  {
+   "platform": "小红书+抖音",
+   "code": null,
+   "board_id": "iso-plan-119-gekkou2022moon",
+   "file": "~/Pictures/发布/20261213-夜鹿箱庭动图第2期/04-月光2022-憂一乗-大新月长椅.MOV",
+   "sha256": "83ef5122ed323356910f8e22bcfca3f48d8ea8e050c2c1464da77c2541c33228",
+   "source": "output/pixel-iso-anim3-20261126/待验收-鹿119/鹿119-4-gekkou2022moon-灯光.mp4",
+   "source_sha256": "e1dab4c2379fccdb5bb3d6639b8fe76e1ff2532ea85b7b6c668c25dcf55fb9ee"
+  },
+  {
+   "platform": "小红书+抖音",
+   "code": null,
+   "board_id": "iso-plan-119-tousaku2025steps",
+   "file": "~/Pictures/发布/20261213-夜鹿箱庭动图第2期/05-盗作2025-逃亡-灯笼台阶.JPG",
+   "sha256": "0cc1dee1ab1a5c842f2bfa9a3bd62bdae2620f2f9f8f4227ae030616fb441109",
+   "source": "output/pixel-iso-anim3-20261126/待验收-鹿119/鹿119-5-tousaku2025steps-首帧.png",
+   "source_sha256": "b3ea6cd33a3c5926e0d1fea700cb1fe84c613dfccecf8a0b2b7c8f6ff4bd571e"
+  },
+  {
+   "platform": "小红书+抖音",
+   "code": null,
+   "board_id": "iso-plan-119-tousaku2025steps",
+   "file": "~/Pictures/发布/20261213-夜鹿箱庭动图第2期/05-盗作2025-逃亡-灯笼台阶.MOV",
+   "sha256": "18bcb8da5dafc30aa261e3d5a301a7b0a8aecfbecc95fa3227d0224501866d87",
+   "source": "output/pixel-iso-anim3-20261126/待验收-鹿119/鹿119-5-tousaku2025steps-灯光.mp4",
+   "source_sha256": "5b0aa4ebe4a8af766411bf3776202958dca3e640ee85ffae3aa8132fff186b45"
+  },
+  {
+   "platform": "小红书+抖音",
+   "code": null,
+   "board_id": "iso-plan-119-tousaku2025yatai",
+   "file": "~/Pictures/发布/20261213-夜鹿箱庭动图第2期/06-盗作2025-夜行-苹果糖屋台.JPG",
+   "sha256": "6db458d430c26769ed9152e9373e82f295fe232dc913018d77c6cc14a1e5cb59",
+   "source": "output/pixel-iso-anim3-20261126/待验收-鹿119/鹿119-6-tousaku2025yatai-首帧.png",
+   "source_sha256": "95e54fcb74364663aa1fc15372beaae43abc31f282a49e0c61c650c4c030396b"
+  },
+  {
+   "platform": "小红书+抖音",
+   "code": null,
+   "board_id": "iso-plan-119-tousaku2025yatai",
+   "file": "~/Pictures/发布/20261213-夜鹿箱庭动图第2期/06-盗作2025-夜行-苹果糖屋台.MOV",
+   "sha256": "a0128d7b72230475aacb19d8b6d6dbc98dc3b646f3d2575fd2ac6aad0aafaa57",
+   "source": "output/pixel-iso-anim3-20261126/待验收-鹿119/鹿119-6-tousaku2025yatai-灯光.mp4",
+   "source_sha256": "af93f5b7408e0f7b0046e8a707aa65ef94193568dbc99495078ac8a7973030a5"
+  }
+ ]
+}

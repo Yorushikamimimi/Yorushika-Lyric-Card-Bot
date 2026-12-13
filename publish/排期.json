@@ -102,8 +102,8 @@
    "ref": {
     "post": "箱动-2"
    },
-   "status": "草案",
-   "note": "从 1-09 提前",
+   "status": "已发",
+   "note": "12-13 10:44/10:46 手机实况双端已发并核验入账（6 组苹果实况，见台账）",
    "review": ""
   },
   {
@@ -120,7 +120,7 @@
   {
    "date": "2026-12-15",
    "kind": "image",
-   "title": "塔罗（上）：牌背＋0 愚者–10 命运之轮，12 张",
+   "title": "塔罗（上）：牌背＋0 愚者–6 恋人，8 张",
    "ref": {
     "direction": "pixel-tarot",
     "post": "塔-1",
@@ -132,32 +132,15 @@
      "tarot-03-empress",
      "tarot-04-emperor",
      "tarot-05-hierophant",
-     "tarot-06-lovers",
-     "tarot-07-chariot",
-     "tarot-08-strength",
-     "tarot-09-hermit",
-     "tarot-10-wheel"
+     "tarot-06-lovers"
     ]
    },
    "status": "草案",
-   "note": "从 1-19 提前；默认按牌序拆，发布方可改",
+   "note": "12-12 本人定 23 张塔罗拆 3 帖（8＋8＋7）",
    "review": ""
   },
   {
    "date": "2026-12-16",
-   "kind": "image",
-   "title": "歌里场景 6 张（鹿221-01–06）",
-   "ref": {
-    "cards": [
-     "鹿221"
-    ]
-   },
-   "status": "草案",
-   "note": "预排（12-06 本人：先预排看看）",
-   "review": "发前本人复看"
-  },
-  {
-   "date": "2026-12-17",
    "kind": "image",
    "title": "圣诞帽头像 15 张（鹿148）",
    "ref": {
@@ -166,21 +149,8 @@
     ]
    },
    "status": "草案",
-   "note": "本人 12-05 晚定拆两批：第一批只发 suis 戴圣诞帽头像",
+   "note": "本人 12-05 晚定拆两批：第一批只发 suis 戴圣诞帽头像；12-12 提前至 12-16",
    "review": ""
-  },
-  {
-   "date": "2026-12-18",
-   "kind": "short",
-   "title": "鹿212 五场巡演长卷",
-   "ref": {
-    "cards": [
-     "鹿212"
-    ]
-   },
-   "status": "草案",
-   "note": "",
-   "review": "发前本人复看"
   },
   {
    "date": "2026-12-19",
@@ -225,26 +195,23 @@
   {
    "date": "2026-12-22",
    "kind": "image",
-   "title": "塔罗（下）：11 正义–21 世界，11 张",
+   "title": "塔罗（中）：7 战车–14 节制，8 张",
    "ref": {
     "direction": "pixel-tarot",
     "post": "塔-2",
     "items": [
+     "tarot-07-chariot",
+     "tarot-08-strength",
+     "tarot-09-hermit",
+     "tarot-10-wheel",
      "tarot-11-justice",
      "tarot-12-hangedman",
      "tarot-13-death",
-     "tarot-14-temperance",
-     "tarot-15-devil",
-     "tarot-16-tower",
-     "tarot-17-star",
-     "tarot-18-moon",
-     "tarot-19-sun",
-     "tarot-20-judgement",
-     "tarot-21-world"
+     "tarot-14-temperance"
     ]
    },
    "status": "草案",
-   "note": "从 1-26 提前",
+   "note": "12-12 本人定 23 张塔罗拆 3 帖（8＋8＋7）",
    "review": ""
   },
   {
@@ -395,16 +362,24 @@
   },
   {
    "date": "2027-01-03",
-   "kind": "short",
-   "title": "鹿171 suis 设置菜单",
+   "kind": "image",
+   "title": "塔罗（下）：15 恶魔–21 世界，7 张",
    "ref": {
-    "cards": [
-     "鹿171"
+    "direction": "pixel-tarot",
+    "post": "塔-3",
+    "items": [
+     "tarot-15-devil",
+     "tarot-16-tower",
+     "tarot-17-star",
+     "tarot-18-moon",
+     "tarot-19-sun",
+     "tarot-20-judgement",
+     "tarot-21-world"
     ]
    },
    "status": "草案",
-   "note": "",
-   "review": "发前本人复看"
+   "note": "12-12 本人定 23 张塔罗拆 3 帖（8＋8＋7）；原 1-03 鹿171 顺移至 1-27",
+   "review": ""
   },
   {
    "date": "2027-01-04",
@@ -701,6 +676,19 @@
    },
    "status": "草案",
    "note": "",
+   "review": "发前本人复看"
+  },
+  {
+   "date": "2027-01-27",
+   "kind": "short",
+   "title": "鹿171 suis 设置菜单",
+   "ref": {
+    "cards": [
+     "鹿171"
+    ]
+   },
+   "status": "草案",
+   "note": "原 1-03，让位塔罗（下）",
    "review": "发前本人复看"
   },
   {

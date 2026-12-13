@@ -771,7 +771,8 @@
         "pixel-iso-anim3-20261126/待验收-鹿119/鹿119-1-zense2024fire-灯光.mp4",
         "pixel-iso-anim3-20261126/待验收-鹿119/鹿119-1-zense2024fire-逐帧条.png",
         "pixel-iso4-20261126/待验收-鹿102/鹿102-1-zense2024fire-箱庭.png"
-      ]
+      ],
+      "ledger_match": "iso-plan-119-zense2024fire"
     },
     {
       "id": "iso-plan-119-tsukineko2024suit",
@@ -791,7 +792,8 @@
         "pixel-iso-anim3-20261126/待验收-鹿119/鹿119-2-tsukineko2024suit-灯光.mp4",
         "pixel-iso-anim3-20261126/待验收-鹿119/鹿119-2-tsukineko2024suit-逐帧条.png",
         "pixel-iso4-20261126/待验收-鹿102/鹿102-2-tsukineko2024suit-箱庭.png"
-      ]
+      ],
+      "ledger_match": "iso-plan-119-tsukineko2024suit"
     },
     {
       "id": "iso-plan-119-zense2024tree",
@@ -811,7 +813,8 @@
         "pixel-iso-anim3-20261126/待验收-鹿119/鹿119-3-zense2024tree-灯光.mp4",
         "pixel-iso-anim3-20261126/待验收-鹿119/鹿119-3-zense2024tree-逐帧条.png",
         "pixel-iso4-20261126/待验收-鹿103/鹿103-3-zense2024tree-箱庭.png"
-      ]
+      ],
+      "ledger_match": "iso-plan-119-zense2024tree"
     },
     {
       "id": "iso-plan-119-gekkou2022moon",
@@ -831,7 +834,8 @@
         "pixel-iso-anim3-20261126/待验收-鹿119/鹿119-4-gekkou2022moon-灯光.mp4",
         "pixel-iso-anim3-20261126/待验收-鹿119/鹿119-4-gekkou2022moon-逐帧条.png",
         "pixel-iso4-20261126/待验收-鹿103/鹿103-4-gekkou2022moon-箱庭.png"
-      ]
+      ],
+      "ledger_match": "iso-plan-119-gekkou2022moon"
     },
     {
       "id": "iso-plan-119-tousaku2025steps",
@@ -851,7 +855,8 @@
         "pixel-iso-anim3-20261126/待验收-鹿119/鹿119-5-tousaku2025steps-灯光.mp4",
         "pixel-iso-anim3-20261126/待验收-鹿119/鹿119-5-tousaku2025steps-逐帧条.png",
         "pixel-iso4-20261126/待验收-鹿104/鹿104-5-tousaku2025steps-箱庭.png"
-      ]
+      ],
+      "ledger_match": "iso-plan-119-tousaku2025steps"
     },
     {
       "id": "iso-plan-119-tousaku2025yatai",
@@ -871,7 +876,8 @@
         "pixel-iso-anim3-20261126/待验收-鹿119/鹿119-6-tousaku2025yatai-灯光.mp4",
         "pixel-iso-anim3-20261126/待验收-鹿119/鹿119-6-tousaku2025yatai-逐帧条.png",
         "pixel-iso4-20261126/待验收-鹿104/鹿104-6-tousaku2025yatai-箱庭.png"
-      ]
+      ],
+      "ledger_match": "iso-plan-119-tousaku2025yatai"
     },
     {
       "id": "rpg-l80-1",
