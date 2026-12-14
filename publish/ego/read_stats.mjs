@@ -1,4 +1,4 @@
-// 读数据：只读抖音、小红书后台，按帖输出 日期｜标题｜数字。不点任何按钮。
+// 读数据：只读抖音、小红书后台、X 主页和 Instagram 成效分析页，按帖输出 日期｜标题｜数字。不点任何按钮。X、IG 行最新累计由本脚本直接写台账。
 // 跑法：sh publish/ego/run.sh read_stats [输出.csv]（ARGS[0] 可省，省了只打印）
 const SPACE = "夜鹿-四平台后台数据（常驻）";
 const entry = (await listTaskSpaces()).find((s) => s.name === SPACE);
@@ -62,6 +62,81 @@ const out = [];
   console.log(`小红书：读到 ${n} 篇，后台显示 ${total} 篇 ${n === total ? "✓" : "✗ 条数对不上"}`);
 }
 
+// X：主页时间线（12-14 加）。免费号没有单帖后台，数取自主页每条帖子页面数据里的 tweet 对象（只读）：
+// views＝浏览、likes＝favorite_count、saves＝bookmark_count、comments＝reply_count（含自己那条曲目回复）、
+// shares＝retweet_count＋quote_count（X 界面「转发」数）。自回复（in_reply_to 有值）只计数不入表。
+// 「后台显示」是主页头的「N posts」，含自回复；读到的正帖＋自回复应等于它。
+{
+  const t0 = tabs.find((x) => x.url.includes("x.com"));
+  if (!t0) throw new Error("Space 里没有 x.com 标签页");
+  const p = task.page(t0.label);
+  await p.goto("https://x.com/Yorushikamimi/with_replies", { timeout: 45000 }); // 「帖子」页会把部分自回复折叠掉，「回复」页才全
+  await p.waitForTimeout(5000);
+  const head = await text(p);
+  if (/Sign in|Log in|登录/.test(head.slice(0, 1500)) && !/Edit profile|编辑个人资料/.test(head)) { await task.handOff(); throw new Error("X 要重新登录：请本人在 Space 里登录后再跑"); }
+  const total = +((head.match(/([\d,]+) posts/) || [])[1] || "").replace(/,/g, "");
+  const seen = new Map();
+  const grab = () => p.evaluate(() => [...document.querySelectorAll("article")].map((a) => {
+    const k = Object.keys(a).find((k) => k.startsWith("__reactFiber"));
+    for (let f = a[k], d = 0; f && d < 60; f = f.return, d++) {
+      const tw = f.memoizedProps && f.memoizedProps.tweet;
+      if (tw && tw.id_str) return { id: tw.id_str, reply: tw.in_reply_to_status_id_str || "", created: tw.created_at, user: tw.user && (tw.user.screen_name || (tw.user.legacy && tw.user.legacy.screen_name)) || "", text: (tw.full_text || "").split("\n")[0], views: tw.views && tw.views.count, likes: tw.favorite_count, saves: tw.bookmark_count, comments: tw.reply_count, shares: (tw.retweet_count || 0) + (tw.quote_count || 0) };
+    }
+    return null;
+  }).filter(Boolean));
+  for (let i = 0, still = 0; i < 40 && still < 3; i++) {
+    const before = seen.size;
+    for (const r of await grab()) seen.set(r.id, r);
+    still = seen.size === before ? still + 1 : 0;
+    await p.mouse.move(700, 500); await p.mouse.wheel(0, 2500); await p.waitForTimeout(1500);
+  }
+  await p.goto("https://x.com/Yorushikamimi", { timeout: 45000 }); // 放回主页
+  const mine = [...seen.values()].filter((r) => !r.user || r.user === "Yorushikamimi");
+  const posts = mine.filter((r) => !r.reply), replies = mine.length - posts.length;
+  for (const r of posts) {
+    const d = new Date(Date.parse(r.created) + 8 * 3600e3); // 北京时间
+    out.push({ platform: "X", date: d.toISOString().slice(0, 10), time: d.toISOString().slice(11, 16), title: r.text.trim(), url: `https://x.com/Yorushikamimi/status/${r.id}`, views: r.views ?? "", likes: r.likes, saves: r.saves, comments: r.comments, shares: r.shares });
+  }
+  console.log(`X：读到 ${posts.length} 篇（另自回复 ${replies} 条），后台显示 ${total} 篇 ${posts.length + replies === total ? "✓" : "✗ 条数对不上"}`);
+}
+
+// Instagram（12-14 本人允许看「查看成效分析」后加）：那个按钮其实是跳到 /insights/media/<编号>/ 的只读页，
+// 脚本直接打开这个地址（编号由帖子短码换算），不点按钮。个人账号，免费；页面给获赞、评论、收藏、分享，
+// 浏览量显示「--」（12-14 七帖都是），按规则读不到就留空。「后台显示」是主页头「N帖子」。
+{
+  const t0 = tabs.find((x) => x.url.includes("instagram.com"));
+  if (!t0) throw new Error("Space 里没有 instagram.com 标签页");
+  const p = task.page(t0.label);
+  await p.goto("https://www.instagram.com/yorushikamimimi/", { timeout: 45000 });
+  await p.waitForTimeout(5000);
+  let t = await text(p);
+  if (!/编辑主页|Edit profile/.test(t)) { await task.handOff(); throw new Error("Instagram 要重新登录：请本人在 Space 里登录后再跑"); }
+  const total = +((t.match(/([\d,]+)\s*帖子/) || t.match(/([\d,]+)\s*posts/) || [])[1] || "").replace(/,/g, "");
+  const codes = new Set();
+  for (let i = 0, still = 0; i < 20 && still < 3; i++) {
+    const b = codes.size;
+    for (const h of await p.evaluate(() => [...document.querySelectorAll('a[href*="/p/"],a[href*="/reel/"]')].map((a) => a.getAttribute("href")))) { const m = h.match(/\/(?:p|reel)\/([\w-]+)/); if (m) codes.add(m[1]); }
+    still = codes.size === b ? still + 1 : 0;
+    if (codes.size >= total) break;
+    await p.mouse.move(700, 500); await p.mouse.wheel(0, 2500); await p.waitForTimeout(1500);
+  }
+  const A = "ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789-_";
+  const mediaId = (sc) => { let n = 0n; for (const c of sc.slice(0, 11)) n = n * 64n + BigInt(A.indexOf(c)); return n.toString(); };
+  const num = (s, re) => { const v = (s.match(re) || [])[1]; return v === undefined || v === "--" ? "" : v.replace(/,/g, ""); };
+  let n = 0;
+  for (const sc of codes) {
+    await p.goto(`https://www.instagram.com/insights/media/${mediaId(sc)}/`, { timeout: 45000 });
+    await p.waitForFunction(() => /获赞数\n[\d,]+/.test(document.body.innerText), undefined, { timeout: 20000 }).catch(() => {});
+    const s = await text(p);
+    const r = { platform: "Instagram", date: "", time: "", title: "", url: `https://www.instagram.com/yorushikamimimi/p/${sc}/`,
+      views: num(s, /浏览量\n浏览量\n(\S+)/), likes: num(s, /获赞数\n(\S+)/), comments: num(s, /评论数\n(\S+)/), saves: num(s, /收藏次数\n(\S+)/), shares: num(s, /分享次数\n(\S+)/) };
+    if (r.likes === "") console.log(`  Instagram ${sc}：成效分析页没读到数`); else n++;
+    out.push(r);
+  }
+  await p.goto("https://www.instagram.com/yorushikamimimi/", { timeout: 45000 }); // 放回主页
+  console.log(`Instagram：读到 ${n} 篇，后台显示 ${total} 篇 ${n === total && codes.size === total ? "✓" : "✗ 条数对不上"}`);
+}
+
 await task.finish({ keep });
 
 // 对台账：先按 平台＋日期＋标题 精确对；没对上的，同平台同日只剩一条台账行和一条后台帖时直接配对
@@ -88,6 +163,24 @@ await task.finish({ keep });
     console.log(`${plat}：台账对上 ${ok}/${os.length} 篇 ${ok === os.length && !miss.length ? "✓" : "✗"}${miss.length ? "；台账里没读到：" + miss.join("、") : ""}`);
     for (const o of os.filter((o) => o.match)) console.log(`  按日期配对：后台「${o.title}」→ 台账「${o.ledger_title}」`);
   }
+  // X、Instagram 按链接里的帖子编号对台账（X 的 status 编号、IG 的 /p/ 短码）；对不上的两边都列出来，不硬配
+  const pk = (u) => (String(u).match(/status\/(\d+)|\/(?:p|reel)\/([\w-]+)/) || []).slice(1).find(Boolean);
+  for (const plat of ["X", "Instagram"]) {
+    const ledP = rows.filter((r) => r[ix("platform")] === plat).map((r) => ({ date: r[ix("date")], title: r[ix("title")].trim(), id: pk(r[ix("url")]), used: false }));
+    const os = out.filter((o) => o.platform === plat);
+    for (const o of os) { const l = ledP.find((x) => !x.used && x.id && x.id === pk(o.url)); if (l) { l.used = true; o.ledger_title = l.title; if (!o.date) o.date = l.date; else if (l.date !== o.date) o.date_note = `台账日期 ${l.date}`; } }
+    const ok = os.filter((o) => o.ledger_title).length, miss = ledP.filter((x) => !x.used);
+    console.log(`${plat}：台账对上 ${ok}/${os.length} 篇 ${ok === os.length && !miss.length ? "✓" : "✗"}${miss.length ? "；台账里没读到：" + miss.map((x) => `${x.date} ${x.title}`).join("、") : ""}`);
+    for (const o of os.filter((o) => !o.ledger_title)) console.log(`  后台有、台账没有：${o.date || "日期未知"} ${o.url}「${o.title}」`);
+    for (const o of os.filter((o) => o.date_note)) console.log(`  日期不一致（按链接已对上）：${o.date} ${o.ledger_title}（${o.date_note}）`);
+  }
+}
+// X、IG 最新累计：read_stats 自己写台账 X／Instagram 行的 views/likes/saves/comments/shares/read_date（定时任务只写抖音、小红书），见 ledger_snap.mjs
+{
+  const { fillLatest } = await import(`${HERE}/ledger_snap.mjs`);
+  const d = new Date(), today = `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, "0")}-${String(d.getDate()).padStart(2, "0")}`;
+  const log = await fillLatest(`${HERE}/../ledger.csv`, out.filter((o) => ["X", "Instagram"].includes(o.platform)), today);
+  console.log(`X／IG 最新累计：${log.join("；")}`);
 }
 // 三天／七天快照：满 3 天、满 7 天（各宽限 2 天）那次读数写进台账 d3_*／d7_*，已有值不覆盖，见 ledger_snap.mjs
 {
@@ -96,7 +189,7 @@ await task.finish({ keep });
   const log = await fillSnapshots(`${HERE}/../ledger.csv`, out, today);
   console.log(log.length ? `快照：\n  ${log.join("\n  ")}` : "快照：今天没有满 3／7 天要写的帖");
 }
-const cols = ["platform", "date", "time", "title", "ledger_title", "views", "likes", "saves", "comments", "shares"];
+const cols = ["platform", "date", "time", "title", "ledger_title", "url", "views", "likes", "saves", "comments", "shares"];
 const csv = [cols.join(","), ...out.map((r) => cols.map((c) => `"${String(r[c] ?? "").replace(/"/g, '""')}"`).join(","))].join("\n") + "\n";
 if (ARGS[0]) { const fs = await import("node:fs/promises"); await fs.writeFile(ARGS[0], csv); console.log(`已写 ${ARGS[0]}`); }
 console.log(csv);
