@@ -911,7 +911,8 @@
       ],
       "versions": 1,
       "disposition": "待排发",
-      "note": "【会-4】分帖定稿 11-27 本人，见 publish/分帖草案-20261127.md；dress＋kitani；台词官网核验通过"
+      "note": "【会-4】分帖定稿 11-27 本人，见 publish/分帖草案-20261127.md；dress＋kitani；台词官网核验通过",
+      "ledger_match": "rpg-l83-1"
     },
     {
       "id": "rpg-l83-2",
@@ -928,7 +929,8 @@
       ],
       "versions": 1,
       "disposition": "待排发",
-      "note": "【会-4】分帖定稿 11-27 本人，见 publish/分帖草案-20261127.md；下半场 white 白裙＋n-buna 同框"
+      "note": "【会-4】分帖定稿 11-27 本人，见 publish/分帖草案-20261127.md；下半场 white 白裙＋n-buna 同框",
+      "ledger_match": "rpg-l83-2"
     },
     {
       "id": "rpg-l83-3",
@@ -945,7 +947,8 @@
       ],
       "versions": 1,
       "disposition": "待排发",
-      "note": "【会-4】分帖定稿 11-27 本人，见 publish/分帖草案-20261127.md；下半场 blouse 奶白衬衫独唱"
+      "note": "【会-4】分帖定稿 11-27 本人，见 publish/分帖草案-20261127.md；下半场 blouse 奶白衬衫独唱",
+      "ledger_match": "rpg-l83-3"
     },
     {
       "id": "rpg-l83-4",
@@ -962,7 +965,8 @@
       ],
       "versions": 1,
       "disposition": "待排发",
-      "note": "【会-4】分帖定稿 11-27 本人，见 publish/分帖草案-20261127.md；下半场 haori 梅紫长袍＋n-buna"
+      "note": "【会-4】分帖定稿 11-27 本人，见 publish/分帖草案-20261127.md；下半场 haori 梅紫长袍＋n-buna",
+      "ledger_match": "rpg-l83-4"
     },
     {
       "id": "rpg-l84-1",
@@ -1015,7 +1019,8 @@
       ],
       "versions": 1,
       "disposition": "待排发",
-      "note": "【会-4】分帖定稿 11-27 本人，见 publish/分帖草案-20261127.md；红裙×2＋白裙×2，时间码均对上半场"
+      "note": "【会-4】分帖定稿 11-27 本人，见 publish/分帖草案-20261127.md；红裙×2＋白裙×2，时间码均对上半场",
+      "ledger_match": "rpg-l87-1"
     },
     {
       "id": "rpg-l87-2",
@@ -1085,7 +1090,8 @@
       ],
       "versions": 1,
       "disposition": "待排发",
-      "note": "【会-4】分帖定稿 11-27 本人，见 publish/分帖草案-20261127.md；Lv52 红长裙＋白大蝴蝶结"
+      "note": "【会-4】分帖定稿 11-27 本人，见 publish/分帖草案-20261127.md；Lv52 红长裙＋白大蝴蝶结",
+      "ledger_match": "rpg-l88-3"
     },
     {
       "id": "rpg-l88-4",
@@ -8925,19 +8931,22 @@
       "batch": "朗诵过场 CG · 月光 Poetry（鹿116 · 6 幕已通过）",
       "title": "月光 2022 · Poetry 雨の街について② 过场 CG（鹿116）",
       "media": "pixel-rpg-cg-20261126/待验收-鹿116/鹿116-4-C04-CG.png",
-      "note": "【会-4】分帖定稿 11-27 本人，见 publish/分帖草案-20261127.md；暖橙波斯菊花海"
+      "note": "【会-4】分帖定稿 11-27 本人，见 publish/分帖草案-20261127.md；暖橙波斯菊花海",
+      "ledger_match": "fav-c04"
     },
     "fav-c05": {
       "batch": "朗诵过场 CG · 月光 Poetry（鹿116 · 6 幕已通过）",
       "title": "月光 2022 · Poetry ヴィスビーにて 过场 CG（鹿116）",
       "media": "pixel-rpg-cg-20261126/待验收-鹿116/鹿116-5-C05-CG.png",
-      "note": "【会-4】分帖定稿 11-27 本人，见 publish/分帖草案-20261127.md；灰墙窗前黑猫背影（高人气过场 CG）"
+      "note": "【会-4】分帖定稿 11-27 本人，见 publish/分帖草案-20261127.md；灰墙窗前黑猫背影（高人气过场 CG）",
+      "ledger_match": "fav-c05"
     },
     "fav-c06": {
       "batch": "朗诵过场 CG · 月光 Poetry（鹿116 · 6 幕已通过）",
       "title": "月光 2022 · Poetry 走馬灯 过场 CG（鹿116）",
       "media": "pixel-rpg-cg-20261126/待验收-鹿116/鹿116-6-C06-CG.png",
-      "note": "【会-4】分帖定稿 11-27 本人，见 publish/分帖草案-20261127.md；水滴蓝色玻璃折光（终章前诗朗诵 CG）"
+      "note": "【会-4】分帖定稿 11-27 本人，见 publish/分帖草案-20261127.md；水滴蓝色玻璃折光（终章前诗朗诵 CG）",
+      "ledger_match": "fav-c06"
     },
     "fav-c07": {
       "batch": "过场 CG · 盗作与月猫（鹿117 · 6 幕已通过）",

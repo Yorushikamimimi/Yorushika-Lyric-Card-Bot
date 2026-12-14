@@ -1,0 +1,188 @@
+{
+ "post": "会-4：假 RPG 混发第 4 帖 9 张（鹿83 四场会話 Vol.1、鹿116 月光 Poetry 后 3 幕过场 CG、鹿88 前世 2024 ステータス、鹿87 前世 2024 セーブ；01 月光パレード当封面）",
+ "made": "2026-12-14",
+ "tool": "publish/watermark.py",
+ "note": "clean 为未加码原图（output/ 不进 git，发帖前别删）；读码：python3 publish/watermark.py read <clean> <可疑图> --k 4；编号 128＝顺延员-2（127）",
+ "files": [
+  {
+   "platform": "小红书",
+   "code": 1281,
+   "k": 4,
+   "file": "~/Pictures/发布/20261214-夜鹿假RPG第4帖/小红书/01-月光2022-パレード-会話.png",
+   "sha256": "e97788e5c05f874ac377be70bba60ab2308e36b477483b4950779a31a7b5be2b",
+   "clean": "output/pixel-rpg-talk-20261125/待验收-鹿83/鹿83-1-月光-会話.png",
+   "clean_sha256": "7176b433c3a266323528ef040e17259f0feea9e94df9eeb70de8594c46ec19cf",
+   "jpeg75_agree": 0.979
+  },
+  {
+   "platform": "抖音",
+   "code": 1282,
+   "k": 4,
+   "file": "~/Pictures/发布/20261214-夜鹿假RPG第4帖/抖音/01-月光2022-パレード-会話.png",
+   "sha256": "a85b43475093a9ab447ae44be35e2e95866a861871f95b393f5993ec3df57ae5",
+   "clean": "output/pixel-rpg-talk-20261125/待验收-鹿83/鹿83-1-月光-会話.png",
+   "clean_sha256": "7176b433c3a266323528ef040e17259f0feea9e94df9eeb70de8594c46ec19cf",
+   "jpeg75_agree": 0.979
+  },
+  {
+   "platform": "小红书",
+   "code": 1281,
+   "k": 4,
+   "file": "~/Pictures/发布/20261214-夜鹿假RPG第4帖/小红书/02-前世2024-春泥棒-会話.png",
+   "sha256": "08a19291cd971af71a24a8c44f65592a248e1cdb91543e8e4beed02c142b7f39",
+   "clean": "output/pixel-rpg-talk-20261125/待验收-鹿83/鹿83-2-前世-会話.png",
+   "clean_sha256": "013f87e1a0c09b11ec99a8328bd33b8f9ecf7eea865dd4e4da428fb50dd89342",
+   "jpeg75_agree": 1.0
+  },
+  {
+   "platform": "抖音",
+   "code": 1282,
+   "k": 4,
+   "file": "~/Pictures/发布/20261214-夜鹿假RPG第4帖/抖音/02-前世2024-春泥棒-会話.png",
+   "sha256": "0c581ddd73b06b181dadd13331a68e413a7f2a48d7d05f90b6730b58d80ec2b6",
+   "clean": "output/pixel-rpg-talk-20261125/待验收-鹿83/鹿83-2-前世-会話.png",
+   "clean_sha256": "013f87e1a0c09b11ec99a8328bd33b8f9ecf7eea865dd4e4da428fb50dd89342",
+   "jpeg75_agree": 1.0
+  },
+  {
+   "platform": "小红书",
+   "code": 1281,
+   "k": 4,
+   "file": "~/Pictures/发布/20261214-夜鹿假RPG第4帖/小红书/03-月猫2024-斜陽-会話.png",
+   "sha256": "c62dcb815c88d89c1c6f0a7c60496157045554b8f83132012420485279db505a",
+   "clean": "output/pixel-rpg-talk-20261125/待验收-鹿83/鹿83-3-月と猫-会話.png",
+   "clean_sha256": "57335bd02f34d0262742a679c1dd35c82a96c26d578e716b8787814cb77755ca",
+   "jpeg75_agree": 1.0
+  },
+  {
+   "platform": "抖音",
+   "code": 1282,
+   "k": 4,
+   "file": "~/Pictures/发布/20261214-夜鹿假RPG第4帖/抖音/03-月猫2024-斜陽-会話.png",
+   "sha256": "00668972afbbb5f855b32ace5c32e5e42768cfe2309c4cb0e4d54cf43cc2b9bf",
+   "clean": "output/pixel-rpg-talk-20261125/待验收-鹿83/鹿83-3-月と猫-会話.png",
+   "clean_sha256": "57335bd02f34d0262742a679c1dd35c82a96c26d578e716b8787814cb77755ca",
+   "jpeg75_agree": 0.979
+  },
+  {
+   "platform": "小红书",
+   "code": 1281,
+   "k": 4,
+   "file": "~/Pictures/发布/20261214-夜鹿假RPG第4帖/小红书/04-盗作2025-嘘月-会話.png",
+   "sha256": "d94734e40a3ce0d0b4e03abf28c03ba8d1b77af078fda5b22a3856c9aee6d1de",
+   "clean": "output/pixel-rpg-talk-20261125/待验收-鹿83/鹿83-4-盗作-会話.png",
+   "clean_sha256": "5b998e7e45ba7b737f0eb857f67e6f643833ce9f417ff632a2aecc4ef0f7c002",
+   "jpeg75_agree": 1.0
+  },
+  {
+   "platform": "抖音",
+   "code": 1282,
+   "k": 4,
+   "file": "~/Pictures/发布/20261214-夜鹿假RPG第4帖/抖音/04-盗作2025-嘘月-会話.png",
+   "sha256": "32e4e971071b233b9334c04cd107c9f6000e93ed58b46110ec777dad938fddf2",
+   "clean": "output/pixel-rpg-talk-20261125/待验收-鹿83/鹿83-4-盗作-会話.png",
+   "clean_sha256": "5b998e7e45ba7b737f0eb857f67e6f643833ce9f417ff632a2aecc4ef0f7c002",
+   "jpeg75_agree": 1.0
+  },
+  {
+   "platform": "小红书",
+   "code": 1281,
+   "k": 4,
+   "file": "~/Pictures/发布/20261214-夜鹿假RPG第4帖/小红书/05-月光2022-雨の街について2-CG.png",
+   "sha256": "31295ed36a75ddd5f2afb80b5936d170f635d75b8a731c88d378d13d75229e93",
+   "clean": "output/pixel-rpg-cg-20261126/待验收-鹿116/鹿116-4-C04-CG.png",
+   "clean_sha256": "bf060c182257962eece85464ed31ede9c38f0186f28b2874ea88cf109b7d15e9",
+   "jpeg75_agree": 0.979
+  },
+  {
+   "platform": "抖音",
+   "code": 1282,
+   "k": 4,
+   "file": "~/Pictures/发布/20261214-夜鹿假RPG第4帖/抖音/05-月光2022-雨の街について2-CG.png",
+   "sha256": "b4a16eee0775b0db5f2da61f63aff9655d010c5ead3cb5d20c1c3400f53abc29",
+   "clean": "output/pixel-rpg-cg-20261126/待验收-鹿116/鹿116-4-C04-CG.png",
+   "clean_sha256": "bf060c182257962eece85464ed31ede9c38f0186f28b2874ea88cf109b7d15e9",
+   "jpeg75_agree": 0.979
+  },
+  {
+   "platform": "小红书",
+   "code": 1281,
+   "k": 4,
+   "file": "~/Pictures/发布/20261214-夜鹿假RPG第4帖/小红书/06-月光2022-ヴィスビーにて-CG.png",
+   "sha256": "435cd8db9260035240e7744f80bf6681482d4c41b5041d98ed0644f4d481ac0f",
+   "clean": "output/pixel-rpg-cg-20261126/待验收-鹿116/鹿116-5-C05-CG.png",
+   "clean_sha256": "26d0c13c00b465a3b0ffb69358e2cdebbcd881ea52669002f2251d24e445a0d4",
+   "jpeg75_agree": 1.0
+  },
+  {
+   "platform": "抖音",
+   "code": 1282,
+   "k": 4,
+   "file": "~/Pictures/发布/20261214-夜鹿假RPG第4帖/抖音/06-月光2022-ヴィスビーにて-CG.png",
+   "sha256": "52daa3fa4a04e463cdeaa4983e34f7c2c791227c4fa40f187df695fc5a9a0b29",
+   "clean": "output/pixel-rpg-cg-20261126/待验收-鹿116/鹿116-5-C05-CG.png",
+   "clean_sha256": "26d0c13c00b465a3b0ffb69358e2cdebbcd881ea52669002f2251d24e445a0d4",
+   "jpeg75_agree": 1.0
+  },
+  {
+   "platform": "小红书",
+   "code": 1281,
+   "k": 4,
+   "file": "~/Pictures/发布/20261214-夜鹿假RPG第4帖/小红书/07-月光2022-走馬灯-CG.png",
+   "sha256": "e6e6a92f719526085a4b736b146f0e076e76482452dde4f078abf725af1c8988",
+   "clean": "output/pixel-rpg-cg-20261126/待验收-鹿116/鹿116-6-C06-CG.png",
+   "clean_sha256": "dc9384f0c2446af049bebf2a2a99b182771a316e8b0d3e3c0c34d6a4b7b5193e",
+   "jpeg75_agree": 1.0
+  },
+  {
+   "platform": "抖音",
+   "code": 1282,
+   "k": 4,
+   "file": "~/Pictures/发布/20261214-夜鹿假RPG第4帖/抖音/07-月光2022-走馬灯-CG.png",
+   "sha256": "4fd13a908e076e69130079968d6fc4779b48152a40b1f4fd241d2126a3809002",
+   "clean": "output/pixel-rpg-cg-20261126/待验收-鹿116/鹿116-6-C06-CG.png",
+   "clean_sha256": "dc9384f0c2446af049bebf2a2a99b182771a316e8b0d3e3c0c34d6a4b7b5193e",
+   "jpeg75_agree": 1.0
+  },
+  {
+   "platform": "小红书",
+   "code": 1281,
+   "k": 4,
+   "file": "~/Pictures/发布/20261214-夜鹿假RPG第4帖/小红书/08-前世2024-ステータス.png",
+   "sha256": "9dc88d2b1ba7d7735720ee6fb1a7620a15a46d1aa08772ff8aa642bdbc96742a",
+   "clean": "output/pixel-rpg-status-20261125/待验收-鹿88/鹿88-3-zense2024-ステータス.png",
+   "clean_sha256": "5940b74a336cc8792877d2ad51c6762bd7cec21c979803fcf96bc7479c27f5bd",
+   "jpeg75_agree": 1.0
+  },
+  {
+   "platform": "抖音",
+   "code": 1282,
+   "k": 4,
+   "file": "~/Pictures/发布/20261214-夜鹿假RPG第4帖/抖音/08-前世2024-ステータス.png",
+   "sha256": "865aa5355ed6a75b11d91b6c189bdd15c158039fb3a2899117aa5c6c899d4d75",
+   "clean": "output/pixel-rpg-status-20261125/待验收-鹿88/鹿88-3-zense2024-ステータス.png",
+   "clean_sha256": "5940b74a336cc8792877d2ad51c6762bd7cec21c979803fcf96bc7479c27f5bd",
+   "jpeg75_agree": 1.0
+  },
+  {
+   "platform": "小红书",
+   "code": 1281,
+   "k": 4,
+   "file": "~/Pictures/发布/20261214-夜鹿假RPG第4帖/小红书/09-前世2024-セーブ.png",
+   "sha256": "d88373a04eb996539a8db939bff5d187b1f4c72446532d499fa7b5b37c6d1fb2",
+   "clean": "output/pixel-rpg-save-solo2-20261125/待验收-鹿87/鹿87-1-zense2024-セーブ.png",
+   "clean_sha256": "47acef0482f9fa82a56544567d62d38e8112204ecfcf32247056e529f1833e19",
+   "jpeg75_agree": 1.0
+  },
+  {
+   "platform": "抖音",
+   "code": 1282,
+   "k": 4,
+   "file": "~/Pictures/发布/20261214-夜鹿假RPG第4帖/抖音/09-前世2024-セーブ.png",
+   "sha256": "ef8987e06a7208d6243ac68151a65ee3a107785d799b31a5613e70662ae0499f",
+   "clean": "output/pixel-rpg-save-solo2-20261125/待验收-鹿87/鹿87-1-zense2024-セーブ.png",
+   "clean_sha256": "47acef0482f9fa82a56544567d62d38e8112204ecfcf32247056e529f1833e19",
+   "jpeg75_agree": 1.0
+  }
+ ]
+}
