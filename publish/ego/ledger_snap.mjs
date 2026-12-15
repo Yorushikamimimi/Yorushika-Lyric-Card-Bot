@@ -53,6 +53,10 @@ export async function fillLatest(ledgerPath, out, today) {
   let n = 0; const log = [];
   for (const o of out) {
     if (!["X", "Instagram"].includes(o.platform) || !o.ledger_title || !sid(o.url)) continue;
+    if (COLS.every((c) => o[c] === undefined || o[c] === null || String(o[c]).trim() === "")) {
+      log.push(`跳过 ${o.date || ""}「${o.ledger_title}」：未读到任何数字，保留旧值`);
+      continue;
+    }
     const li = lines.findIndex((l, i) => { if (!i) return false; const f = l.split(","); return f[ix("platform")] === o.platform && sid(f[ix("url")]) === sid(o.url); });
     if (li < 0) continue;
     const cr = lines[li].endsWith("\r") ? "\r" : "";

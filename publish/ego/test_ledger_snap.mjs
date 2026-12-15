@@ -54,3 +54,15 @@ test("fillLatest 也写 Instagram 行（按 /p/ 短码对）", async () => {
   assert.equal(L[2], igNA); // 链接 NA 的行不动
   assert.equal(L[3], ROWS[1]);
 });
+
+test("fillLatest 读空时不覆盖台账已有数字", async () => {
+  const f = path.join(await fs.mkdtemp(path.join(os.tmpdir(), "led-")), "ledger.csv");
+  const igOld = "2026-12-10,Instagram,w5,帖E,https://www.instagram.com/yorushikamimimi/p/DgwTpsEGDeZ/,是,NA,NA,NA,NA,NA,NA,NA,NA,备注F,反重力,2026-12-14,,0,0,0,0";
+  await fs.writeFile(f, [HEAD, igOld].join("\n") + "\n");
+  const log = await fillLatest(f, [
+    { platform: "Instagram", url: "https://www.instagram.com/yorushikamimimi/p/DgwTpsEGDeZ/", ledger_title: "帖E", views: "", likes: "", comments: "", saves: "", shares: "" },
+  ], "2026-12-15");
+  assert.deepEqual(log, ["写了 0 行", "跳过 「帖E」：未读到任何数字，保留旧值"]);
+  const L = (await fs.readFile(f, "utf8")).split("\n");
+  assert.equal(L[1], igOld);
+});

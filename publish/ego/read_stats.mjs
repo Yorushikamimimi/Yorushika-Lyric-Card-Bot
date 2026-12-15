@@ -125,12 +125,17 @@ const out = [];
   const num = (s, re) => { const v = (s.match(re) || [])[1]; return v === undefined || v === "--" ? "" : v.replace(/,/g, ""); };
   let n = 0;
   for (const sc of codes) {
-    await p.goto(`https://www.instagram.com/insights/media/${mediaId(sc)}/`, { timeout: 45000 });
-    await p.waitForFunction(() => /获赞数\n[\d,]+/.test(document.body.innerText), undefined, { timeout: 20000 }).catch(() => {});
-    const s = await text(p);
-    const r = { platform: "Instagram", date: "", time: "", title: "", url: `https://www.instagram.com/yorushikamimimi/p/${sc}/`,
-      views: num(s, /浏览量\n浏览量\n(\S+)/), likes: num(s, /获赞数\n(\S+)/), comments: num(s, /评论数\n(\S+)/), saves: num(s, /收藏次数\n(\S+)/), shares: num(s, /分享次数\n(\S+)/) };
-    if (r.likes === "") console.log(`  Instagram ${sc}：成效分析页没读到数`); else n++;
+    let r;
+    for (let tries = 0; tries < 3; tries++) {
+      if (tries) await p.waitForTimeout(2000);
+      await p.goto(`https://www.instagram.com/insights/media/${mediaId(sc)}/`, { timeout: 45000 });
+      await p.waitForFunction(() => /获赞数\n[\d,]+/.test(document.body.innerText), undefined, { timeout: 20000 }).catch(() => {});
+      const s = await text(p);
+      r = { platform: "Instagram", date: "", time: "", title: "", url: `https://www.instagram.com/yorushikamimimi/p/${sc}/`,
+        views: num(s, /浏览量\n浏览量\n(\S+)/), likes: num(s, /获赞数\n(\S+)/), comments: num(s, /评论数\n(\S+)/), saves: num(s, /收藏次数\n(\S+)/), shares: num(s, /分享次数\n(\S+)/) };
+      if (r.likes !== "") break;
+    }
+    if (r.likes === "") console.log(`  Instagram ${sc}：成效分析页重试后仍没读到数`); else n++;
     out.push(r);
   }
   await p.goto("https://www.instagram.com/yorushikamimimi/", { timeout: 45000 }); // 放回主页
