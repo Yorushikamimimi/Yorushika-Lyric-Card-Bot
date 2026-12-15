@@ -1514,7 +1514,8 @@
       "media": "pixel-tarot-20261124/发帖原图/01-牌背.png",
       "versions": 1,
       "disposition": "待排发",
-      "note": "【塔-1】 144×216 B尺寸；旧11张已出帖夹，待按23张整套决定分上/下或全发并重导出"
+      "note": "【塔-1】 144×216 B尺寸；旧11张已出帖夹，待按23张整套决定分上/下或全发并重导出",
+      "ledger_match": "tarot-00-back"
     },
     {
       "id": "tarot-00-fool",
@@ -1528,7 +1529,8 @@
       "media": "pixel-tarot-20261124/待验收-鹿78/鹿78-05_fool-愚者.png",
       "versions": 1,
       "disposition": "待排发",
-      "note": "【塔-1】 强配曲；放下思虑踏上旅途"
+      "note": "【塔-1】 强配曲；放下思虑踏上旅途",
+      "ledger_match": "tarot-00-fool"
     },
     {
       "id": "tarot-01-magician",
@@ -1542,7 +1544,8 @@
       "media": "pixel-tarot-20261124/待验收-鹿85/鹿85-11_magician-魔术师.png",
       "versions": 1,
       "disposition": "待排发",
-      "note": "【塔-1】 强配曲；38色无人物静物构图"
+      "note": "【塔-1】 强配曲；38色无人物静物构图",
+      "ledger_match": "tarot-01-magician"
     },
     {
       "id": "tarot-02-priestess",
@@ -1556,7 +1559,8 @@
       "media": "pixel-tarot-20261124/待验收-鹿78/鹿78-06_priestess-女祭司.png",
       "versions": 1,
       "disposition": "待排发",
-      "note": "【塔-1】 中配曲；原样复用前世2024白裙特写库"
+      "note": "【塔-1】 中配曲；原样复用前世2024白裙特写库",
+      "ledger_match": "tarot-02-priestess"
     },
     {
       "id": "tarot-03-empress",
@@ -1570,7 +1574,8 @@
       "media": "pixel-tarot-20261124/待验收-鹿85/鹿85-12_empress-女帝.png",
       "versions": 1,
       "disposition": "待排发",
-      "note": "【塔-1】 强配曲；庭院滋养与果实成长"
+      "note": "【塔-1】 强配曲；庭院滋养与果实成长",
+      "ledger_match": "tarot-03-empress"
     },
     {
       "id": "tarot-04-emperor",
@@ -1584,7 +1589,8 @@
       "media": "pixel-tarot-20261124/待验收-鹿86/鹿86-17_emperor-皇帝.png",
       "versions": 1,
       "disposition": "待排发",
-      "note": "【塔-1】 中配曲（反面诠释拒绝外部权威）；37色"
+      "note": "【塔-1】 中配曲（反面诠释拒绝外部权威）；37色",
+      "ledger_match": "tarot-04-emperor"
     },
     {
       "id": "tarot-05-hierophant",
@@ -1598,7 +1604,8 @@
       "media": "pixel-tarot-20261124/待验收-鹿85/鹿85-13_hierophant-教皇.png",
       "versions": 1,
       "disposition": "待排发",
-      "note": "【塔-1】 强配曲；42色"
+      "note": "【塔-1】 强配曲；42色",
+      "ledger_match": "tarot-05-hierophant"
     },
     {
       "id": "tarot-06-lovers",
@@ -1612,7 +1619,8 @@
       "media": "pixel-tarot-20261124/待验收-鹿78/鹿78-07_lovers-恋人.png",
       "versions": 1,
       "disposition": "待排发",
-      "note": "【塔-1】 中配曲"
+      "note": "【塔-1】 中配曲",
+      "ledger_match": "tarot-06-lovers"
     },
     {
       "id": "tarot-07-chariot",
