@@ -15,6 +15,20 @@
       "source": "二创",
       "root": "output/mg-20261130",
       "manifest": "output/mg-20261130/AI生图.json"
+    },
+    {
+      "id": "xmas_kit",
+      "name": "圣诞头像与表情包",
+      "source": "二创",
+      "root": "output/xmas-20261202",
+      "manifest": "output/xmas-20261202/清单.json"
+    },
+    {
+      "id": "tri_20261215",
+      "name": "三方向试做",
+      "source": "二创",
+      "root": "output/三方向试做-20261215",
+      "manifest": "output/三方向试做-20261215/清单.json"
     }
   ]
 }
