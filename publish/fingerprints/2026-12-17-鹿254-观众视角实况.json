@@ -1,0 +1,98 @@
+{
+ "post": "12-17 鹿254 五场巡演观众视角会动舞台 5 张苹果实况（01 前世 2021 水族馆当封面）",
+ "made": "2026-12-17",
+ "tool": "output/pixel-anim2-20261121/src/makelive.swift（源 MP4 取前 6 秒重编码，封面＝首帧）",
+ "note": "实况不加暗码：改 JPG 像素会破坏和 MOV 的配对；两平台同一套；靠 sha256 与源文件对照",
+ "files": [
+  {
+   "platform": "小红书+抖音",
+   "code": null,
+   "board_id": "pov-l254-01",
+   "file": "~/Pictures/发布/20261217-夜鹿观众视角实况/01-前世2021-水族馆深蓝光柱.JPG",
+   "sha256": "1ce7cb36fabcbff34a33763b146aeadbc5484766bb1fc9c97c3c744388730a9e",
+   "source": "output/pixel-live-pov-20261207/鹿254/out/01-前世2021-水族馆深蓝光柱.mp4",
+   "source_sha256": "939560955d145153201710584166180bc593613a2778d32e663009b99c072e87"
+  },
+  {
+   "platform": "小红书+抖音",
+   "code": null,
+   "board_id": "pov-l254-01",
+   "file": "~/Pictures/发布/20261217-夜鹿观众视角实况/01-前世2021-水族馆深蓝光柱.MOV",
+   "sha256": "5794665003363559f69ab2e7a1486f7be8eda584dd44e69759a0a72f85e869be",
+   "source": "output/pixel-live-pov-20261207/鹿254/out/01-前世2021-水族馆深蓝光柱.mp4",
+   "source_sha256": "939560955d145153201710584166180bc593613a2778d32e663009b99c072e87"
+  },
+  {
+   "platform": "小红书+抖音",
+   "code": null,
+   "board_id": "pov-l254-02",
+   "file": "~/Pictures/发布/20261217-夜鹿观众视角实况/02-月光2022-洋楼大新月暖金灯.JPG",
+   "sha256": "b0ac2c6c3e3c51d31990e05b9472f6e109fdb87b9c6b9bef288777441105f7c2",
+   "source": "output/pixel-live-pov-20261207/鹿254/out/02-月光2022-洋楼大新月暖金灯.mp4",
+   "source_sha256": "81fea0c09b0a0b286439e7bdc195037686f38134baef12d95ae59e4206edca04"
+  },
+  {
+   "platform": "小红书+抖音",
+   "code": null,
+   "board_id": "pov-l254-02",
+   "file": "~/Pictures/发布/20261217-夜鹿观众视角实况/02-月光2022-洋楼大新月暖金灯.MOV",
+   "sha256": "abba5caa6fdd7e1fde08c04192384cbe8da59bbfff8109788f87c378e138f38b",
+   "source": "output/pixel-live-pov-20261207/鹿254/out/02-月光2022-洋楼大新月暖金灯.mp4",
+   "source_sha256": "81fea0c09b0a0b286439e7bdc195037686f38134baef12d95ae59e4206edca04"
+  },
+  {
+   "platform": "小红书+抖音",
+   "code": null,
+   "board_id": "pov-l254-03",
+   "file": "~/Pictures/发布/20261217-夜鹿观众视角实况/03-月猫2024-洋房大窗与夜街暖灯.JPG",
+   "sha256": "be0df145158268f8c81444e87e20d384cf7d9a16dcc9b83225b8ea6323a5b809",
+   "source": "output/pixel-live-pov-20261207/鹿254/out/03-月猫2024-洋房大窗与夜街暖灯.mp4",
+   "source_sha256": "a1e2dde83a20874fbae2c4e27371e8a3c37b90da61f9a5f47ba9ba3308da63c0"
+  },
+  {
+   "platform": "小红书+抖音",
+   "code": null,
+   "board_id": "pov-l254-03",
+   "file": "~/Pictures/发布/20261217-夜鹿观众视角实况/03-月猫2024-洋房大窗与夜街暖灯.MOV",
+   "sha256": "7bc6053c8573ae04025e23d463061a5e7eae0e73102ef2acf0f0089a895a72f4",
+   "source": "output/pixel-live-pov-20261207/鹿254/out/03-月猫2024-洋房大窗与夜街暖灯.mp4",
+   "source_sha256": "a1e2dde83a20874fbae2c4e27371e8a3c37b90da61f9a5f47ba9ba3308da63c0"
+  },
+  {
+   "platform": "小红书+抖音",
+   "code": null,
+   "board_id": "pov-l254-04",
+   "file": "~/Pictures/发布/20261217-夜鹿观众视角实况/04-前世2024-红花树大屏与绯色光幕.JPG",
+   "sha256": "475e4338f29db24eb064470b65686395f3de41c94c5b30a17fea8c0fd1556632",
+   "source": "output/pixel-live-pov-20261207/鹿254/out/04-前世2024-红花树大屏与绯色光幕.mp4",
+   "source_sha256": "4e1bafb27c0572196e8780ae97a34ccf163c5ccc1bd3310853a3aa27379001f7"
+  },
+  {
+   "platform": "小红书+抖音",
+   "code": null,
+   "board_id": "pov-l254-04",
+   "file": "~/Pictures/发布/20261217-夜鹿观众视角实况/04-前世2024-红花树大屏与绯色光幕.MOV",
+   "sha256": "2aa90c9d7eb679d66918a55e3ad16719f8f9cb6d7097bdc03829c760192b16e7",
+   "source": "output/pixel-live-pov-20261207/鹿254/out/04-前世2024-红花树大屏与绯色光幕.mp4",
+   "source_sha256": "4e1bafb27c0572196e8780ae97a34ccf163c5ccc1bd3310853a3aa27379001f7"
+  },
+  {
+   "platform": "小红书+抖音",
+   "code": null,
+   "board_id": "pov-l254-05",
+   "file": "~/Pictures/发布/20261217-夜鹿观众视角实况/05-盗作2025-祭典屋台与彩纸飞雪.JPG",
+   "sha256": "5bceea434de766040fce48e66dcc843278fcd819c8ecde456aa8f1d1a83cb0df",
+   "source": "output/pixel-live-pov-20261207/鹿254/out/05-盗作2025-祭典屋台与彩纸飞雪.mp4",
+   "source_sha256": "890b666cfd5f3691edb5fed2117066485934bcb9e1d334f8e21ab146467f8e64"
+  },
+  {
+   "platform": "小红书+抖音",
+   "code": null,
+   "board_id": "pov-l254-05",
+   "file": "~/Pictures/发布/20261217-夜鹿观众视角实况/05-盗作2025-祭典屋台与彩纸飞雪.MOV",
+   "sha256": "3a14f408b315f1430aa027ccb179d7e85b66d94753a67955c48e43626a4b371b",
+   "source": "output/pixel-live-pov-20261207/鹿254/out/05-盗作2025-祭典屋台与彩纸飞雪.mp4",
+   "source_sha256": "890b666cfd5f3691edb5fed2117066485934bcb9e1d334f8e21ab146467f8e64"
+  }
+ ]
+}
