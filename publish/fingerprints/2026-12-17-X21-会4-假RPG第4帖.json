@@ -1,0 +1,98 @@
+{
+ "post": "X 第 21 帖：假 RPG 第 4 帖（会-4）9 张，鹿83 用 12-15 刘海遮眼新图",
+ "made": "2026-12-17",
+ "tool": "publish/watermark.py",
+ "note": "编号 1284＝帖 128＋X 记 4；clean 在 output/（不进 git）；读码 python3 publish/watermark.py read <clean> <可疑图> --k 4",
+ "files": [
+  {
+   "platform": "X",
+   "code": 1284,
+   "k": 4,
+   "file": "~/Pictures/发布/X-假RPG/第21帖-假RPG第4帖/01-月光2022-パレード-会話.png",
+   "sha256": "2029f9c65a9e42a5fddfddf13a0c145b31ab62272727b381f711fda07e641895",
+   "clean": "output/pixel-rpg-talk-20261125/待验收-鹿83/鹿83-1-月光-会話.png",
+   "clean_sha256": "7176b433c3a266323528ef040e17259f0feea9e94df9eeb70de8594c46ec19cf",
+   "jpeg75_agree": 0.979
+  },
+  {
+   "platform": "X",
+   "code": 1284,
+   "k": 4,
+   "file": "~/Pictures/发布/X-假RPG/第21帖-假RPG第4帖/02-前世2024-春泥棒-会話.png",
+   "sha256": "bbd8489f7e2054addab770e25015542601cee2d9dc6b399c544fa908828f53a9",
+   "clean": "output/pixel-rpg-talk-20261125/待验收-鹿83/鹿83-2-前世-会話.png",
+   "clean_sha256": "aa742ab24dfb15cd517c2c0a07fcafbd640f3ff873b58b9b573b39ddf727ae31",
+   "jpeg75_agree": 1.0
+  },
+  {
+   "platform": "X",
+   "code": 1284,
+   "k": 4,
+   "file": "~/Pictures/发布/X-假RPG/第21帖-假RPG第4帖/03-月猫2024-斜陽-会話.png",
+   "sha256": "aa6dcda32bcc859121f018e04ea7f7232d5783272b693b4cff521bd1c3975f08",
+   "clean": "output/pixel-rpg-talk-20261125/待验收-鹿83/鹿83-3-月と猫-会話.png",
+   "clean_sha256": "57335bd02f34d0262742a679c1dd35c82a96c26d578e716b8787814cb77755ca",
+   "jpeg75_agree": 1.0
+  },
+  {
+   "platform": "X",
+   "code": 1284,
+   "k": 4,
+   "file": "~/Pictures/发布/X-假RPG/第21帖-假RPG第4帖/04-盗作2025-嘘月-会話.png",
+   "sha256": "38fdef05412317ef518769613f0c49a8232c740bfa615c96e580d13049d806ff",
+   "clean": "output/pixel-rpg-talk-20261125/待验收-鹿83/鹿83-4-盗作-会話.png",
+   "clean_sha256": "1d89bad765dacf1692b4de667244a3bf64232817df8a972d196e73a55c0b48b5",
+   "jpeg75_agree": 1.0
+  },
+  {
+   "platform": "X",
+   "code": 1284,
+   "k": 4,
+   "file": "~/Pictures/发布/X-假RPG/第21帖-假RPG第4帖/05-月光2022-雨の街について2-CG.png",
+   "sha256": "570f04cd0c7636e05f0e9409430e0e0a0ae9da09c73c8a06ec86ad72d9803b3f",
+   "clean": "output/pixel-rpg-cg-20261126/待验收-鹿116/鹿116-4-C04-CG.png",
+   "clean_sha256": "bf060c182257962eece85464ed31ede9c38f0186f28b2874ea88cf109b7d15e9",
+   "jpeg75_agree": 0.979
+  },
+  {
+   "platform": "X",
+   "code": 1284,
+   "k": 4,
+   "file": "~/Pictures/发布/X-假RPG/第21帖-假RPG第4帖/06-月光2022-ヴィスビーにて-CG.png",
+   "sha256": "8a57a19cb4ad0ecb756ffd78bab7ceb35bb0d9bdb85d453187ab66f842ba6a24",
+   "clean": "output/pixel-rpg-cg-20261126/待验收-鹿116/鹿116-5-C05-CG.png",
+   "clean_sha256": "26d0c13c00b465a3b0ffb69358e2cdebbcd881ea52669002f2251d24e445a0d4",
+   "jpeg75_agree": 1.0
+  },
+  {
+   "platform": "X",
+   "code": 1284,
+   "k": 4,
+   "file": "~/Pictures/发布/X-假RPG/第21帖-假RPG第4帖/07-月光2022-走馬灯-CG.png",
+   "sha256": "df051af00a7687749cc90108d424d357b8039d98fb70dc0845fe32e510071daf",
+   "clean": "output/pixel-rpg-cg-20261126/待验收-鹿116/鹿116-6-C06-CG.png",
+   "clean_sha256": "dc9384f0c2446af049bebf2a2a99b182771a316e8b0d3e3c0c34d6a4b7b5193e",
+   "jpeg75_agree": 1.0
+  },
+  {
+   "platform": "X",
+   "code": 1284,
+   "k": 4,
+   "file": "~/Pictures/发布/X-假RPG/第21帖-假RPG第4帖/08-前世2024-ステータス.png",
+   "sha256": "030239a115dc539b3761c40068cfeed8f18bf6e5d6e449d235de124e25e9d7a7",
+   "clean": "output/pixel-rpg-status-20261125/待验收-鹿88/鹿88-3-zense2024-ステータス.png",
+   "clean_sha256": "5940b74a336cc8792877d2ad51c6762bd7cec21c979803fcf96bc7479c27f5bd",
+   "jpeg75_agree": 1.0
+  },
+  {
+   "platform": "X",
+   "code": 1284,
+   "k": 4,
+   "file": "~/Pictures/发布/X-假RPG/第21帖-假RPG第4帖/09-前世2024-セーブ.png",
+   "sha256": "cc6e71e30fce54305180448ab927fa11037554edeba8c2652122918d94349c2e",
+   "clean": "output/pixel-rpg-save-solo2-20261125/待验收-鹿87/鹿87-1-zense2024-セーブ.png",
+   "clean_sha256": "47acef0482f9fa82a56544567d62d38e8112204ecfcf32247056e529f1833e19",
+   "jpeg75_agree": 1.0
+  }
+ ]
+}
