@@ -76,14 +76,40 @@ const out = [];
   if (/Sign in|Log in|登录/.test(head.slice(0, 1500)) && !/Edit profile|编辑个人资料/.test(head)) { await task.handOff(); throw new Error("X 要重新登录：请本人在 Space 里登录后再跑"); }
   const total = +((head.match(/([\d,]+) posts/) || [])[1] || "").replace(/,/g, "");
   const seen = new Map();
-  const grab = () => p.evaluate(() => [...document.querySelectorAll("article")].map((a) => {
-    const k = Object.keys(a).find((k) => k.startsWith("__reactFiber"));
-    for (let f = a[k], d = 0; f && d < 60; f = f.return, d++) {
-      const tw = f.memoizedProps && f.memoizedProps.tweet;
-      if (tw && tw.id_str) return { id: tw.id_str, reply: tw.in_reply_to_status_id_str || "", created: tw.created_at, user: tw.user && (tw.user.screen_name || (tw.user.legacy && tw.user.legacy.screen_name)) || "", text: (tw.full_text || "").split("\n")[0], views: tw.views && tw.views.count, likes: tw.favorite_count, saves: tw.bookmark_count, comments: tw.reply_count, shares: (tw.retweet_count || 0) + (tw.quote_count || 0) };
+  // 12-17 X 网页改版（Relay）：tweet 属性只剩片段引用，数改从页面自带的 Relay 数据仓按记录号读：
+  // Tweet.counts（reply/retweet/favorite/quote/bookmark_count）、Tweet.views.count、legacy.created_at_ms、
+  // legacy.conversation_id_str（≠ 自身 rest_id 即自回复）、core→user_results→result→core.screen_name；正文首行取页面文字。
+  const grab = () => p.evaluate(() => {
+    const arts = [...document.querySelectorAll("article")];
+    const fk = (a) => Object.keys(a).find((k) => k.startsWith("__reactFiber"));
+    let env;
+    for (const a of arts) {
+      for (let f = a[fk(a)], d = 0; f && d < 400 && !env; f = f.return, d++) {
+        const mp = f.memoizedProps;
+        if (mp && mp.value && mp.value.environment && mp.value.environment.getStore) env = mp.value.environment;
+        else if (mp && mp.environment && mp.environment.getStore) env = mp.environment;
+      }
+      if (env) break;
     }
-    return null;
-  }).filter(Boolean));
+    if (!env) return [];
+    const src = env.getStore().getSource();
+    const ref = (o, key) => o && o[key] && o[key].__ref ? src.get(o[key].__ref) : null;
+    return arts.map((a) => {
+      let tw;
+      for (let f = a[fk(a)], d = 0; f && d < 60 && !tw; f = f.return, d++) { const t = f.memoizedProps && f.memoizedProps.tweet; if (t && t.__id) tw = t; }
+      const rec = tw && src.get(tw.__id);
+      if (!rec || !rec.rest_id) return null;
+      const leg = ref(rec, "legacy") || {}, c = ref(rec, "counts") || {}, v = ref(rec, "views") || {};
+      const ucore = ref(ref(ref(ref(rec, "core"), "user_results"), "result"), "core") || {};
+      const lines = a.innerText.split("\n").map((s) => s.trim()).filter(Boolean);
+      const hi = lines.findIndex((s) => s.startsWith("@"));
+      const n = (x) => (x === undefined || x === null ? undefined : +x);
+      return { id: rec.rest_id, reply: leg.conversation_id_str && leg.conversation_id_str !== rec.rest_id ? leg.conversation_id_str : "",
+        created: leg.created_at_ms ? +leg.created_at_ms : undefined, user: ucore.screen_name || "",
+        text: hi >= 0 ? lines[hi + 2] || "" : "", views: v.count, likes: n(c.favorite_count), saves: n(c.bookmark_count), comments: n(c.reply_count),
+        shares: (n(c.retweet_count) || 0) + (n(c.quote_count) || 0) };
+    }).filter(Boolean);
+  });
   for (let i = 0, still = 0; i < 40 && still < 3; i++) {
     const before = seen.size;
     for (const r of await grab()) seen.set(r.id, r);
@@ -94,8 +120,9 @@ const out = [];
   const mine = [...seen.values()].filter((r) => !r.user || r.user === "Yorushikamimi");
   const posts = mine.filter((r) => !r.reply), replies = mine.length - posts.length;
   for (const r of posts) {
-    const d = new Date(Date.parse(r.created) + 8 * 3600e3); // 北京时间
-    out.push({ platform: "X", date: d.toISOString().slice(0, 10), time: d.toISOString().slice(11, 16), title: r.text.trim(), url: `https://x.com/Yorushikamimi/status/${r.id}`, views: r.views ?? "", likes: r.likes, saves: r.saves, comments: r.comments, shares: r.shares });
+    const ms = typeof r.created === "number" ? r.created : Date.parse(r.created || "");
+    const d = Number.isFinite(ms) ? new Date(ms + 8 * 3600e3).toISOString() : ""; // 北京时间；读不到日期留空，下面按链接从台账补
+    out.push({ platform: "X", date: d.slice(0, 10), time: d.slice(11, 16), title: r.text.trim(), url: `https://x.com/Yorushikamimi/status/${r.id}`, views: r.views ?? "", likes: r.likes, saves: r.saves, comments: r.comments, shares: r.shares });
   }
   console.log(`X：读到 ${posts.length} 篇（另自回复 ${replies} 条），后台显示 ${total} 篇 ${posts.length + replies === total ? "✓" : "✗ 条数对不上"}`);
 }
