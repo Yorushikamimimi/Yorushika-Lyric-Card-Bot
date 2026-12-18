@@ -9,15 +9,13 @@ description: 为ヨルシカ / Yorushika / 夜鹿粉丝从本地 Live、MV 视�
 
 ## 接手与连续扩充
 
-先读项目根目录 [AGENTS.md](../../../AGENTS.md)、[CURRENT_PROGRESS.md](../../../CURRENT_PROGRESS.md) 与 [VISUAL_GUIDE.md](../../../VISUAL_GUIDE.md)，实际打开相关校准图后再选片。选图标准、正反例和增量闭环以VISUAL_GUIDE为准，当前暂停项以进度为准。
-
-用户已确认使用方式：向本机当前主控Agent（Claude、Codex等）提新增要求，主控会话配合本机工具负责提取、制作、入库和验证，用户刷新现有网页即可；不建设外置Agent服务。保持本地网页，不做App、其他客户端或后台自动任务；不让用户自己编辑manifest。旧1080p MV不继续批量放大；用户提供的新源须实测并重新选帧，是否恢复制作以CURRENT_PROGRESS及最新用户要求为准。用户整体喜欢非MV作品，但没有逐张确认所有文件。
+按 [项目入口](../../../AGENTS.md) 读本职责的 [最新停点](../../../CURRENT_PROGRESS.md) 与 [选图指南](../../../VISUAL_GUIDE.md) 对应章节。选片前实际打开校准图。本技能只管原帧和 GPT 图像工作流。外派生图卡与短片按 [出卡方职责](../../../docs/出卡方职责.md)，发布查 [审核职责](../../../publish/审核职责.md)。不要用本技能替代这两条流程。
 
 ## 先选工作流
 
 - **Live 壁纸**：使用项目根目录的 `live_wallpaper.py`。先读 [live-workflow.md](references/live-workflow.md)。默认素材目录是 `/Users/yang/Movies/Bili23-Downloader/Yorushika_Live`；路径不存在时再询问。电脑与手机分别选构图，不能把横屏直接居中裁成竖屏就当作完成。
-- **头像 / 简笔插画 / 插画壁纸**：先读 [visual-sources.md](references/visual-sources.md) 中相关角色，以及 [avatar-workflow.md](references/avatar-workflow.md)。生成和重绘必须由当前 GPT Agent 调用内置 `image_gen`，网页只整理需求并展示成品。用途不限于头像：电脑与手机插画壁纸必须按横竖比例独立构图。
-- **网页挑选**：在项目根目录运行 `python3 studio.py`，用本地网页选片、调参数、导出。网页不是另一套头像模型，也不需要用户填写 API 密钥。
+- **头像 / 简笔插画 / 插画壁纸**：先读 [visual-sources.md](references/visual-sources.md) 中相关角色，以及 [avatar-workflow.md](references/avatar-workflow.md)。选择 GPT 生图路线时由当前 GPT Agent 调用内置 `image_gen`，网页只整理需求并展示成品。用途不限于头像：电脑与手机插画壁纸必须按横竖比例独立构图。
+- **网页挑选**：先核对现有服务，不重启常驻 8765。确需另起且获授权后，用 `python3 studio.py --port <空闲端口>`，先替换端口占位符，用本地网页选片、调参数、导出。网页不是另一套头像模型，也不需要用户填写 API 密钥。
 - **MV 截图壁纸 / 头像**：默认目录 `/Users/yang/Movies/Bili23-Downloader/Yorushika_MV`，使用同一抽帧工具；只处理可解码的成片，跳过下载分片。先均匀采样找场景，再补抽相邻时间。截图头像直接裁切原画，不需要 AI 重绘；宽画幅按电脑构图，人物近景按手机与方图分别选。文件名中的「官方 / 4K / 无损」仅是上传标题，不证明来源或原生画质。
 
 本 Skill 位于项目 `.agents/skills/yorushika-visuals`；所有相对项目路径以包含 `live_wallpaper.py` 和 `studio.py` 的仓库根为准。不要从 Skill 目录直接运行相对项目命令。
