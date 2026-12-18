@@ -31,7 +31,7 @@
 
 网页操作按共同规范先读 ego-browser 技能和 `ego-browser skill`，再用 `ego-browser nodejs`。
 
-**发布权限**见 [审核职责](审核职责.md)。先由本人预审，临发再确认。普通图文可代填，默认本人点发布或定时发布。本人核验后当轮明确授权才可代点指定帖。实况和需手机配乐的帖交本人。扫码、验证码或异常即停，不碰凭据、账号设置或旧帖。
+**发布权限**见 [审核职责](审核职责.md)。小红书、抖音保留临发复看，X 和 Instagram 按本人当轮指令直接发，发后本人核验。实况和需手机配乐的帖交本人。扫码、验证码或异常即停，不碰凭据、账号设置或旧帖。
 
 **只读接班不要运行下列命令。** `read_stats` 对平台只读，仍会写本地 `ledger.csv`。即使省略输出文件或指定临时 CSV，X、IG 累计和抖音、小红书快照仍可能变更。先确认授权和既有差异，完成后只核本次变动。纯只读核对用现有记录。
 
@@ -71,7 +71,7 @@ X `x.com/compose/post`（11-28 第 4 帖 Claude 手动用 ego 整条跑通，暂
 - 图：`[role=dialog] input[type=file]` 一次 `setInputFiles` 传完（14 张实测顺序照文件名）；正文点 `[role=dialog] [data-testid=tweetTextarea_0]` 后 `keyboard.paste`，贴 `X文案.txt`【正文】段。
 - AI 声明：底栏旗子 `button[aria-label="Content disclosure"]`（元素被遮挡，按它的坐标用 `mouse.click`）→ 打开 Made with AI → Done，旗子变实心即生效；发出后帖子下方显示「Made with AI」。
 - 发布键 `[role=dialog] [data-testid=tweetButton]`，成功弹「Your post was sent」。自回复：打开新帖页，回复框滚到可见后按坐标点击，贴【发完自己回复】段，点 `[data-testid=tweetButtonInline]`。
-- 发布、回复默认本人点；11-28 第 4 帖本人当轮授权 Claude 代点（试自动化，成功），11-29 第 5 帖同样当轮授权、整条跑通；以后每帖仍要本人当轮说。
+- X 主帖和配套清单回复按 [审核职责](审核职责.md) 中的发布权限执行。
 - ego 坑（11-29）：没有 `page.$`，查元素用 `page.evaluate`；旗子第一次 `mouse.click` 可能只出 tooltip，没弹框就再点一次；弹框里两个 `input[role=switch]`，按旁边文字找 Made with AI 那个点，再点 Done。新帖链接到主页取第一条非 Pinned 的 article。12-01 第 6 帖：截图别存进图片文件夹（只传 `.jpg`，否则代填截图会被一起上传）；发布键、回复键被透明遮罩挡住时用 `page.evaluate(() => el.click())`，点前核附件数。12-02 第 7 帖：网页开了双语翻译，按钮文字成「Done\n完成」，找按钮用开头匹配；刚发完主页可能还是旧帖，按正文关键词找新帖、找不到就重载。
 - 实况帖发 X（12-06 第 10 帖实测）：X 不认苹果实况，改发 GIF；一帖最多 4 张 GIF，超过就 4+3 串帖（主帖 4 张，自回复放剩下的，再回复场景清单）；GIF 要一张一张 `setInputFiles`，一次全选会一直转圈；回复框的上传要等 GIF 传完再点回复，不然点了不发（核主帖 `N Replies` 再判断，别重发）；主页和搜索刚发完常显示不出新帖，直接开主帖链接核。
 
