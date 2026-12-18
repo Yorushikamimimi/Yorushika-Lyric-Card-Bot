@@ -1,0 +1,103 @@
+{
+ "post": "塔罗（上）：牌背＋0 愚者–6 恋人，8 张（3:4 1080×1440，01 统一牌背当封面）",
+ "made": "2026-12-18",
+ "tool": "publish/watermark.py",
+ "files": [
+  {
+   "platform": "X",
+   "code": 1294,
+   "k": 6,
+   "file": "~/Pictures/发布/X-塔罗/第22帖-像素塔罗上/01-牌背-月与鹿角星盘.png",
+   "sha256": "f0232f2b03f5d103760a7f79114e0ff04cdf13407f3958ddb5f7972f47261cd2",
+   "clean": "output/pixel-tarot-20261124/发帖原图-塔1/01-牌背-月与鹿角星盘.png",
+   "clean_sha256": "a805fa33cae9d04d2cf685be43290cf44db7a40c16ec3fa7e4b49d7d0bb8d710",
+   "src_1x": "output/pixel-tarot-20261124/发帖原图-塔1/01-牌背-月与鹿角星盘-1x.png",
+   "src_1x_sha256": "1a448041bd2990d4957076dde00665f9905e02cab0632132a3e70899319ddb13",
+   "jpeg75_agree": 1.0
+  },
+  {
+   "platform": "X",
+   "code": 1294,
+   "k": 6,
+   "file": "~/Pictures/发布/X-塔罗/第22帖-像素塔罗上/02-0愚者-ブレーメン.png",
+   "sha256": "adb3865db778bb3f8a13bf4aac97bd75c587870cd3316dbb19bdd73487a0a724",
+   "clean": "output/pixel-tarot-20261124/发帖原图-塔1/02-0愚者-ブレーメン.png",
+   "clean_sha256": "d747f6eae767e789b03afb819e5ff6d99d150372707f6c1f4588a0a1045ec07e",
+   "src_1x": "output/pixel-tarot-20261124/发帖原图-塔1/02-0愚者-ブレーメン-1x.png",
+   "src_1x_sha256": "dbb6076b1924c7211823f8caadf62ee70103ccd797a51e87ba1079fef87ca2bc",
+   "jpeg75_agree": 1.0
+  },
+  {
+   "platform": "X",
+   "code": 1294,
+   "k": 6,
+   "file": "~/Pictures/发布/X-塔罗/第22帖-像素塔罗上/03-I魔术师-テレパス.png",
+   "sha256": "c96bfb06b152ee221da3c673fe60e9cae656fd6492ace3c86e08fbdbc01feff9",
+   "clean": "output/pixel-tarot-20261124/发帖原图-塔1/03-I魔术师-テレパス.png",
+   "clean_sha256": "e0a7f4f46d91ca71417cc27d066957aa12b6722801b5855500d100d770d63888",
+   "src_1x": "output/pixel-tarot-20261124/发帖原图-塔1/03-I魔术师-テレパス-1x.png",
+   "src_1x_sha256": "5315bd8cbb048442694dd21fbca33e0c92c4ff7c6ecd26e9cc76b8a935391225",
+   "jpeg75_agree": 1.0
+  },
+  {
+   "platform": "X",
+   "code": 1294,
+   "k": 6,
+   "file": "~/Pictures/发布/X-塔罗/第22帖-像素塔罗上/04-II女祭司-嘘月.png",
+   "sha256": "441c00a1200e0f25fe9ec6a5859ecf92f5fe111efbebd7231924fb6d0f3eac70",
+   "clean": "output/pixel-tarot-20261124/发帖原图-塔1/04-II女祭司-嘘月.png",
+   "clean_sha256": "eff1435ecc164b2931f994595880c95e83b7b051e837caf85d8b3d80b6c3baa3",
+   "src_1x": "output/pixel-tarot-20261124/发帖原图-塔1/04-II女祭司-嘘月-1x.png",
+   "src_1x_sha256": "3955d7d53b373d851741a320ac20e2368554563036401f7e3c2f0a441ce73e3f",
+   "jpeg75_agree": 1.0
+  },
+  {
+   "platform": "X",
+   "code": 1294,
+   "k": 6,
+   "file": "~/Pictures/发布/X-塔罗/第22帖-像素塔罗上/05-III女帝-忘れてください.png",
+   "sha256": "e99d13b6d3eaa53ba12414b251b61578c408724713dadb3f04a2086df0d5a77d",
+   "clean": "output/pixel-tarot-20261124/发帖原图-塔1/05-III女帝-忘れてください.png",
+   "clean_sha256": "805597a321bbf61c47ef9d04bce56630c73371905d6878a88d862318f427bba7",
+   "src_1x": "output/pixel-tarot-20261124/发帖原图-塔1/05-III女帝-忘れてください-1x.png",
+   "src_1x_sha256": "55e338aeb2e5cc178a789365bff0463f411c3c00c636e563891daf77e7a1ec72",
+   "jpeg75_agree": 1.0
+  },
+  {
+   "platform": "X",
+   "code": 1294,
+   "k": 6,
+   "file": "~/Pictures/发布/X-塔罗/第22帖-像素塔罗上/06-IV皇帝-神様のダンス.png",
+   "sha256": "77149e09abc26641e13018c247d878e5d22c5c1134d98ecf6c88257deaad37f4",
+   "clean": "output/pixel-tarot-20261124/发帖原图-塔1/06-IV皇帝-神様のダンス.png",
+   "clean_sha256": "0760784feb8c2b7f4e548318c01b2a71f55c2114303a161ce7702735cf8e7787",
+   "src_1x": "output/pixel-tarot-20261124/发帖原图-塔1/06-IV皇帝-神様のダンス-1x.png",
+   "src_1x_sha256": "a78b08cfba138fbacee04fbd16a96a7f6aa80d39c641613f31e0fa0061cb5fdd",
+   "jpeg75_agree": 1.0
+  },
+  {
+   "platform": "X",
+   "code": 1294,
+   "k": 6,
+   "file": "~/Pictures/发布/X-塔罗/第22帖-像素塔罗上/07-V教皇-ヒッチコック.png",
+   "sha256": "4d777a02bfc22169d1bb2a59b445a2fcc00c6e3a368d1174055ca848eb3773dc",
+   "clean": "output/pixel-tarot-20261124/发帖原图-塔1/07-V教皇-ヒッチコック.png",
+   "clean_sha256": "d632ac1647014f8744bdb317c6abfae18c078c2dc9b3f952e77013417f767855",
+   "src_1x": "output/pixel-tarot-20261124/发帖原图-塔1/07-V教皇-ヒッチコック-1x.png",
+   "src_1x_sha256": "d78bda63808999c7f0ba9e04dfb9b19386907c0f0902c0d59f6f216b44402751",
+   "jpeg75_agree": 1.0
+  },
+  {
+   "platform": "X",
+   "code": 1294,
+   "k": 6,
+   "file": "~/Pictures/发布/X-塔罗/第22帖-像素塔罗上/08-VI恋人-雨とカプチーノ.png",
+   "sha256": "3f54f1f0936a07affbf24bedc1be7c45411d3ee2e08f9b059c4b4c9adcfcf807",
+   "clean": "output/pixel-tarot-20261124/发帖原图-塔1/08-VI恋人-雨とカプチーノ.png",
+   "clean_sha256": "6b8967f584eeabf89605c13cb4739de9756d6ce58f2c6f610e2087a9def94685",
+   "src_1x": "output/pixel-tarot-20261124/发帖原图-塔1/08-VI恋人-雨とカプチーノ-1x.png",
+   "src_1x_sha256": "fd4d7d772f0911953427dcd869f7708ef45237d8a9385e47299089afc3fb6846",
+   "jpeg75_agree": 1.0
+  }
+ ]
+}

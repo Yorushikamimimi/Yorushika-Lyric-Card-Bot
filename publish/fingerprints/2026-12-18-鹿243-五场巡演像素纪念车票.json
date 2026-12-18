@@ -1,0 +1,127 @@
+{
+ "post": "五场巡演像素纪念车票（封面＋五站）",
+ "made": "2026-12-18",
+ "tool": "publish/watermark.py",
+ "files": [
+  {
+   "platform": "小红书",
+   "code": 2431,
+   "k": 8,
+   "file": "~/Pictures/发布/20261218-夜鹿五场巡演像素纪念车票/小红书/00-cover.png",
+   "sha256": "a3c9670d71f6da024080d797e87982517a7246edcf55b3d1ece316b3c69cb12d",
+   "clean": "output/poster-20261206/鹿243-4/00-cover.png",
+   "clean_sha256": "b9a81c036603b58c6ed4bbebbf3481ada72dd210975daa0440de9a6c3d120f0d",
+   "jpeg75_agree": 1.0
+  },
+  {
+   "platform": "抖音",
+   "code": 2432,
+   "k": 8,
+   "file": "~/Pictures/发布/20261218-夜鹿五场巡演像素纪念车票/抖音/00-cover.png",
+   "sha256": "eb5b097a462a7f90d44145f66a46abcef27349c8fbb64393b68c4483bb5e49b3",
+   "clean": "output/poster-20261206/鹿243-4/00-cover.png",
+   "clean_sha256": "b9a81c036603b58c6ed4bbebbf3481ada72dd210975daa0440de9a6c3d120f0d",
+   "jpeg75_agree": 1.0
+  },
+  {
+   "platform": "小红书",
+   "code": 2431,
+   "k": 8,
+   "file": "~/Pictures/发布/20261218-夜鹿五场巡演像素纪念车票/小红书/01.png",
+   "sha256": "ba1f353b8adca71a324767b055b85eb6245bd4a87660cfd0462aebb869b2a8e6",
+   "clean": "output/poster-20261206/鹿243-4/01.png",
+   "clean_sha256": "08ebd48f3ce7ddcc2de0753a89b96cdc1e528b38c5be2616e92f61cf5fe28f8b",
+   "jpeg75_agree": 1.0
+  },
+  {
+   "platform": "抖音",
+   "code": 2432,
+   "k": 8,
+   "file": "~/Pictures/发布/20261218-夜鹿五场巡演像素纪念车票/抖音/01.png",
+   "sha256": "2491a8caa0404d1213f81fdf1ef02794e7d37a6e8bd2f04369200820f9445951",
+   "clean": "output/poster-20261206/鹿243-4/01.png",
+   "clean_sha256": "08ebd48f3ce7ddcc2de0753a89b96cdc1e528b38c5be2616e92f61cf5fe28f8b",
+   "jpeg75_agree": 1.0
+  },
+  {
+   "platform": "小红书",
+   "code": 2431,
+   "k": 8,
+   "file": "~/Pictures/发布/20261218-夜鹿五场巡演像素纪念车票/小红书/02.png",
+   "sha256": "7b21f2985614e8083d100cf28e6fbe268cb4b8e90bd08bd64607ca1d59d8c9c6",
+   "clean": "output/poster-20261206/鹿243-4/02.png",
+   "clean_sha256": "390dc34132de2eec2c0dba8cf7032577b56046ca4a6acf241e2328ddb8a87eb1",
+   "jpeg75_agree": 1.0
+  },
+  {
+   "platform": "抖音",
+   "code": 2432,
+   "k": 8,
+   "file": "~/Pictures/发布/20261218-夜鹿五场巡演像素纪念车票/抖音/02.png",
+   "sha256": "7eab7b287ca50d77ad71e1c451fcdb862ad59c8192142777e04a4c202e343729",
+   "clean": "output/poster-20261206/鹿243-4/02.png",
+   "clean_sha256": "390dc34132de2eec2c0dba8cf7032577b56046ca4a6acf241e2328ddb8a87eb1",
+   "jpeg75_agree": 1.0
+  },
+  {
+   "platform": "小红书",
+   "code": 2431,
+   "k": 8,
+   "file": "~/Pictures/发布/20261218-夜鹿五场巡演像素纪念车票/小红书/03.png",
+   "sha256": "1edbde3c9f96d533040b0a20bf8df46721f07f2d56f67743d14d68a0d1bbad09",
+   "clean": "output/poster-20261206/鹿243-4/03.png",
+   "clean_sha256": "ca145456e591e48022c7538c27b5943e9fa03cf79099aeef4a324d2681cb82a3",
+   "jpeg75_agree": 1.0
+  },
+  {
+   "platform": "抖音",
+   "code": 2432,
+   "k": 8,
+   "file": "~/Pictures/发布/20261218-夜鹿五场巡演像素纪念车票/抖音/03.png",
+   "sha256": "ac8ca52f61cba4b21bcc04f9103e30e4286ba93793b98987972c6b5e9c579f33",
+   "clean": "output/poster-20261206/鹿243-4/03.png",
+   "clean_sha256": "ca145456e591e48022c7538c27b5943e9fa03cf79099aeef4a324d2681cb82a3",
+   "jpeg75_agree": 1.0
+  },
+  {
+   "platform": "小红书",
+   "code": 2431,
+   "k": 8,
+   "file": "~/Pictures/发布/20261218-夜鹿五场巡演像素纪念车票/小红书/04.png",
+   "sha256": "d59b8f8339f66b4356acd867255157f134b4adfa0667ac066790ae2f5cd69f1d",
+   "clean": "output/poster-20261206/鹿243-4/04.png",
+   "clean_sha256": "000a0c5d6ab0b02117267609b2f658c63a6752274ed67709d28f40fe43887d10",
+   "jpeg75_agree": 1.0
+  },
+  {
+   "platform": "抖音",
+   "code": 2432,
+   "k": 8,
+   "file": "~/Pictures/发布/20261218-夜鹿五场巡演像素纪念车票/抖音/04.png",
+   "sha256": "7c64ea67e4e8065305beda1cef83ac4faf2fe3cd98e10c9002acdf0e8bcb2a00",
+   "clean": "output/poster-20261206/鹿243-4/04.png",
+   "clean_sha256": "000a0c5d6ab0b02117267609b2f658c63a6752274ed67709d28f40fe43887d10",
+   "jpeg75_agree": 1.0
+  },
+  {
+   "platform": "小红书",
+   "code": 2431,
+   "k": 8,
+   "file": "~/Pictures/发布/20261218-夜鹿五场巡演像素纪念车票/小红书/05.png",
+   "sha256": "405d8e467b175a2462a0b836d376397cfcdb481c1a3e617dd1493d258ed6d5f3",
+   "clean": "output/poster-20261206/鹿243-4/05.png",
+   "clean_sha256": "8fea49075323f2f4aca95dfd192641155aa427bb6cb1fcb7b8efb2bdc42900db",
+   "jpeg75_agree": 1.0
+  },
+  {
+   "platform": "抖音",
+   "code": 2432,
+   "k": 8,
+   "file": "~/Pictures/发布/20261218-夜鹿五场巡演像素纪念车票/抖音/05.png",
+   "sha256": "22ded15c96b0f9fa59a8cdb59f541dc83f4795c20fb29e7a271bce7cd5a1bffe",
+   "clean": "output/poster-20261206/鹿243-4/05.png",
+   "clean_sha256": "8fea49075323f2f4aca95dfd192641155aa427bb6cb1fcb7b8efb2bdc42900db",
+   "jpeg75_agree": 1.0
+  }
+ ]
+}

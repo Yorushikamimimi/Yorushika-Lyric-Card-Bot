@@ -1,0 +1,163 @@
+{
+ "post": "鹿58 suis Q 版表情包 v2 合版（13 张：封面无字总览＋12 张有字；4 原版 01/04/08/10＋8 优化新版 02/03/05/06/07/09/11/12）",
+ "made": "2026-12-18",
+ "tool": "publish/watermark.py",
+ "files": [
+  {
+   "platform": "Instagram",
+   "code": 583,
+   "k": 5,
+   "file": "~/Pictures/发布/Instagram-4比5/第11帖-suis像素表情包12枚/00-总览.png",
+   "sha256": "b50a9e67a2ebf9029b1a1b4762373f3fb0b33a3de2e0e6856bcbfebabb94d408",
+   "clean": "output/pixel-emoji-20261121/定稿v2/发帖原图/00-总览.png",
+   "clean_sha256": "dd8725552f4269ea3abfb7e3095dcabef62b52c500cb89e5fcd44757503780ad",
+   "src_1x": "output/pixel-emoji-20261121/定稿v2/发帖原图/00-总览-1x.png",
+   "src_1x_sha256": "4d328b84035a17deab460cc26271a9042f8775d2f94f3074704faa51c86842dd",
+   "jpeg75_agree": 1.0
+  },
+  {
+   "platform": "Instagram",
+   "code": 583,
+   "k": 15,
+   "file": "~/Pictures/发布/Instagram-4比5/第11帖-suis像素表情包12枚/01-好耶.png",
+   "sha256": "f33727e3b47b21f1dca4e8381640ab5cb33b9134c9319b78f38299d3c52fb721",
+   "clean": "output/pixel-emoji-20261121/定稿v2/发帖原图/01-好耶.png",
+   "clean_sha256": "347cdc6a66f88d69c3016b1bde79e9c50a9a4985f9d06fb6497c0fa1861fb83d",
+   "src_1x": "output/pixel-emoji-20261121/定稿v2/发帖原图/01-好耶-1x.png",
+   "src_1x_sha256": "3a87be8d5f320e1c8918731db49601ef3067c52ba6e68126af3a35a89927b4a9",
+   "jpeg75_agree": 1.0
+  },
+  {
+   "platform": "Instagram",
+   "code": 583,
+   "k": 15,
+   "file": "~/Pictures/发布/Instagram-4比5/第11帖-suis像素表情包12枚/02-呜呜呜.png",
+   "sha256": "74573203eddb5e9c3751323ae45d038d356b69f058b81d6c1a7f75755d543cc8",
+   "clean": "output/pixel-emoji-20261121/定稿v2/发帖原图/02-呜呜呜.png",
+   "clean_sha256": "8dd29935289d4576da711db7cb7577d89ee81d328208c8c350965204f803890d",
+   "src_1x": "output/pixel-emoji-20261121/定稿v2/发帖原图/02-呜呜呜-1x.png",
+   "src_1x_sha256": "a6bc48cc70e50ec23c86bd507325fb67d3f79aff7e4830e921eb0552810204ba",
+   "jpeg75_agree": 1.0
+  },
+  {
+   "platform": "Instagram",
+   "code": 583,
+   "k": 15,
+   "file": "~/Pictures/发布/Instagram-4比5/第11帖-suis像素表情包12枚/03-晚安.png",
+   "sha256": "a52929e312024500f2e67f38d8eb6d02b820460dabc9be756a12c8bd0c237add",
+   "clean": "output/pixel-emoji-20261121/定稿v2/发帖原图/03-晚安.png",
+   "clean_sha256": "869f321d437c97896bfe00bb3dfaee9cd23e6c4ef6c6e2089f7b61d961a368a2",
+   "src_1x": "output/pixel-emoji-20261121/定稿v2/发帖原图/03-晚安-1x.png",
+   "src_1x_sha256": "23629ad13de59e58187c40b431aed1486bc5ca1d5d89874476ccb1d817a1c3b3",
+   "jpeg75_agree": 1.0
+  },
+  {
+   "platform": "Instagram",
+   "code": 583,
+   "k": 15,
+   "file": "~/Pictures/发布/Instagram-4比5/第11帖-suis像素表情包12枚/04-早安.png",
+   "sha256": "e383afa30e88b9fc1fbadb13354c5f99dc3428c0c97fe467f923976546584a21",
+   "clean": "output/pixel-emoji-20261121/定稿v2/发帖原图/04-早安.png",
+   "clean_sha256": "27327af1a574a7b89109084b69812ea5eba01d9f828ebbeef96cfdfc822fefea",
+   "src_1x": "output/pixel-emoji-20261121/定稿v2/发帖原图/04-早安-1x.png",
+   "src_1x_sha256": "25d8656ea76f14b5291c2f6cf28b409d069de80f2e8ce7885352048bebd5c4cd",
+   "jpeg75_agree": 1.0
+  },
+  {
+   "platform": "Instagram",
+   "code": 583,
+   "k": 15,
+   "file": "~/Pictures/发布/Instagram-4比5/第11帖-suis像素表情包12枚/05-收到.png",
+   "sha256": "c5a5185180e1235bae906c0d8e8c27322db617e84367fb654e2b70c2a99c2c9e",
+   "clean": "output/pixel-emoji-20261121/定稿v2/发帖原图/05-收到.png",
+   "clean_sha256": "9892d34d4ff30311a34616e1ffa7f80b48c0fb7d101f82ff83ec1ac4215291f0",
+   "src_1x": "output/pixel-emoji-20261121/定稿v2/发帖原图/05-收到-1x.png",
+   "src_1x_sha256": "6a059afdc7c011e967fc2b0be2bf16746513943ca23f8c8334068e9c3cb1ef19",
+   "jpeg75_agree": 1.0
+  },
+  {
+   "platform": "Instagram",
+   "code": 583,
+   "k": 15,
+   "file": "~/Pictures/发布/Instagram-4比5/第11帖-suis像素表情包12枚/06-谢谢.png",
+   "sha256": "8d6f0e5ae78d7245363fc28734cd79ddac03016cba882f5fe8fd932915ddcee3",
+   "clean": "output/pixel-emoji-20261121/定稿v2/发帖原图/06-谢谢.png",
+   "clean_sha256": "5bdde53da5a75da2b9cbab1d7ca4462451e5a448d142d041d73d06f3db1292db",
+   "src_1x": "output/pixel-emoji-20261121/定稿v2/发帖原图/06-谢谢-1x.png",
+   "src_1x_sha256": "bf87b1faac5facc4754f719e951ae32f65c02c7ad1ab35caa09104f1a6082bed",
+   "jpeg75_agree": 1.0
+  },
+  {
+   "platform": "Instagram",
+   "code": 583,
+   "k": 15,
+   "file": "~/Pictures/发布/Instagram-4比5/第11帖-suis像素表情包12枚/07-问号.png",
+   "sha256": "3c7a18899c3e75aeeb3bf94985b8a7a974e299a02239fae5dda41bcd5fe3a17c",
+   "clean": "output/pixel-emoji-20261121/定稿v2/发帖原图/07-问号.png",
+   "clean_sha256": "4a5cfc5bff7076ddcaaa6ff4bb162cc476f22fa69316d13b38b6256c11be8259",
+   "src_1x": "output/pixel-emoji-20261121/定稿v2/发帖原图/07-问号-1x.png",
+   "src_1x_sha256": "2f8bd3d24623efa060eb0c2db953482fdb8fbe6a9581006aecc1c089da09534d",
+   "jpeg75_agree": 1.0
+  },
+  {
+   "platform": "Instagram",
+   "code": 583,
+   "k": 15,
+   "file": "~/Pictures/发布/Instagram-4比5/第11帖-suis像素表情包12枚/08-生气.png",
+   "sha256": "ac449e6182644183c38bc8e9117618fbbf25e93337af0c064415c99a27b56b3f",
+   "clean": "output/pixel-emoji-20261121/定稿v2/发帖原图/08-生气.png",
+   "clean_sha256": "43487f2de04a1d440c2f3f05c13b777e2f8581843edea2003d60b6dfa3fb9770",
+   "src_1x": "output/pixel-emoji-20261121/定稿v2/发帖原图/08-生气-1x.png",
+   "src_1x_sha256": "3c358fc8f54a0b114c52707efe5efe0795f76a0bd35ce3451b34af54a70ca77b",
+   "jpeg75_agree": 1.0
+  },
+  {
+   "platform": "Instagram",
+   "code": 583,
+   "k": 15,
+   "file": "~/Pictures/发布/Instagram-4比5/第11帖-suis像素表情包12枚/09-害羞.png",
+   "sha256": "9f8f8a62584376a8283975f57a3ade9d324e626eecfcb9e6c0e90ca591ca20eb",
+   "clean": "output/pixel-emoji-20261121/定稿v2/发帖原图/09-害羞.png",
+   "clean_sha256": "4d99129f51788d80b60c7965c722d74f5f8c2051213dbf34ae9737d822ac6889",
+   "src_1x": "output/pixel-emoji-20261121/定稿v2/发帖原图/09-害羞-1x.png",
+   "src_1x_sha256": "c50f0f8125850b2a19997748fb6eaf3f1c2bfe62dc8ed49a544aaffe4b973992",
+   "jpeg75_agree": 1.0
+  },
+  {
+   "platform": "Instagram",
+   "code": 583,
+   "k": 15,
+   "file": "~/Pictures/发布/Instagram-4比5/第11帖-suis像素表情包12枚/10-震惊.png",
+   "sha256": "bb38225a927b93ec5b777008025529a5960cf12648d79ce2cb5bccdd5f967471",
+   "clean": "output/pixel-emoji-20261121/定稿v2/发帖原图/10-震惊.png",
+   "clean_sha256": "7f9cd4950aa608c2dde42cf030be6acb8c09a4963717f2b0d257254085180c42",
+   "src_1x": "output/pixel-emoji-20261121/定稿v2/发帖原图/10-震惊-1x.png",
+   "src_1x_sha256": "604cdb376dd975de0bfb28fcd2d06a33a433477140691807d244e2cc83cd6c6d",
+   "jpeg75_agree": 1.0
+  },
+  {
+   "platform": "Instagram",
+   "code": 583,
+   "k": 15,
+   "file": "~/Pictures/发布/Instagram-4比5/第11帖-suis像素表情包12枚/11-唱歌.png",
+   "sha256": "b9859afad75ddd5039fb2e7e980d501f28e1235ab4759434740863dc091adf1c",
+   "clean": "output/pixel-emoji-20261121/定稿v2/发帖原图/11-唱歌.png",
+   "clean_sha256": "de4bb8114bb089d383638b313d232be96465796116d0ae3fecccc486008610fd",
+   "src_1x": "output/pixel-emoji-20261121/定稿v2/发帖原图/11-唱歌-1x.png",
+   "src_1x_sha256": "2f50ae48f7def6681a963e696eb6c34b6b871aefb66026f7fcab59c9392482cc",
+   "jpeg75_agree": 1.0
+  },
+  {
+   "platform": "Instagram",
+   "code": 583,
+   "k": 15,
+   "file": "~/Pictures/发布/Instagram-4比5/第11帖-suis像素表情包12枚/12-比心.png",
+   "sha256": "2d2f24b6a230f4b2786ef6dbeed431d4438e5cc45fc1463e1a63364dac58d18f",
+   "clean": "output/pixel-emoji-20261121/定稿v2/发帖原图/12-比心.png",
+   "clean_sha256": "9a49bfc9fda0504001687de355f5d93feb1563ac45b8f629c984c4e5a91a7343",
+   "src_1x": "output/pixel-emoji-20261121/定稿v2/发帖原图/12-比心-1x.png",
+   "src_1x_sha256": "3ad63975b904f0f98e93e2e75fcc6a967a5bac4596ddf2c23722fe6fafc44cbf",
+   "jpeg75_agree": 1.0
+  }
+ ]
+}
