@@ -1,0 +1,73 @@
+{
+ "post": "第12帖-日本四季像素风景",
+ "made": "2026-12-19",
+ "tool": "publish/watermark.py",
+ "files": [
+  {
+   "platform": "Instagram",
+   "code": 793,
+   "k": 6,
+   "file": "~/Pictures/发布/Instagram-4比5/第12帖-日本四季像素风景/01-春-富士山樱花.png",
+   "sha256": "57982f886ebabd377ca0ec06e3e8dfc01a2cbd1f673c50f67635cd8865fc1dc9",
+   "clean": "~/Pictures/发布/Instagram-4比5/第12帖-日本四季像素风景/clean/01-春-富士山樱花.png",
+   "clean_sha256": "b33646075a314857cf0403ff466d4c96f6eea303598d5464d46337b338a1f213",
+   "src_1x": "output/pixel-spots-20261124/发帖原图/01-春-富士山樱花-1x.png",
+   "src_1x_sha256": "88bd62c84710de065c7c247c1953bb9e2b6f624615e6e566561f3a40b5993c93"
+  },
+  {
+   "platform": "Instagram",
+   "code": 793,
+   "k": 6,
+   "file": "~/Pictures/发布/Instagram-4比5/第12帖-日本四季像素风景/02-夏-镰仓高校前.png",
+   "sha256": "62cb56dfb6c9001c54877f2e9b954046fa35e1548617ce5caadc42da68e540d2",
+   "clean": "~/Pictures/发布/Instagram-4比5/第12帖-日本四季像素风景/clean/02-夏-镰仓高校前.png",
+   "clean_sha256": "ef287692af5e6e8a813e401d3fad911d45f31f4414a28135d9644eb06ea214ef",
+   "src_1x": "output/pixel-spots-20261124/发帖原图/02-夏-镰仓高校前-1x.png",
+   "src_1x_sha256": "03017091246d2c60201e3cb18afffc3bbaaadaa15bd02bdefa9d30935531af7c"
+  },
+  {
+   "platform": "Instagram",
+   "code": 793,
+   "k": 6,
+   "file": "~/Pictures/发布/Instagram-4比5/第12帖-日本四季像素风景/03-夏-雨晴海岸.png",
+   "sha256": "35e0134f952909bf1997a4e97513d8ec25834e9dbf5af26396f1119c886b07fa",
+   "clean": "~/Pictures/发布/Instagram-4比5/第12帖-日本四季像素风景/clean/03-夏-雨晴海岸.png",
+   "clean_sha256": "b5f7ad297eaaa0e00bd2c8003dd41f3b6b13b7aeae99ed4e39c7d8226a33bb6b",
+   "src_1x": "output/pixel-spots-20261124/发帖原图/03-夏-雨晴海岸-1x.png",
+   "src_1x_sha256": "fe6bc9a95124b6f3100052ef21fd693d53da2e03022bd352e47c447b6f78d83b"
+  },
+  {
+   "platform": "Instagram",
+   "code": 793,
+   "k": 6,
+   "file": "~/Pictures/发布/Instagram-4比5/第12帖-日本四季像素风景/04-夏末-宫岛大鸟居.png",
+   "sha256": "84ac744c5b3888445c2e0a81dd562488f04f3658b7d57f7c3a5910b99fe2ecfa",
+   "clean": "~/Pictures/发布/Instagram-4比5/第12帖-日本四季像素风景/clean/04-夏末-宫岛大鸟居.png",
+   "clean_sha256": "53557140896977b67276f7228b2390994c44d54c2fad7734ffd003c91ee75962",
+   "src_1x": "output/pixel-spots-20261124/发帖原图/04-夏末-宫岛大鸟居-1x.png",
+   "src_1x_sha256": "9e651f4444004078f2607e73251824e15e55f9720a2ab721e28eb2ddcf3a9883"
+  },
+  {
+   "platform": "Instagram",
+   "code": 793,
+   "k": 6,
+   "file": "~/Pictures/发布/Instagram-4比5/第12帖-日本四季像素风景/05-秋-金阁寺.png",
+   "sha256": "d0b85e7404a201a47a449f769e8becb8c270292a53f36c65bc8876cca948e65a",
+   "clean": "~/Pictures/发布/Instagram-4比5/第12帖-日本四季像素风景/clean/05-秋-金阁寺.png",
+   "clean_sha256": "d38fa0413f5494f450a6d00f179ed748b69dfa465251c3f2a4536501df1ae3ab",
+   "src_1x": "output/pixel-spots-20261124/发帖原图/05-秋-金阁寺-1x.png",
+   "src_1x_sha256": "43ee1c52c573c787f35b8418fde75dbc3ffc072161dcd6d386f8d7e269ed4c74"
+  },
+  {
+   "platform": "Instagram",
+   "code": 793,
+   "k": 6,
+   "file": "~/Pictures/发布/Instagram-4比5/第12帖-日本四季像素风景/06-冬-小樽运河.png",
+   "sha256": "6e6775d350dffc33797c0ae694feb228c60af1373ed6588a249453d6e745c2b1",
+   "clean": "~/Pictures/发布/Instagram-4比5/第12帖-日本四季像素风景/clean/06-冬-小樽运河.png",
+   "clean_sha256": "6433a4622061f021511fe4f57e2fb75bacb6f6608124a7c81b75ab96e4b23efa",
+   "src_1x": "output/pixel-spots-20261124/发帖原图/06-冬-小樽运河-1x.png",
+   "src_1x_sha256": "96131c47a3f67279352fd0729abe6f285a05187ff64a5e43d7a4188b3b5d1231"
+  }
+ ]
+}

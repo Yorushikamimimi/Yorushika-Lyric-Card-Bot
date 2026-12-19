@@ -1,0 +1,293 @@
+{
+ "post": "ヨルシカ 追星日常表情包 12 枚",
+ "made": "2026-12-19",
+ "tool": "publish/watermark.py",
+ "files": [
+  {
+   "platform": "小红书",
+   "code": 2561,
+   "k": 12,
+   "file": "~/Pictures/发布/20261219-夜鹿追星日常表情包/小红书/01-鹿256-05-听歌中.png",
+   "sha256": "5e07f7eefc0ba75c04a6a576728c06d7aca5d0dcff4a7a03af2d0cd6ef2d2f9a",
+   "clean": "output/emoji-fan-20261207/发布原图-20261219/01-鹿256-05-听歌中.png",
+   "clean_sha256": "58161f8b1e8fdbb1ea4c68abc083e3a304165a8668a2beeae39e864fa9362394",
+   "source": "output/emoji-fan-20261207/鹿256-3/成品/鹿256-05-听歌中.png",
+   "source_sha256": "5eddfd911aa2dd1d1d761d15f8d9814c38815cc23e66db555d411db249bfca4d"
+  },
+  {
+   "platform": "抖音",
+   "code": 2562,
+   "k": 12,
+   "file": "~/Pictures/发布/20261219-夜鹿追星日常表情包/抖音/01-鹿256-05-听歌中.png",
+   "sha256": "428733784bfcef23c0a286b1d7d1d8e8c0dd62d893001b3b97018d5f3cb336d3",
+   "clean": "output/emoji-fan-20261207/发布原图-20261219/01-鹿256-05-听歌中.png",
+   "clean_sha256": "58161f8b1e8fdbb1ea4c68abc083e3a304165a8668a2beeae39e864fa9362394",
+   "source": "output/emoji-fan-20261207/鹿256-3/成品/鹿256-05-听歌中.png",
+   "source_sha256": "5eddfd911aa2dd1d1d761d15f8d9814c38815cc23e66db555d411db249bfca4d"
+  },
+  {
+   "platform": "小红书",
+   "code": 2561,
+   "k": 12,
+   "file": "~/Pictures/发布/20261219-夜鹿追星日常表情包/小红书/02-鹿256-00-预览-白底.png",
+   "sha256": "5195b950e5a2198401c839478aa7529c2f5acc253cbcc592dff4d433227f8b6a",
+   "clean": "output/emoji-fan-20261207/发布原图-20261219/02-鹿256-00-预览-白底.png",
+   "clean_sha256": "d1350f71c9cda1be03a53551a6826ea0eab3fbf9cf9cfaa45f29e1f579e7abe6",
+   "source": "output/emoji-fan-20261207/鹿256-3/成品/鹿256-00-预览-白底.png",
+   "source_sha256": "bc83af338696525469af4f3ac660f1d62695fee35fcbb493a96a241d795aeabf"
+  },
+  {
+   "platform": "抖音",
+   "code": 2562,
+   "k": 12,
+   "file": "~/Pictures/发布/20261219-夜鹿追星日常表情包/抖音/02-鹿256-00-预览-白底.png",
+   "sha256": "97312f4887c38b450453895c12deb19ad965efd5ab2866d0c0702ec9e54f0d86",
+   "clean": "output/emoji-fan-20261207/发布原图-20261219/02-鹿256-00-预览-白底.png",
+   "clean_sha256": "d1350f71c9cda1be03a53551a6826ea0eab3fbf9cf9cfaa45f29e1f579e7abe6",
+   "source": "output/emoji-fan-20261207/鹿256-3/成品/鹿256-00-预览-白底.png",
+   "source_sha256": "bc83af338696525469af4f3ac660f1d62695fee35fcbb493a96a241d795aeabf"
+  },
+  {
+   "platform": "小红书",
+   "code": 2561,
+   "k": 12,
+   "file": "~/Pictures/发布/20261219-夜鹿追星日常表情包/小红书/03-鹿256-01-求中.png",
+   "sha256": "e1ae8b90d0123157b1bc33a23ebc874aab1de133e1098b85a1cb3a4aeab9e7a2",
+   "clean": "output/emoji-fan-20261207/发布原图-20261219/03-鹿256-01-求中.png",
+   "clean_sha256": "9235742409128c3187824f68380114510247c0e3c98098b52e9909111f547a87",
+   "source": "output/emoji-fan-20261207/鹿256-3/成品/鹿256-01-求中.png",
+   "source_sha256": "431315293c11f5e26e81a9ed7c046199c9f4ad81e8775a4ca4f34bed1001bbb1"
+  },
+  {
+   "platform": "抖音",
+   "code": 2562,
+   "k": 12,
+   "file": "~/Pictures/发布/20261219-夜鹿追星日常表情包/抖音/03-鹿256-01-求中.png",
+   "sha256": "5d748852f85b95a0ffd0d987688c9bec01ab3a65fbb97975b178295d1ed287c1",
+   "clean": "output/emoji-fan-20261207/发布原图-20261219/03-鹿256-01-求中.png",
+   "clean_sha256": "9235742409128c3187824f68380114510247c0e3c98098b52e9909111f547a87",
+   "source": "output/emoji-fan-20261207/鹿256-3/成品/鹿256-01-求中.png",
+   "source_sha256": "431315293c11f5e26e81a9ed7c046199c9f4ad81e8775a4ca4f34bed1001bbb1"
+  },
+  {
+   "platform": "小红书",
+   "code": 2561,
+   "k": 12,
+   "file": "~/Pictures/发布/20261219-夜鹿追星日常表情包/小红书/04-鹿256-02-中了.png",
+   "sha256": "a1b6c0b270a6fb86630e63a1a4e08c0c2790b5fd78f22f2024d35f46c3be3680",
+   "clean": "output/emoji-fan-20261207/发布原图-20261219/04-鹿256-02-中了.png",
+   "clean_sha256": "fb47ae7d1c9080918099a672a3bdaf4be7d7d552a265c2dd3941e2dca6c37aea",
+   "source": "output/emoji-fan-20261207/鹿256-3/成品/鹿256-02-中了.png",
+   "source_sha256": "47256412d8b78e71dc4d5f79b6deb2c22f22205d7d59b1cbe9ca47d9a103145c"
+  },
+  {
+   "platform": "抖音",
+   "code": 2562,
+   "k": 12,
+   "file": "~/Pictures/发布/20261219-夜鹿追星日常表情包/抖音/04-鹿256-02-中了.png",
+   "sha256": "78986157b89239986adffa33f03cfbb5c3f6c041fc1d53ae9c12215d19ab55e1",
+   "clean": "output/emoji-fan-20261207/发布原图-20261219/04-鹿256-02-中了.png",
+   "clean_sha256": "fb47ae7d1c9080918099a672a3bdaf4be7d7d552a265c2dd3941e2dca6c37aea",
+   "source": "output/emoji-fan-20261207/鹿256-3/成品/鹿256-02-中了.png",
+   "source_sha256": "47256412d8b78e71dc4d5f79b6deb2c22f22205d7d59b1cbe9ca47d9a103145c"
+  },
+  {
+   "platform": "小红书",
+   "code": 2561,
+   "k": 12,
+   "file": "~/Pictures/发布/20261219-夜鹿追星日常表情包/小红书/05-鹿256-03-落选.png",
+   "sha256": "32a827fe76f877ef91cd16a48d54fb0bec3eaaf91b3d692362d6fcead6385432",
+   "clean": "output/emoji-fan-20261207/发布原图-20261219/05-鹿256-03-落选.png",
+   "clean_sha256": "61810d72acaa74927ab2fcb3c42115f6fe455ebe9ca054b6c894b0e2f6191d03",
+   "source": "output/emoji-fan-20261207/鹿256-3/成品/鹿256-03-落选.png",
+   "source_sha256": "ee5d2fbd6f5eabf11952b87ab96d31e864ec986561aa5ee872226f54adb1a724"
+  },
+  {
+   "platform": "抖音",
+   "code": 2562,
+   "k": 12,
+   "file": "~/Pictures/发布/20261219-夜鹿追星日常表情包/抖音/05-鹿256-03-落选.png",
+   "sha256": "679846dcf2636e8d81f3245b777c079f13072c95729b7c071a2119882684554e",
+   "clean": "output/emoji-fan-20261207/发布原图-20261219/05-鹿256-03-落选.png",
+   "clean_sha256": "61810d72acaa74927ab2fcb3c42115f6fe455ebe9ca054b6c894b0e2f6191d03",
+   "source": "output/emoji-fan-20261207/鹿256-3/成品/鹿256-03-落选.png",
+   "source_sha256": "ee5d2fbd6f5eabf11952b87ab96d31e864ec986561aa5ee872226f54adb1a724"
+  },
+  {
+   "platform": "小红书",
+   "code": 2561,
+   "k": 12,
+   "file": "~/Pictures/发布/20261219-夜鹿追星日常表情包/小红书/06-鹿256-04-循环中.png",
+   "sha256": "ad24d82c81660dd8b78d86b879dca9f418992a542c3d213ba9d2c7e24220c028",
+   "clean": "output/emoji-fan-20261207/发布原图-20261219/06-鹿256-04-循环中.png",
+   "clean_sha256": "75f2244954f0fb1ca0c3cf1432f52909925dbcbce421b881a2e211f7aaea7a70",
+   "source": "output/emoji-fan-20261207/鹿256-3/成品/鹿256-04-循环中.png",
+   "source_sha256": "14ea0a1979a282a5730e97e054f6685b33e1d27d98a87ea39f715d5bfaedc36b"
+  },
+  {
+   "platform": "抖音",
+   "code": 2562,
+   "k": 12,
+   "file": "~/Pictures/发布/20261219-夜鹿追星日常表情包/抖音/06-鹿256-04-循环中.png",
+   "sha256": "9f82f700b6b886e3babcc93c7d31faae32f8c4fc5ef230af04cb88811b453d38",
+   "clean": "output/emoji-fan-20261207/发布原图-20261219/06-鹿256-04-循环中.png",
+   "clean_sha256": "75f2244954f0fb1ca0c3cf1432f52909925dbcbce421b881a2e211f7aaea7a70",
+   "source": "output/emoji-fan-20261207/鹿256-3/成品/鹿256-04-循环中.png",
+   "source_sha256": "14ea0a1979a282a5730e97e054f6685b33e1d27d98a87ea39f715d5bfaedc36b"
+  },
+  {
+   "platform": "小红书",
+   "code": 2561,
+   "k": 12,
+   "file": "~/Pictures/发布/20261219-夜鹿追星日常表情包/小红书/07-鹿256-06-听哭了.png",
+   "sha256": "0617d368866b5f008d4b00e2c5f2e4768e2105529aa0dd296c8f1cfa6c689b49",
+   "clean": "output/emoji-fan-20261207/发布原图-20261219/07-鹿256-06-听哭了.png",
+   "clean_sha256": "5f1e21ae30594dd44221e7a4f71b27dc0995012d0b0791a5a2169d76779433e5",
+   "source": "output/emoji-fan-20261207/鹿256-3/成品/鹿256-06-听哭了.png",
+   "source_sha256": "1ff38c2d1294d73379edf9f7c68d987ce4bdc39bc0ab6956db7235664a542956"
+  },
+  {
+   "platform": "抖音",
+   "code": 2562,
+   "k": 12,
+   "file": "~/Pictures/发布/20261219-夜鹿追星日常表情包/抖音/07-鹿256-06-听哭了.png",
+   "sha256": "8011234e58522e303743269c14727acfbbff91f0d30ff1c14ed41fc3f467199f",
+   "clean": "output/emoji-fan-20261207/发布原图-20261219/07-鹿256-06-听哭了.png",
+   "clean_sha256": "5f1e21ae30594dd44221e7a4f71b27dc0995012d0b0791a5a2169d76779433e5",
+   "source": "output/emoji-fan-20261207/鹿256-3/成品/鹿256-06-听哭了.png",
+   "source_sha256": "1ff38c2d1294d73379edf9f7c68d987ce4bdc39bc0ab6956db7235664a542956"
+  },
+  {
+   "platform": "小红书",
+   "code": 2561,
+   "k": 12,
+   "file": "~/Pictures/发布/20261219-夜鹿追星日常表情包/小红书/08-鹿256-07-请听.png",
+   "sha256": "b597e4b5434084f3773a7e87bf5b2be624078e9fe97e6c16eb505a4b2edffae1",
+   "clean": "output/emoji-fan-20261207/发布原图-20261219/08-鹿256-07-请听.png",
+   "clean_sha256": "49d5c0006c02e2df1fac3b61c3755667615d58f50541a930a43acd24459de77c",
+   "source": "output/emoji-fan-20261207/鹿256-3/成品/鹿256-07-请听.png",
+   "source_sha256": "7f75a72cef11f01a0dbe6441887b506ade6607e3a4e7c257cd74b877455a0490"
+  },
+  {
+   "platform": "抖音",
+   "code": 2562,
+   "k": 12,
+   "file": "~/Pictures/发布/20261219-夜鹿追星日常表情包/抖音/08-鹿256-07-请听.png",
+   "sha256": "2c93ca214851c6e23e5b8d55ca0bd3847d4225bd12756449433f6a79a6863b9f",
+   "clean": "output/emoji-fan-20261207/发布原图-20261219/08-鹿256-07-请听.png",
+   "clean_sha256": "49d5c0006c02e2df1fac3b61c3755667615d58f50541a930a43acd24459de77c",
+   "source": "output/emoji-fan-20261207/鹿256-3/成品/鹿256-07-请听.png",
+   "source_sha256": "7f75a72cef11f01a0dbe6441887b506ade6607e3a4e7c257cd74b877455a0490"
+  },
+  {
+   "platform": "小红书",
+   "code": 2561,
+   "k": 12,
+   "file": "~/Pictures/发布/20261219-夜鹿追星日常表情包/小红书/09-鹿256-08-发歌了.png",
+   "sha256": "9159600bc205dd903adf43dc968ba7a5e67045fbff310e48c91c3fc4726470fa",
+   "clean": "output/emoji-fan-20261207/发布原图-20261219/09-鹿256-08-发歌了.png",
+   "clean_sha256": "90963677cc3e26925368e8de57a5417f8e912b71c0cb54b08b74dbedb828b209",
+   "source": "output/emoji-fan-20261207/鹿256-3/成品/鹿256-08-发歌了.png",
+   "source_sha256": "d92b6fb8c82a1af4796b1d2726bf7aad92a5506401f872b7c75df9b4f1f0bcf1"
+  },
+  {
+   "platform": "抖音",
+   "code": 2562,
+   "k": 12,
+   "file": "~/Pictures/发布/20261219-夜鹿追星日常表情包/抖音/09-鹿256-08-发歌了.png",
+   "sha256": "56510333b9cdde31209f51a38aff0a499f0386615dfbae9c0d9b309d1463be50",
+   "clean": "output/emoji-fan-20261207/发布原图-20261219/09-鹿256-08-发歌了.png",
+   "clean_sha256": "90963677cc3e26925368e8de57a5417f8e912b71c0cb54b08b74dbedb828b209",
+   "source": "output/emoji-fan-20261207/鹿256-3/成品/鹿256-08-发歌了.png",
+   "source_sha256": "d92b6fb8c82a1af4796b1d2726bf7aad92a5506401f872b7c75df9b4f1f0bcf1"
+  },
+  {
+   "platform": "小红书",
+   "code": 2561,
+   "k": 12,
+   "file": "~/Pictures/发布/20261219-夜鹿追星日常表情包/小红书/10-鹿256-09-不睡了.png",
+   "sha256": "8d942bc72138a1388c7847620211b9e816fbb5b0a04703601de7c37a04f433bd",
+   "clean": "output/emoji-fan-20261207/发布原图-20261219/10-鹿256-09-不睡了.png",
+   "clean_sha256": "07bdbbc84e20fff7c1e93bb2e9201a06518e98324a99e7f2192987acd3b16f96",
+   "source": "output/emoji-fan-20261207/鹿256-3/成品/鹿256-09-不睡了.png",
+   "source_sha256": "720f6a7a4b3f7f45aab87f2afd895b4f1eb15653af384d033b2e5e45b7470676"
+  },
+  {
+   "platform": "抖音",
+   "code": 2562,
+   "k": 12,
+   "file": "~/Pictures/发布/20261219-夜鹿追星日常表情包/抖音/10-鹿256-09-不睡了.png",
+   "sha256": "fe73b70d369539c8752eb794ff10f5ba71b7c4126325d6a9e7ebfca2ddd22904",
+   "clean": "output/emoji-fan-20261207/发布原图-20261219/10-鹿256-09-不睡了.png",
+   "clean_sha256": "07bdbbc84e20fff7c1e93bb2e9201a06518e98324a99e7f2192987acd3b16f96",
+   "source": "output/emoji-fan-20261207/鹿256-3/成品/鹿256-09-不睡了.png",
+   "source_sha256": "720f6a7a4b3f7f45aab87f2afd895b4f1eb15653af384d033b2e5e45b7470676"
+  },
+  {
+   "platform": "小红书",
+   "code": 2561,
+   "k": 12,
+   "file": "~/Pictures/发布/20261219-夜鹿追星日常表情包/小红书/11-鹿256-10-空了.png",
+   "sha256": "2f7e79962f6f4b7da154306d9b47f32e90d3bd44f50a6b3014beea4b77d5ce6c",
+   "clean": "output/emoji-fan-20261207/发布原图-20261219/11-鹿256-10-空了.png",
+   "clean_sha256": "3fb5b2738286d29fa31c98b23a72493a71f9e1d992b298003f79c4c74fa0d399",
+   "source": "output/emoji-fan-20261207/鹿256-3/成品/鹿256-10-空了.png",
+   "source_sha256": "b32fc83f5edc3e445562b1566acc4bd97888ef8cf358cdb0d47cd5872788bd71"
+  },
+  {
+   "platform": "抖音",
+   "code": 2562,
+   "k": 12,
+   "file": "~/Pictures/发布/20261219-夜鹿追星日常表情包/抖音/11-鹿256-10-空了.png",
+   "sha256": "6a416242e0bca4b14144f675af11073cb2b81b19ac09e8ad7e08427e65d8053a",
+   "clean": "output/emoji-fan-20261207/发布原图-20261219/11-鹿256-10-空了.png",
+   "clean_sha256": "3fb5b2738286d29fa31c98b23a72493a71f9e1d992b298003f79c4c74fa0d399",
+   "source": "output/emoji-fan-20261207/鹿256-3/成品/鹿256-10-空了.png",
+   "source_sha256": "b32fc83f5edc3e445562b1566acc4bd97888ef8cf358cdb0d47cd5872788bd71"
+  },
+  {
+   "platform": "小红书",
+   "code": 2561,
+   "k": 12,
+   "file": "~/Pictures/发布/20261219-夜鹿追星日常表情包/小红书/12-鹿256-11-太绝了.png",
+   "sha256": "4198f9a210d6c199911347e47631e41692e99fcec5889789dfdcbf6c2d7b1600",
+   "clean": "output/emoji-fan-20261207/发布原图-20261219/12-鹿256-11-太绝了.png",
+   "clean_sha256": "378f4feb99a872b311d8ebc1a201539bb0f3978f41425adcf817845509b87359",
+   "source": "output/emoji-fan-20261207/鹿256-3/成品/鹿256-11-太绝了.png",
+   "source_sha256": "671bf467ef9d5ffa9bae3c2c5ae9a44bc052d96f986df5245d918d78d57da1bf"
+  },
+  {
+   "platform": "抖音",
+   "code": 2562,
+   "k": 12,
+   "file": "~/Pictures/发布/20261219-夜鹿追星日常表情包/抖音/12-鹿256-11-太绝了.png",
+   "sha256": "d12d7c00ed123742a0138c816253e40dec01020f4527b41d4c73c3c2f4a4eab9",
+   "clean": "output/emoji-fan-20261207/发布原图-20261219/12-鹿256-11-太绝了.png",
+   "clean_sha256": "378f4feb99a872b311d8ebc1a201539bb0f3978f41425adcf817845509b87359",
+   "source": "output/emoji-fan-20261207/鹿256-3/成品/鹿256-11-太绝了.png",
+   "source_sha256": "671bf467ef9d5ffa9bae3c2c5ae9a44bc052d96f986df5245d918d78d57da1bf"
+  },
+  {
+   "platform": "小红书",
+   "code": 2561,
+   "k": 12,
+   "file": "~/Pictures/发布/20261219-夜鹿追星日常表情包/小红书/13-鹿256-12-戒断中.png",
+   "sha256": "77befb14bf68d6fb0e7812f5542ef59c61ff0bf27e471d5f1377c8ee68f647a2",
+   "clean": "output/emoji-fan-20261207/发布原图-20261219/13-鹿256-12-戒断中.png",
+   "clean_sha256": "4127916a3de1e069946d45e06887941ecbce6a8a83f0ccd7e1b1f131d3adffd8",
+   "source": "output/emoji-fan-20261207/鹿256-3/成品/鹿256-12-戒断中.png",
+   "source_sha256": "bd134a4e4983d9f2e3cbba64b404b5a9b74c162106a7cb1e52c7eec116715447"
+  },
+  {
+   "platform": "抖音",
+   "code": 2562,
+   "k": 12,
+   "file": "~/Pictures/发布/20261219-夜鹿追星日常表情包/抖音/13-鹿256-12-戒断中.png",
+   "sha256": "3d308ef04c9fab70a116de0affaa28071ae4234a667ed7be17a91c168b2e54f1",
+   "clean": "output/emoji-fan-20261207/发布原图-20261219/13-鹿256-12-戒断中.png",
+   "clean_sha256": "4127916a3de1e069946d45e06887941ecbce6a8a83f0ccd7e1b1f131d3adffd8",
+   "source": "output/emoji-fan-20261207/鹿256-3/成品/鹿256-12-戒断中.png",
+   "source_sha256": "bd134a4e4983d9f2e3cbba64b404b5a9b74c162106a7cb1e52c7eec116715447"
+  }
+ ]
+}

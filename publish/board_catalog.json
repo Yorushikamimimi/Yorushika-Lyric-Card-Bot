@@ -7211,6 +7211,7 @@
     },
     {
       "id": "emo-fan-00",
+      "ledger_match": "emo-fan-00",
       "direction": "emoji-pack",
       "batch": "追星日常表情包 12 枚·粗线扁平 Q 版白边（鹿256，日常高复用）",
       "title": "00-追星日常表情包 12 枚总览（白底／深底／240 缩图）",
@@ -7229,6 +7230,7 @@
     },
     {
       "id": "emo-fan-01",
+      "ledger_match": "emo-fan-01",
       "direction": "emoji-pack",
       "batch": "追星日常表情包 12 枚·粗线扁平 Q 版白边（鹿256，日常高复用）",
       "title": "01-求中·suis（抽选祈愿合十＋暖光票根）",
@@ -7244,6 +7246,7 @@
     },
     {
       "id": "emo-fan-02",
+      "ledger_match": "emo-fan-02",
       "direction": "emoji-pack",
       "batch": "追星日常表情包 12 枚·粗线扁平 Q 版白边（鹿256，日常高复用）",
       "title": "02-中了！·suis（当选喜极踮脚贴胸门票）",
@@ -7259,6 +7262,7 @@
     },
     {
       "id": "emo-fan-03",
+      "ledger_match": "emo-fan-03",
       "direction": "emoji-pack",
       "batch": "追星日常表情包 12 枚·粗线扁平 Q 版白边（鹿256，日常高复用）",
       "title": "03-落选…·n-buna（扶额捏折角「落」票＋小乌云）",
@@ -7274,6 +7278,7 @@
     },
     {
       "id": "emo-fan-04",
+      "ledger_match": "emo-fan-04",
       "direction": "emoji-pack",
       "batch": "追星日常表情包 12 枚·粗线扁平 Q 版白边（鹿256，日常高复用）",
       "title": "04-循环中·n-buna（盘坐琴箱戴耳机打拍＋红吉他）",
@@ -7289,6 +7294,7 @@
     },
     {
       "id": "emo-fan-05",
+      "ledger_match": "emo-fan-05",
       "direction": "emoji-pack",
       "batch": "追星日常表情包 12 枚·粗线扁平 Q 版白边（鹿256，日常高复用）",
       "title": "05-听歌中·suis（复古头戴耳机沉浸特写）",
@@ -7304,6 +7310,7 @@
     },
     {
       "id": "emo-fan-06",
+      "ledger_match": "emo-fan-06",
       "direction": "emoji-pack",
       "batch": "追星日常表情包 12 枚·粗线扁平 Q 版白边（鹿256，日常高复用）",
       "title": "06-听哭了·suis（垂眉清透泪珠＋素帕按眼角＋诗集）",
@@ -7319,6 +7326,7 @@
     },
     {
       "id": "emo-fan-07",
+      "ledger_match": "emo-fan-07",
       "direction": "emoji-pack",
       "batch": "追星日常表情包 12 枚·粗线扁平 Q 版白边（鹿256，日常高复用）",
       "title": "07-请听！·suis（朝右递有线耳机安利＋迷你黑胶）",
@@ -7334,6 +7342,7 @@
     },
     {
       "id": "emo-fan-08",
+      "ledger_match": "emo-fan-08",
       "direction": "emoji-pack",
       "batch": "追星日常表情包 12 枚·粗线扁平 Q 版白边（鹿256，日常高复用）",
       "title": "08-发歌了！·n-buna（宽檐帽背红吉他举拨片）",
@@ -7349,6 +7358,7 @@
     },
     {
       "id": "emo-fan-09",
+      "ledger_match": "emo-fan-09",
       "direction": "emoji-pack",
       "batch": "追星日常表情包 12 枚·粗线扁平 Q 版白边（鹿256，日常高复用）",
       "title": "09-不睡了·n-buna（深夜冷蓝屏光＋热咖啡熬夜看 Live）",
@@ -7364,6 +7374,7 @@
     },
     {
       "id": "emo-fan-10",
+      "ledger_match": "emo-fan-10",
       "direction": "emoji-pack",
       "batch": "追星日常表情包 12 枚·粗线扁平 Q 版白边（鹿256，日常高复用）",
       "title": "10-空了…·n-buna（倒扣空钱包飞出小蛾＋卡带 CD 盒）",
@@ -7379,6 +7390,7 @@
     },
     {
       "id": "emo-fan-11",
+      "ledger_match": "emo-fan-11",
       "direction": "emoji-pack",
       "batch": "追星日常表情包 12 枚·粗线扁平 Q 版白边（鹿256，日常高复用）",
       "title": "11-太绝了·suis（神曲震撼按胸星眼小圆唇）",
@@ -7394,6 +7406,7 @@
     },
     {
       "id": "emo-fan-12",
+      "ledger_match": "emo-fan-12",
       "direction": "emoji-pack",
       "batch": "追星日常表情包 12 枚·粗线扁平 Q 版白边（鹿256，日常高复用）",
       "title": "12-戒断中·suis（趴桌贴巡演场刊与茶封筒）",
