@@ -5,7 +5,7 @@ const entry = (await listTaskSpaces()).find((s) => s.name === SPACE);
 if (!entry) throw new Error(`没找到 Space「${SPACE}」，请本人在 ego 里建好并登录四个后台`);
 const task = entry.ownership === "user" ? await claimTaskSpace(entry.id)
   : entry.ownership === "agentDelegatedToUser" ? await takeOverTaskSpace(entry.id)
-  : await taskSpace(entry.id);
+  : await useTaskSpace(entry.id);
 for (const t of await task.tabs()) if (!t.label) await task.adopt(t.page);
 const tabs = await task.tabs();
 const keep = tabs.map((t) => t.label);
@@ -13,6 +13,8 @@ const find = (host) => { const t = tabs.find((x) => x.url.includes(host)); if (!
 const text = (p) => p.evaluate(() => document.body.innerText);
 const needLogin = (t) => /扫码登录|登录后|立即登录|验证码/.test(t.slice(0, 3000));
 const out = [];
+const { douyinRows, matchTitles, validStats, xArticles } = await import(`${HERE}/stats_match.mjs`);
+let complete = true;
 
 // 抖音：作品管理
 {
@@ -25,17 +27,12 @@ const out = [];
     await p.mouse.move(700, 500); await p.mouse.wheel(0, 1500); await p.waitForTimeout(900); t = await text(p);
   }
   const total = +(t.match(/作品 \((\d+)\)/) || [])[1];
-  const L = t.split("\n"); let title = "";
-  const KEYS = { 播放: "views", 点赞: "likes", 评论: "comments", 分享: "shares", 收藏: "saves" };
-  for (let i = 0; i < L.length; i++) {
-    if (L[i].startsWith("ヨルシカ")) title = L[i].split("。")[0].trim();
-    const m = L[i].match(/^(\d{4})年(\d+)月(\d+)日 (\d+:\d+)$/);
-    if (!m) continue;
-    const r = { platform: "抖音", date: `${m[1]}-${m[2].padStart(2, "0")}-${m[3].padStart(2, "0")}`, time: m[4], title };
-    for (let j = i + 1; j < i + 22 && j < L.length - 1; j++) if (KEYS[L[j]] && !(KEYS[L[j]] in r)) r[KEYS[L[j]]] = L[j + 1];
-    out.push(r);
-  }
+  const cards = await p.evaluate(() => [...document.querySelectorAll('[class*="creator-work-card__body-"]')].map(el => ({
+    caption: el.querySelector('[class*="creator-work-card__title-"]')?.innerText || "", body: el.innerText
+  })));
+  out.push(...douyinRows(cards));
   const n = out.length;
+  complete &&= total > 0 && n === total;
   console.log(`抖音：读到 ${n} 篇，后台显示 ${total} 篇 ${n === total ? "✓" : "✗ 条数对不上"}`);
 }
 
@@ -59,6 +56,7 @@ const out = [];
     const [views, comments, likes, saves, shares] = L.slice(i + 1, i + 6);
     out.push({ platform: "小红书", date: m[1], time: m[2], title: L[i - 1].trim(), views, likes, saves, comments, shares }); n++;
   }
+  complete &&= total > 0 && n === total;
   console.log(`小红书：读到 ${n} 篇，后台显示 ${total} 篇 ${n === total ? "✓" : "✗ 条数对不上"}`);
 }
 
@@ -71,51 +69,25 @@ const out = [];
   if (!t0) throw new Error("Space 里没有 x.com 标签页");
   const p = task.page(t0.label);
   await p.goto("https://x.com/Yorushikamimi/with_replies", { timeout: 45000 }); // 「帖子」页会把部分自回复折叠掉，「回复」页才全
-  await p.waitForTimeout(5000);
+  await p.waitForFunction(() => (document.querySelector("article") && /[\d,]+ posts/i.test(document.body.innerText))
+    || /Sign in|Log in|登录/.test(document.body.innerText.slice(0, 1500)), undefined, { timeout: 30000 })
+    .catch(err => console.log("X 首屏等待异常", err.message));
   const head = await text(p);
   if (/Sign in|Log in|登录/.test(head.slice(0, 1500)) && !/Edit profile|编辑个人资料/.test(head)) { await task.handOff(); throw new Error("X 要重新登录：请本人在 Space 里登录后再跑"); }
-  const total = +((head.match(/([\d,]+) posts/) || [])[1] || "").replace(/,/g, "");
+  const total = +((head.match(/([\d,]+) posts/i) || [])[1] || "").replace(/,/g, "");
   const seen = new Map();
-  // 12-17 X 网页改版（Relay）：tweet 属性只剩片段引用，数改从页面自带的 Relay 数据仓按记录号读：
-  // Tweet.counts（reply/retweet/favorite/quote/bookmark_count）、Tweet.views.count、legacy.created_at_ms、
-  // legacy.conversation_id_str（≠ 自身 rest_id 即自回复）、core→user_results→result→core.screen_name；正文首行取页面文字。
-  const grab = () => p.evaluate(() => {
-    const arts = [...document.querySelectorAll("article")];
-    const fk = (a) => Object.keys(a).find((k) => k.startsWith("__reactFiber"));
-    let env;
-    for (const a of arts) {
-      for (let f = a[fk(a)], d = 0; f && d < 400 && !env; f = f.return, d++) {
-        const mp = f.memoizedProps;
-        if (mp && mp.value && mp.value.environment && mp.value.environment.getStore) env = mp.value.environment;
-        else if (mp && mp.environment && mp.environment.getStore) env = mp.environment;
-      }
-      if (env) break;
-    }
-    if (!env) return [];
-    const src = env.getStore().getSource();
-    const ref = (o, key) => o && o[key] && o[key].__ref ? src.get(o[key].__ref) : null;
-    return arts.map((a) => {
-      let tw;
-      for (let f = a[fk(a)], d = 0; f && d < 60 && !tw; f = f.return, d++) { const t = f.memoizedProps && f.memoizedProps.tweet; if (t && t.__id) tw = t; }
-      const rec = tw && src.get(tw.__id);
-      if (!rec || !rec.rest_id) return null;
-      const leg = ref(rec, "legacy") || {}, c = ref(rec, "counts") || {}, v = ref(rec, "views") || {};
-      const ucore = ref(ref(ref(ref(rec, "core"), "user_results"), "result"), "core") || {};
-      const lines = a.innerText.split("\n").map((s) => s.trim()).filter(Boolean);
-      const hi = lines.findIndex((s) => s.startsWith("@"));
-      const n = (x) => (x === undefined || x === null ? undefined : +x);
-      return { id: rec.rest_id, reply: leg.conversation_id_str && leg.conversation_id_str !== rec.rest_id ? leg.conversation_id_str : "",
-        created: leg.created_at_ms ? +leg.created_at_ms : undefined, user: ucore.screen_name || "",
-        text: hi >= 0 ? lines[hi + 2] || "" : "", views: v.count, likes: n(c.favorite_count), saves: n(c.bookmark_count), comments: n(c.reply_count),
-        shares: (n(c.retweet_count) || 0) + (n(c.quote_count) || 0) };
-    }).filter(Boolean);
-  });
+  const grab = () => p.evaluate(xArticles);
   for (let i = 0, still = 0; i < 40 && still < 3; i++) {
     const before = seen.size;
     for (const r of await grab()) seen.set(r.id, r);
     still = seen.size === before ? still + 1 : 0;
-    await p.mouse.move(700, 500); await p.mouse.wheel(0, 2500); await p.waitForTimeout(1500);
+    if (total && [...seen.values()].filter(r => r.user === "Yorushikamimi").length === total) break;
+    const previous = await p.evaluate(() => [...document.querySelectorAll("article time")].map(t => t.dateTime).join());
+    await p.mouse.move(700, 500); await p.mouse.wheel(0, 1500, { label: "下滚读取夜鹿帖子" });
+    await p.waitForFunction(last => [...document.querySelectorAll("article time")].map(t => t.dateTime).join() !== last,
+      previous, { timeout: 3500 }).catch(err => console.log("X 列表未更新", err.message));
   }
+  if (!seen.size) console.log("X 无可解析记录，当前 article 数", await p.evaluate(() => document.querySelectorAll("article").length));
   await p.goto("https://x.com/Yorushikamimi", { timeout: 45000 }); // 放回主页
   const mine = [...seen.values()].filter((r) => !r.user || r.user === "Yorushikamimi");
   const posts = mine.filter((r) => !r.reply), replies = mine.length - posts.length;
@@ -124,6 +96,7 @@ const out = [];
     const d = Number.isFinite(ms) ? new Date(ms + 8 * 3600e3).toISOString() : ""; // 北京时间；读不到日期留空，下面按链接从台账补
     out.push({ platform: "X", date: d.slice(0, 10), time: d.slice(11, 16), title: r.text.trim(), url: `https://x.com/Yorushikamimi/status/${r.id}`, views: r.views ?? "", likes: r.likes, saves: r.saves, comments: r.comments, shares: r.shares });
   }
+  complete &&= total > 0 && posts.length + replies === total;
   console.log(`X：读到 ${posts.length} 篇（另自回复 ${replies} 条），后台显示 ${total} 篇 ${posts.length + replies === total ? "✓" : "✗ 条数对不上"}`);
 }
 
@@ -138,7 +111,7 @@ const out = [];
   await p.waitForTimeout(5000);
   let t = await text(p);
   if (!/编辑主页|Edit profile/.test(t)) { await task.handOff(); throw new Error("Instagram 要重新登录：请本人在 Space 里登录后再跑"); }
-  const total = +((t.match(/([\d,]+)\s*帖子/) || t.match(/([\d,]+)\s*posts/) || [])[1] || "").replace(/,/g, "");
+  const total = +((t.match(/([\d,]+)\s*帖子/) || t.match(/([\d,]+)\s*posts/i) || [])[1] || "").replace(/,/g, "");
   const codes = new Set();
   for (let i = 0, still = 0; i < 20 && still < 3; i++) {
     const b = codes.size;
@@ -166,13 +139,13 @@ const out = [];
     out.push(r);
   }
   await p.goto("https://www.instagram.com/yorushikamimimi/", { timeout: 45000 }); // 放回主页
+  complete &&= total > 0 && n === total && codes.size === total;
   console.log(`Instagram：读到 ${n} 篇，后台显示 ${total} 篇 ${n === total && codes.size === total ? "✓" : "✗ 条数对不上"}`);
 }
 
 await task.finish({ keep });
 
-// 对台账：先按 平台＋日期＋标题 精确对；没对上的，同平台同日只剩一条台账行和一条后台帖时直接配对
-// （后台标题会和台账不同，如抖音 11-18 13:33 那帖后台没有「（1）」；台账备注里的时间不准，不拿来对）
+// 对台账：标题不符时禁止只凭日期配对。
 {
   const fs = await import("node:fs/promises");
   const parse = (s) => { const rows = []; let r = [], f = "", q = false;
@@ -183,17 +156,13 @@ await task.finish({ keep });
   const [head, ...rows] = parse(await fs.readFile(`${HERE}/../ledger.csv`, "utf8"));
   const ix = (k) => head.indexOf(k);
   const led = rows.filter((r) => ["抖音", "小红书"].includes(r[ix("platform")])).map((r) => ({ platform: r[ix("platform")], date: r[ix("date")], title: r[ix("title")].trim(), used: false }));
-  for (const o of out) { const l = led.find((x) => !x.used && x.platform === o.platform && x.date === o.date && x.title === o.title); if (l) { l.used = true; o.ledger_title = l.title; } }
-  for (const o of out.filter((o) => !o.ledger_title)) {
-    const ls = led.filter((x) => !x.used && x.platform === o.platform && x.date === o.date);
-    const os = out.filter((y) => !y.ledger_title && y.platform === o.platform && y.date === o.date);
-    if (ls.length === 1 && os.length === 1) { ls[0].used = true; o.ledger_title = ls[0].title; o.match = "按日期"; }
-  }
+  matchTitles(out, led);
   for (const plat of ["抖音", "小红书"]) {
     const os = out.filter((o) => o.platform === plat), ok = os.filter((o) => o.ledger_title).length;
     const miss = led.filter((x) => x.platform === plat && !x.used).map((x) => `${x.date} ${x.title}`);
+    complete &&= ok === os.length && !miss.length;
     console.log(`${plat}：台账对上 ${ok}/${os.length} 篇 ${ok === os.length && !miss.length ? "✓" : "✗"}${miss.length ? "；台账里没读到：" + miss.join("、") : ""}`);
-    for (const o of os.filter((o) => o.match)) console.log(`  按日期配对：后台「${o.title}」→ 台账「${o.ledger_title}」`);
+    for (const o of os.filter(o => !o.ledger_title)) console.log(`  未匹配：${plat} ${o.date}「${o.title}」`);
   }
   // X、Instagram 按链接里的帖子编号对台账（X 的 status 编号、IG 的 /p/ 短码）；对不上的两边都列出来，不硬配
   const pk = (u) => (String(u).match(/status\/(\d+)|\/(?:p|reel)\/([\w-]+)/) || []).slice(1).find(Boolean);
@@ -202,10 +171,15 @@ await task.finish({ keep });
     const os = out.filter((o) => o.platform === plat);
     for (const o of os) { const l = ledP.find((x) => !x.used && x.id && x.id === pk(o.url)); if (l) { l.used = true; o.ledger_title = l.title; if (!o.date) o.date = l.date; else if (l.date !== o.date) o.date_note = `台账日期 ${l.date}`; } }
     const ok = os.filter((o) => o.ledger_title).length, miss = ledP.filter((x) => !x.used);
+    complete &&= ok === os.length && !miss.length;
     console.log(`${plat}：台账对上 ${ok}/${os.length} 篇 ${ok === os.length && !miss.length ? "✓" : "✗"}${miss.length ? "；台账里没读到：" + miss.map((x) => `${x.date} ${x.title}`).join("、") : ""}`);
     for (const o of os.filter((o) => !o.ledger_title)) console.log(`  后台有、台账没有：${o.date || "日期未知"} ${o.url}「${o.title}」`);
     for (const o of os.filter((o) => o.date_note)) console.log(`  日期不一致（按链接已对上）：${o.date} ${o.ledger_title}（${o.date_note}）`);
   }
+}
+if (!complete || !validStats(out)) {
+  const invalid = out.filter(r => !validStats([r])).map(r => [r.platform, r.date, r.title].join(" "));
+  throw new Error("✗ 四平台总数、配对或指标不完整，未写台账及输出 CSV。" + invalid.join("、"));
 }
 // X、IG 最新累计：read_stats 自己写台账 X／Instagram 行的 views/likes/saves/comments/shares/read_date（定时任务只写抖音、小红书），见 ledger_snap.mjs
 {
