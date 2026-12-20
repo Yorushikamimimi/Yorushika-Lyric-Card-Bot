@@ -1,0 +1,57 @@
+{
+ "post": "第13帖-Live舞台像素箱庭第1期",
+ "made": "2026-12-20",
+ "tool": "publish/watermark.py",
+ "files": [
+  {
+   "platform": "Instagram",
+   "code": 1203,
+   "k": 4,
+   "file": "~/Pictures/发布/Instagram-4比5/第13帖-Live舞台像素箱庭第1期/01-月猫2024-春泥棒-樱花林屋子.png",
+   "sha256": "b3222f7903386510a576d35f7f76091e741ff0d9949447917730933ee8a0e5f6",
+   "clean": "~/Pictures/发布/Instagram-4比5/第13帖-Live舞台像素箱庭第1期/clean/01-月猫2024-春泥棒-樱花林屋子.png",
+   "clean_sha256": "87b7e4502e6cc321bc9a5673f9af5a5ace059e2b611824c23b2634c9ab055aa8",
+   "source": "output/pixel-iso-20261125/待验收-鹿92/鹿92-1-tsukineko2024-箱庭.png"
+  },
+  {
+   "platform": "Instagram",
+   "code": 1203,
+   "k": 4,
+   "file": "~/Pictures/发布/Instagram-4比5/第13帖-Live舞台像素箱庭第1期/02-月光2022-雨晴る-洋楼台阶.png",
+   "sha256": "e2e291770c3bc1c074b30759b6f9f90e487de007ede3d79851c53fff95450c17",
+   "clean": "~/Pictures/发布/Instagram-4比5/第13帖-Live舞台像素箱庭第1期/clean/02-月光2022-雨晴る-洋楼台阶.png",
+   "clean_sha256": "a5cceb6ec0a8dd91a6ab9c9df25c07e26e2fa5574f72521983785d630bfe1b02",
+   "source": "output/pixel-iso-20261125/待验收-鹿92/鹿92-2-gekkou2022-箱庭.png"
+  },
+  {
+   "platform": "Instagram",
+   "code": 1203,
+   "k": 4,
+   "file": "~/Pictures/发布/Instagram-4比5/第13帖-Live舞台像素箱庭第1期/03-盗作2025-祭典屋台与火柱.png",
+   "sha256": "b8b18800035426917fe22acd825504b674a7436329a8724ce5e083d0a70efa24",
+   "clean": "~/Pictures/发布/Instagram-4比5/第13帖-Live舞台像素箱庭第1期/clean/03-盗作2025-祭典屋台与火柱.png",
+   "clean_sha256": "9fcecdaf50311e0a76e194d88f050c49553307181a9b1c777e7f1b6bdef9edbb",
+   "source": "output/pixel-iso2-20261125/待验收-鹿93/鹿93-1-tousaku2025-箱庭.png"
+  },
+  {
+   "platform": "Instagram",
+   "code": 1203,
+   "k": 4,
+   "file": "~/Pictures/发布/Instagram-4比5/第13帖-Live舞台像素箱庭第1期/04-前世2024-靴の花火-大屏真树舞台.png",
+   "sha256": "a5f89aefdc13cb65e8efb2afddc4bbe8d7cedb9bd0f358b3fa87e337495aba2a",
+   "clean": "~/Pictures/发布/Instagram-4比5/第13帖-Live舞台像素箱庭第1期/clean/04-前世2024-靴の花火-大屏真树舞台.png",
+   "clean_sha256": "a136545473b9f94de8c0c6cc5fc3ce1dc1851b6e4421146f0cc6cdf2b8221583",
+   "source": "output/pixel-iso2-20261125/待验收-鹿93/鹿93-2-zense2024-箱庭.png"
+  },
+  {
+   "platform": "Instagram",
+   "code": 1203,
+   "k": 4,
+   "file": "~/Pictures/发布/Instagram-4比5/第13帖-Live舞台像素箱庭第1期/05-前世2021-冬眠-水族馆弧形玻璃.png",
+   "sha256": "9d391c93e31edb602a8864fb508d5c7c97998f2b4dac39a48516e8c9569f8f24",
+   "clean": "~/Pictures/发布/Instagram-4比5/第13帖-Live舞台像素箱庭第1期/clean/05-前世2021-冬眠-水族馆弧形玻璃.png",
+   "clean_sha256": "abe86a152e479eb18822e31476ef17cc6cc2c8cdf23ab876b9504f23afad0290",
+   "source": "output/pixel-iso3-20261125/待验收-鹿95/鹿95-3-zense2021-箱庭.png"
+  }
+ ]
+}

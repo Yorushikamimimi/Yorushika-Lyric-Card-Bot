@@ -1,0 +1,67 @@
+{
+ "post": "第24帖-五场巡演像素纪念车票",
+ "made": "2026-12-20",
+ "tool": "publish/watermark.py",
+ "files": [
+  {
+   "platform": "X",
+   "code": 2434,
+   "k": 8,
+   "file": "~/Pictures/发布/X-巡演车票/第24帖-五场巡演像素纪念车票/00-cover.png",
+   "sha256": "b9e3c5d86b83b7dd60b6dbc2aa25cb81c170d76b601c96c7f3d9f7600737600c",
+   "clean": "output/poster-20261206/鹿243-4/00-cover.png",
+   "clean_sha256": "b9a81c036603b58c6ed4bbebbf3481ada72dd210975daa0440de9a6c3d120f0d",
+   "source": "output/poster-20261206/鹿243-4/00-cover.png"
+  },
+  {
+   "platform": "X",
+   "code": 2434,
+   "k": 8,
+   "file": "~/Pictures/发布/X-巡演车票/第24帖-五场巡演像素纪念车票/01.png",
+   "sha256": "f57d8246cc569a85d9f5d0176974d5e9477767380a8942a34a26dad31cc2a5ed",
+   "clean": "output/poster-20261206/鹿243-4/01.png",
+   "clean_sha256": "08ebd48f3ce7ddcc2de0753a89b96cdc1e528b38c5be2616e92f61cf5fe28f8b",
+   "source": "output/poster-20261206/鹿243-4/01.png"
+  },
+  {
+   "platform": "X",
+   "code": 2434,
+   "k": 8,
+   "file": "~/Pictures/发布/X-巡演车票/第24帖-五场巡演像素纪念车票/02.png",
+   "sha256": "405858b78c9947f4fbf2cb313bc1a181af10d277ec7c178b5583ce3024f3279b",
+   "clean": "output/poster-20261206/鹿243-4/02.png",
+   "clean_sha256": "390dc34132de2eec2c0dba8cf7032577b56046ca4a6acf241e2328ddb8a87eb1",
+   "source": "output/poster-20261206/鹿243-4/02.png"
+  },
+  {
+   "platform": "X",
+   "code": 2434,
+   "k": 8,
+   "file": "~/Pictures/发布/X-巡演车票/第24帖-五场巡演像素纪念车票/03.png",
+   "sha256": "cae0a5330ce231cc71027942021c51c66ed3ca420e078bb5822e6e8f45a8c3e9",
+   "clean": "output/poster-20261206/鹿243-4/03.png",
+   "clean_sha256": "ca145456e591e48022c7538c27b5943e9fa03cf79099aeef4a324d2681cb82a3",
+   "source": "output/poster-20261206/鹿243-4/03.png"
+  },
+  {
+   "platform": "X",
+   "code": 2434,
+   "k": 8,
+   "file": "~/Pictures/发布/X-巡演车票/第24帖-五场巡演像素纪念车票/04.png",
+   "sha256": "637f3a49bd98b4eae398cd00b3e3dcc20e2bfe0fab4de6f4141d5eaa80bce294",
+   "clean": "output/poster-20261206/鹿243-4/04.png",
+   "clean_sha256": "000a0c5d6ab0b02117267609b2f658c63a6752274ed67709d28f40fe43887d10",
+   "source": "output/poster-20261206/鹿243-4/04.png"
+  },
+  {
+   "platform": "X",
+   "code": 2434,
+   "k": 8,
+   "file": "~/Pictures/发布/X-巡演车票/第24帖-五场巡演像素纪念车票/05.png",
+   "sha256": "9e4c7ba3b11ce769cfce3a5f18d7b0526af48cbc1dcde240b205434eaf31ce07",
+   "clean": "output/poster-20261206/鹿243-4/05.png",
+   "clean_sha256": "8fea49075323f2f4aca95dfd192641155aa427bb6cb1fcb7b8efb2bdc42900db",
+   "source": "output/poster-20261206/鹿243-4/05.png"
+  }
+ ]
+}

@@ -1,0 +1,161 @@
+{
+ "post": "把五场夜鹿巡演做成了卡带，你收哪一盘？",
+ "made": "2026-12-20",
+ "tool": "publish/watermark.py",
+ "files": [
+  {
+   "platform": "小红书",
+   "board_id": "cart-321-01",
+   "code": 3211,
+   "k": 4,
+   "file": "~/Pictures/发布/20261220-夜鹿五场巡演复古像素卡带/小红书/01-五盘陈列.png",
+   "sha256": "d23c92043af46ec96cb34fdf9e6af1e85e4bc35fabd50774e6faf5cd81363a37",
+   "clean": "output/投稿扩充-20261218/整帖-鹿321-v3/鹿321-01-五盘陈列.png",
+   "clean_sha256": "ad91a0ca0e8ca66340470b73daae9be68a7fb98312ce180b7e85e3b781710e04",
+   "jpeg75_agree": 1.0
+  },
+  {
+   "platform": "抖音",
+   "board_id": "cart-321-01",
+   "code": 3212,
+   "k": 4,
+   "file": "~/Pictures/发布/20261220-夜鹿五场巡演复古像素卡带/抖音/01-五盘陈列.png",
+   "sha256": "ef5f6075fdc2f6b9ffddc1fae9d8b5587d9a74743bb8ee59e803ad883b15e4c0",
+   "clean": "output/投稿扩充-20261218/整帖-鹿321-v3/鹿321-01-五盘陈列.png",
+   "clean_sha256": "ad91a0ca0e8ca66340470b73daae9be68a7fb98312ce180b7e85e3b781710e04",
+   "jpeg75_agree": 1.0
+  },
+  {
+   "platform": "小红书",
+   "board_id": "cart-01",
+   "code": 3211,
+   "k": 4,
+   "file": "~/Pictures/发布/20261220-夜鹿五场巡演复古像素卡带/小红书/02-月猫.png",
+   "sha256": "41061a048a809c1c003d16928871ccc448f28da80507c8286cc2a83a450d1ce0",
+   "clean": "output/投稿扩充-20261218/整帖-鹿321-v3/鹿321-02-月猫.png",
+   "clean_sha256": "165e8d4f97908a89fdabf94cbc10c10f463f8ce7f5de83782f807dc0e51c899b",
+   "jpeg75_agree": 1.0
+  },
+  {
+   "platform": "抖音",
+   "board_id": "cart-01",
+   "code": 3212,
+   "k": 4,
+   "file": "~/Pictures/发布/20261220-夜鹿五场巡演复古像素卡带/抖音/02-月猫.png",
+   "sha256": "cd28092119f34ab05e411655de89c6e849eab0a26e79d890068dd13ee64b2df5",
+   "clean": "output/投稿扩充-20261218/整帖-鹿321-v3/鹿321-02-月猫.png",
+   "clean_sha256": "165e8d4f97908a89fdabf94cbc10c10f463f8ce7f5de83782f807dc0e51c899b",
+   "jpeg75_agree": 1.0
+  },
+  {
+   "platform": "小红书",
+   "board_id": "cart-02",
+   "code": 3211,
+   "k": 4,
+   "file": "~/Pictures/发布/20261220-夜鹿五场巡演复古像素卡带/小红书/03-月光.png",
+   "sha256": "3645e77869fec86c16c95d2a388a5ae0e54f3731f9044ce5d8ea5f0dad39d959",
+   "clean": "output/投稿扩充-20261218/整帖-鹿321-v3/鹿321-03-月光.png",
+   "clean_sha256": "07620edf0867cc3f4ad0e1c7fb64982851a87429163906f3335ec3e0b17a6ec5",
+   "jpeg75_agree": 1.0
+  },
+  {
+   "platform": "抖音",
+   "board_id": "cart-02",
+   "code": 3212,
+   "k": 4,
+   "file": "~/Pictures/发布/20261220-夜鹿五场巡演复古像素卡带/抖音/03-月光.png",
+   "sha256": "f30b95c3f8b2843d2b2b514931f7232872a92ccc2fd29aa5230d4d949530adf3",
+   "clean": "output/投稿扩充-20261218/整帖-鹿321-v3/鹿321-03-月光.png",
+   "clean_sha256": "07620edf0867cc3f4ad0e1c7fb64982851a87429163906f3335ec3e0b17a6ec5",
+   "jpeg75_agree": 1.0
+  },
+  {
+   "platform": "小红书",
+   "board_id": "cart-03",
+   "code": 3211,
+   "k": 4,
+   "file": "~/Pictures/发布/20261220-夜鹿五场巡演复古像素卡带/小红书/04-盗作.png",
+   "sha256": "55969e622ef086be96d7ee7a34e664130ae9f043ce93c32c3ae36f94f252fc56",
+   "clean": "output/投稿扩充-20261218/整帖-鹿321-v3/鹿321-04-盗作.png",
+   "clean_sha256": "f88173355fef984a1f4aa856b3ec6edf18ce4ff9e382fc430eeb857add81d9b3",
+   "jpeg75_agree": 0.9583333333333334
+  },
+  {
+   "platform": "抖音",
+   "board_id": "cart-03",
+   "code": 3212,
+   "k": 4,
+   "file": "~/Pictures/发布/20261220-夜鹿五场巡演复古像素卡带/抖音/04-盗作.png",
+   "sha256": "63695f8ee7515b2864eee41b4daab24e0971ac9e8ab5d8a438de0d038197f51a",
+   "clean": "output/投稿扩充-20261218/整帖-鹿321-v3/鹿321-04-盗作.png",
+   "clean_sha256": "f88173355fef984a1f4aa856b3ec6edf18ce4ff9e382fc430eeb857add81d9b3",
+   "jpeg75_agree": 0.9791666666666666
+  },
+  {
+   "platform": "小红书",
+   "board_id": "cart-04",
+   "code": 3211,
+   "k": 4,
+   "file": "~/Pictures/发布/20261220-夜鹿五场巡演复古像素卡带/小红书/05-前世2024.png",
+   "sha256": "b445c188092dec27f97fd6ec9e1ae8e336cf181be2900422cc37daae31851073",
+   "clean": "output/投稿扩充-20261218/整帖-鹿321-v3/鹿321-05-前世2024.png",
+   "clean_sha256": "78ad134586f506412c062cd3ff936f0171ba5758d0bf9c5dba4d2b909e2b3960",
+   "jpeg75_agree": 1.0
+  },
+  {
+   "platform": "抖音",
+   "board_id": "cart-04",
+   "code": 3212,
+   "k": 4,
+   "file": "~/Pictures/发布/20261220-夜鹿五场巡演复古像素卡带/抖音/05-前世2024.png",
+   "sha256": "7109fe1425c2cc4b4e6a74897e4ada4d7d94a0771b919d6c5da1e9edd1c7407a",
+   "clean": "output/投稿扩充-20261218/整帖-鹿321-v3/鹿321-05-前世2024.png",
+   "clean_sha256": "78ad134586f506412c062cd3ff936f0171ba5758d0bf9c5dba4d2b909e2b3960",
+   "jpeg75_agree": 1.0
+  },
+  {
+   "platform": "小红书",
+   "board_id": "cart-05",
+   "code": 3211,
+   "k": 4,
+   "file": "~/Pictures/发布/20261220-夜鹿五场巡演复古像素卡带/小红书/06-前世2021.png",
+   "sha256": "3cb756645d94201bc67e52ac4693e3618559cce14afd504af3cebf9b0daab761",
+   "clean": "output/投稿扩充-20261218/整帖-鹿321-v3/鹿321-06-前世2021.png",
+   "clean_sha256": "511128a2146020fc8871ba18ade486a6372445bbfef621b0f2d0f48c36287ea5",
+   "jpeg75_agree": 0.9791666666666666
+  },
+  {
+   "platform": "抖音",
+   "board_id": "cart-05",
+   "code": 3212,
+   "k": 4,
+   "file": "~/Pictures/发布/20261220-夜鹿五场巡演复古像素卡带/抖音/06-前世2021.png",
+   "sha256": "0cf4aa34f53d1057fb5bde3b0d5c1e4a9bd926c0f96c6ab70a5fc82603fb146c",
+   "clean": "output/投稿扩充-20261218/整帖-鹿321-v3/鹿321-06-前世2021.png",
+   "clean_sha256": "511128a2146020fc8871ba18ade486a6372445bbfef621b0f2d0f48c36287ea5",
+   "jpeg75_agree": 1.0
+  },
+  {
+   "platform": "小红书",
+   "board_id": "cart-321-07",
+   "code": 3211,
+   "k": 4,
+   "file": "~/Pictures/发布/20261220-夜鹿五场巡演复古像素卡带/小红书/07-五盘集齐.png",
+   "sha256": "eb01856c7a32b10e9ade638c7d71f3301a6bd46804f638c9396f1ed30f89df55",
+   "clean": "output/投稿扩充-20261218/整帖-鹿321-v3/鹿321-07-五盘集齐.png",
+   "clean_sha256": "a74567f0b3d9e2381e7d2045f4476d7cd4573d3c39ad1982d06257bed41116ac",
+   "jpeg75_agree": 1.0
+  },
+  {
+   "platform": "抖音",
+   "board_id": "cart-321-07",
+   "code": 3212,
+   "k": 4,
+   "file": "~/Pictures/发布/20261220-夜鹿五场巡演复古像素卡带/抖音/07-五盘集齐.png",
+   "sha256": "9fedb3107db4f0e0634dcf43fd6a7fec1ea32d32c097964747b178c227d12a1a",
+   "clean": "output/投稿扩充-20261218/整帖-鹿321-v3/鹿321-07-五盘集齐.png",
+   "clean_sha256": "a74567f0b3d9e2381e7d2045f4476d7cd4573d3c39ad1982d06257bed41116ac",
+   "jpeg75_agree": 1.0
+  }
+ ]
+}
