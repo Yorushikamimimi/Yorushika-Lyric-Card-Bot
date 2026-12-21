@@ -1,0 +1,150 @@
+{
+ "post": "ヨルシカ 追星日常表情包 12 枚",
+ "made": "2026-12-21",
+ "tool": "publish/watermark.py",
+ "files": [
+  {
+   "platform": "X",
+   "code": 2564,
+   "k": 12,
+   "file": "~/Pictures/发布/X-表情包/第25帖-追星日常表情包12枚/01-鹿256-05-听歌中.png",
+   "sha256": "6cc0b6553faa936ddf6f242f8732c5e0b1fc0c72d32868251cce517330e7b78e",
+   "clean": "output/emoji-fan-20261207/发布原图-20261219/01-鹿256-05-听歌中.png",
+   "clean_sha256": "58161f8b1e8fdbb1ea4c68abc083e3a304165a8668a2beeae39e864fa9362394",
+   "lossless_agree": 1.0,
+   "jpeg75_agree": 1.0
+  },
+  {
+   "platform": "X",
+   "code": 2564,
+   "k": 12,
+   "file": "~/Pictures/发布/X-表情包/第25帖-追星日常表情包12枚/02-鹿256-00-预览-白底.png",
+   "sha256": "0502134609be22f89ccc37483d6193ceac522d368ace91b85f74f3def75a2b9e",
+   "clean": "output/emoji-fan-20261207/发布原图-20261219/02-鹿256-00-预览-白底.png",
+   "clean_sha256": "d1350f71c9cda1be03a53551a6826ea0eab3fbf9cf9cfaa45f29e1f579e7abe6",
+   "lossless_agree": 1.0,
+   "jpeg75_agree": 1.0
+  },
+  {
+   "platform": "X",
+   "code": 2564,
+   "k": 12,
+   "file": "~/Pictures/发布/X-表情包/第25帖-追星日常表情包12枚/03-鹿256-01-求中.png",
+   "sha256": "dc42d01566a63d51de89a2853cb3696aa65b47af47059c44c5ff00f6b86c9393",
+   "clean": "output/emoji-fan-20261207/发布原图-20261219/03-鹿256-01-求中.png",
+   "clean_sha256": "9235742409128c3187824f68380114510247c0e3c98098b52e9909111f547a87",
+   "lossless_agree": 1.0,
+   "jpeg75_agree": 1.0
+  },
+  {
+   "platform": "X",
+   "code": 2564,
+   "k": 12,
+   "file": "~/Pictures/发布/X-表情包/第25帖-追星日常表情包12枚/04-鹿256-02-中了.png",
+   "sha256": "594130005ff202460e5c22fe0d6cf3f072a49bb0d0097ad456dc80e8e499ee42",
+   "clean": "output/emoji-fan-20261207/发布原图-20261219/04-鹿256-02-中了.png",
+   "clean_sha256": "fb47ae7d1c9080918099a672a3bdaf4be7d7d552a265c2dd3941e2dca6c37aea",
+   "lossless_agree": 1.0,
+   "jpeg75_agree": 1.0
+  },
+  {
+   "platform": "X",
+   "code": 2564,
+   "k": 12,
+   "file": "~/Pictures/发布/X-表情包/第25帖-追星日常表情包12枚/05-鹿256-03-落选.png",
+   "sha256": "4ac75079a595005ab50cb1acf57963e6dbbe0b61315aa804a30b0605bcd7784b",
+   "clean": "output/emoji-fan-20261207/发布原图-20261219/05-鹿256-03-落选.png",
+   "clean_sha256": "61810d72acaa74927ab2fcb3c42115f6fe455ebe9ca054b6c894b0e2f6191d03",
+   "lossless_agree": 1.0,
+   "jpeg75_agree": 1.0
+  },
+  {
+   "platform": "X",
+   "code": 2564,
+   "k": 12,
+   "file": "~/Pictures/发布/X-表情包/第25帖-追星日常表情包12枚/06-鹿256-04-循环中.png",
+   "sha256": "e68755060aa7c51e8a97158bc544d7876d087a53b56cab86f246b874ef8cab39",
+   "clean": "output/emoji-fan-20261207/发布原图-20261219/06-鹿256-04-循环中.png",
+   "clean_sha256": "75f2244954f0fb1ca0c3cf1432f52909925dbcbce421b881a2e211f7aaea7a70",
+   "lossless_agree": 1.0,
+   "jpeg75_agree": 1.0
+  },
+  {
+   "platform": "X",
+   "code": 2564,
+   "k": 12,
+   "file": "~/Pictures/发布/X-表情包/第25帖-追星日常表情包12枚/07-鹿256-06-听哭了.png",
+   "sha256": "6ef1be661bebd365088f6dfa1459207d719d414ee7ded4ac42a2ee7e83a5b72a",
+   "clean": "output/emoji-fan-20261207/发布原图-20261219/07-鹿256-06-听哭了.png",
+   "clean_sha256": "5f1e21ae30594dd44221e7a4f71b27dc0995012d0b0791a5a2169d76779433e5",
+   "lossless_agree": 1.0,
+   "jpeg75_agree": 1.0
+  },
+  {
+   "platform": "X",
+   "code": 2564,
+   "k": 12,
+   "file": "~/Pictures/发布/X-表情包/第25帖-追星日常表情包12枚/08-鹿256-07-请听.png",
+   "sha256": "8fc28e629431a1dfb2481923e12d1a6b7d623ef57dd14cbc77197f5044380561",
+   "clean": "output/emoji-fan-20261207/发布原图-20261219/08-鹿256-07-请听.png",
+   "clean_sha256": "49d5c0006c02e2df1fac3b61c3755667615d58f50541a930a43acd24459de77c",
+   "lossless_agree": 1.0,
+   "jpeg75_agree": 1.0
+  },
+  {
+   "platform": "X",
+   "code": 2564,
+   "k": 12,
+   "file": "~/Pictures/发布/X-表情包/第25帖-追星日常表情包12枚/09-鹿256-08-发歌了.png",
+   "sha256": "649d60a840d64226d1445d0d0e55ef75218d45c37f9fef08a7e6c4697c8c7c12",
+   "clean": "output/emoji-fan-20261207/发布原图-20261219/09-鹿256-08-发歌了.png",
+   "clean_sha256": "90963677cc3e26925368e8de57a5417f8e912b71c0cb54b08b74dbedb828b209",
+   "lossless_agree": 1.0,
+   "jpeg75_agree": 1.0
+  },
+  {
+   "platform": "X",
+   "code": 2564,
+   "k": 12,
+   "file": "~/Pictures/发布/X-表情包/第25帖-追星日常表情包12枚/10-鹿256-09-不睡了.png",
+   "sha256": "4fe8a3f20618aa1a413eb30bcfe305260dca237e25ecccc6d94979b9e4b56c8a",
+   "clean": "output/emoji-fan-20261207/发布原图-20261219/10-鹿256-09-不睡了.png",
+   "clean_sha256": "07bdbbc84e20fff7c1e93bb2e9201a06518e98324a99e7f2192987acd3b16f96",
+   "lossless_agree": 1.0,
+   "jpeg75_agree": 1.0
+  },
+  {
+   "platform": "X",
+   "code": 2564,
+   "k": 12,
+   "file": "~/Pictures/发布/X-表情包/第25帖-追星日常表情包12枚/11-鹿256-10-空了.png",
+   "sha256": "15ea54503935c51f8dd26f4a788efefbdfbea93f69923f4ebbe9bb5c070d15e7",
+   "clean": "output/emoji-fan-20261207/发布原图-20261219/11-鹿256-10-空了.png",
+   "clean_sha256": "3fb5b2738286d29fa31c98b23a72493a71f9e1d992b298003f79c4c74fa0d399",
+   "lossless_agree": 1.0,
+   "jpeg75_agree": 1.0
+  },
+  {
+   "platform": "X",
+   "code": 2564,
+   "k": 12,
+   "file": "~/Pictures/发布/X-表情包/第25帖-追星日常表情包12枚/12-鹿256-11-太绝了.png",
+   "sha256": "53d4f4abe4236c556d1f70dcd027143dbdb29eec4db89aa8a87091e08be47487",
+   "clean": "output/emoji-fan-20261207/发布原图-20261219/12-鹿256-11-太绝了.png",
+   "clean_sha256": "378f4feb99a872b311d8ebc1a201539bb0f3978f41425adcf817845509b87359",
+   "lossless_agree": 1.0,
+   "jpeg75_agree": 1.0
+  },
+  {
+   "platform": "X",
+   "code": 2564,
+   "k": 12,
+   "file": "~/Pictures/发布/X-表情包/第25帖-追星日常表情包12枚/13-鹿256-12-戒断中.png",
+   "sha256": "e19b981a7f39feac04fe1270401d65d182d6ca3d5bfc42750c866b561ce68220",
+   "clean": "output/emoji-fan-20261207/发布原图-20261219/13-鹿256-12-戒断中.png",
+   "clean_sha256": "4127916a3de1e069946d45e06887941ecbce6a8a83f0ccd7e1b1f131d3adffd8",
+   "lossless_agree": 1.0,
+   "jpeg75_agree": 1.0
+  }
+ ]
+}

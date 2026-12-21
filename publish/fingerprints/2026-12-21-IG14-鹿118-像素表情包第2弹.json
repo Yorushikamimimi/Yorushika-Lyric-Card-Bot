@@ -1,0 +1,139 @@
+{
+ "post": "ヨルシカ 像素表情包第2弹 12枚",
+ "made": "2026-12-21",
+ "tool": "publish/watermark.py",
+ "files": [
+  {
+   "platform": "Instagram",
+   "code": 1213,
+   "k": 15,
+   "file": "~/Pictures/发布/Instagram-4比5/第14帖-像素表情包第2弹12枚/01-喝口咖啡.png",
+   "sha256": "6c4a813a67a6fd5e64096b36eed3c0306cbdffe26dbc8c0d9187dcf09ddaa728",
+   "clean": "output/pixel-emoji2-20261126/待验收-鹿118/发帖原图/01-喝口咖啡.png",
+   "clean_sha256": "9778302868c0ca772322f6b688354941f0fa0c656e35876c34b25e8e4149653c",
+   "lossless_agree": 1.0,
+   "jpeg75_agree": 1.0
+  },
+  {
+   "platform": "Instagram",
+   "code": 1213,
+   "k": 15,
+   "file": "~/Pictures/发布/Instagram-4比5/第14帖-像素表情包第2弹12枚/02-贴贴.png",
+   "sha256": "36d98b1e25e5c0eadd6c150d698ffba9d9416d9a56b003405fa99f09fca75638",
+   "clean": "output/pixel-emoji2-20261126/待验收-鹿118/发帖原图/02-贴贴.png",
+   "clean_sha256": "fe89672a4e84727b6e58b49400a7ba68282ce643ef3cc47c6a55c81a3c8e932b",
+   "lossless_agree": 1.0,
+   "jpeg75_agree": 1.0
+  },
+  {
+   "platform": "Instagram",
+   "code": 1213,
+   "k": 15,
+   "file": "~/Pictures/发布/Instagram-4比5/第14帖-像素表情包第2弹12枚/03-暗中观察.png",
+   "sha256": "79425abf03f8b570b0d4cfce3fc504fad4d0f56c4d7b3c54122d7f587e030327",
+   "clean": "output/pixel-emoji2-20261126/待验收-鹿118/发帖原图/03-暗中观察.png",
+   "clean_sha256": "f0253e680d39b99954535b12199b912c64447bc8ffbb4a78466f639408e8f646",
+   "lossless_agree": 1.0,
+   "jpeg75_agree": 1.0
+  },
+  {
+   "platform": "Instagram",
+   "code": 1213,
+   "k": 15,
+   "file": "~/Pictures/发布/Instagram-4比5/第14帖-像素表情包第2弹12枚/04-吃糖.png",
+   "sha256": "a05eba83ee10a2a84d366ee420c37e2b99ea68103af2b7455a10c8f5fc7babef",
+   "clean": "output/pixel-emoji2-20261126/待验收-鹿118/发帖原图/04-吃糖.png",
+   "clean_sha256": "8f553fa977d40ff88c2f3a1b678b971593c86b2f9e529577dfafea8fe8b40485",
+   "lossless_agree": 1.0,
+   "jpeg75_agree": 1.0
+  },
+  {
+   "platform": "Instagram",
+   "code": 1213,
+   "k": 15,
+   "file": "~/Pictures/发布/Instagram-4比5/第14帖-像素表情包第2弹12枚/05-嗨起来.png",
+   "sha256": "a6660a3c93f06b616d437797fe18dd9dc2d1e797f7c74939a8f08f0c6a557a24",
+   "clean": "output/pixel-emoji2-20261126/待验收-鹿118/发帖原图/05-嗨起来.png",
+   "clean_sha256": "86424065d790fd9cabb2c25b547ad4249445cdff23bfefaac0bc56ec1ddd033f",
+   "lossless_agree": 1.0,
+   "jpeg75_agree": 1.0
+  },
+  {
+   "platform": "Instagram",
+   "code": 1213,
+   "k": 15,
+   "file": "~/Pictures/发布/Instagram-4比5/第14帖-像素表情包第2弹12枚/06-emo了.png",
+   "sha256": "9fea0ef963fc84df621d0ccbc93c60a8a022badb0f4d26c2df407906b879e21a",
+   "clean": "output/pixel-emoji2-20261126/待验收-鹿118/发帖原图/06-emo了.png",
+   "clean_sha256": "b696b109992647026a48633796eee7dbf1f12487b230cb5ec99f893950ce2e73",
+   "lossless_agree": 1.0,
+   "jpeg75_agree": 1.0
+  },
+  {
+   "platform": "Instagram",
+   "code": 1213,
+   "k": 15,
+   "file": "~/Pictures/发布/Instagram-4比5/第14帖-像素表情包第2弹12枚/07-赶稿中.png",
+   "sha256": "193c18dbd60d47a808ba002bc850e36a8589ad366bc3c82a8be6ce7d559fb237",
+   "clean": "output/pixel-emoji2-20261126/待验收-鹿118/发帖原图/07-赶稿中.png",
+   "clean_sha256": "97da08455e7455e9cd4399907c2b05ff15918b5c73ee2c47519626228ec8e70e",
+   "lossless_agree": 1.0,
+   "jpeg75_agree": 1.0
+  },
+  {
+   "platform": "Instagram",
+   "code": 1213,
+   "k": 15,
+   "file": "~/Pictures/发布/Instagram-4比5/第14帖-像素表情包第2弹12枚/08-太美了.png",
+   "sha256": "f76e6c0ccbebe071638db77d06e4b2170b6149c6d519a1075bac6536135b8f19",
+   "clean": "output/pixel-emoji2-20261126/待验收-鹿118/发帖原图/08-太美了.png",
+   "clean_sha256": "78b9f14b19f247074c5d6de26a75f1f79af9a7edd67715cbc40e2151e8e980ae",
+   "lossless_agree": 1.0,
+   "jpeg75_agree": 1.0
+  },
+  {
+   "platform": "Instagram",
+   "code": 1213,
+   "k": 15,
+   "file": "~/Pictures/发布/Instagram-4比5/第14帖-像素表情包第2弹12枚/09-低调.png",
+   "sha256": "4de2a109d4e3df5b482348c990568ff02433dbcd09215cef36dc4782e1876756",
+   "clean": "output/pixel-emoji2-20261126/待验收-鹿118/发帖原图/09-低调.png",
+   "clean_sha256": "b0472979c97f7092cbc8d34f05441a5e443d6cf374614919e7fb78e6bf90c6f1",
+   "lossless_agree": 1.0,
+   "jpeg75_agree": 1.0
+  },
+  {
+   "platform": "Instagram",
+   "code": 1213,
+   "k": 15,
+   "file": "~/Pictures/发布/Instagram-4比5/第14帖-像素表情包第2弹12枚/10-搬砖中.png",
+   "sha256": "b8a32d40175b1bf4faa078219257582a806359b6d9412084fbec3ef2d2e4e911",
+   "clean": "output/pixel-emoji2-20261126/待验收-鹿118/发帖原图/10-搬砖中.png",
+   "clean_sha256": "2afb394d5a5b5dcadd32710dd062358107f28c296f9411c394c70abd3bbc0019",
+   "lossless_agree": 1.0,
+   "jpeg75_agree": 1.0
+  },
+  {
+   "platform": "Instagram",
+   "code": 1213,
+   "k": 15,
+   "file": "~/Pictures/发布/Instagram-4比5/第14帖-像素表情包第2弹12枚/11-无语.png",
+   "sha256": "fee7fc5c2cf3e8c6470978c31b671a8e8752b42cf520b8825097903051a50bf7",
+   "clean": "output/pixel-emoji2-20261126/待验收-鹿118/发帖原图/11-无语.png",
+   "clean_sha256": "72e934b4432798e727da1b4e50a8ecd752975534c5608ccd37d5227559500c48",
+   "lossless_agree": 1.0,
+   "jpeg75_agree": 1.0
+  },
+  {
+   "platform": "Instagram",
+   "code": 1213,
+   "k": 15,
+   "file": "~/Pictures/发布/Instagram-4比5/第14帖-像素表情包第2弹12枚/12-燃起来.png",
+   "sha256": "71bf4bbd9c37abf851bb079b59debee29f383ff1338852a6bd6d79c2665f9ea8",
+   "clean": "output/pixel-emoji2-20261126/待验收-鹿118/发帖原图/12-燃起来.png",
+   "clean_sha256": "75c6fc6a1e9cbf864033667b6abfcce7ad9046c572992e2d2768014e232ef707",
+   "lossless_agree": 1.0,
+   "jpeg75_agree": 1.0
+  }
+ ]
+}
