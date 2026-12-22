@@ -1,0 +1,84 @@
+{
+ "post": "X 第26帖：把五场夜鹿巡演做成了卡带，你收哪一盘？（鹿321，7张）",
+ "made": "2026-12-22",
+ "tool": "publish/watermark.py",
+ "files": [
+  {
+   "platform": "X",
+   "board_id": "cart-321-01",
+   "code": 3214,
+   "k": 4,
+   "file": "~/Pictures/发布/X-卡带/第26帖-五场巡演复古像素卡带/01-五盘陈列.png",
+   "sha256": "48bb05fc1c2387161d18653a0e096f3dc4592121f15f255994ebeab11fa62f57",
+   "clean": "output/投稿扩充-20261218/整帖-鹿321-v3/鹿321-01-五盘陈列.png",
+   "clean_sha256": "ad91a0ca0e8ca66340470b73daae9be68a7fb98312ce180b7e85e3b781710e04",
+   "jpeg75_agree": 1.0
+  },
+  {
+   "platform": "X",
+   "board_id": "cart-01",
+   "code": 3214,
+   "k": 4,
+   "file": "~/Pictures/发布/X-卡带/第26帖-五场巡演复古像素卡带/02-月猫.png",
+   "sha256": "d48a1f861d4c37fce99d66d7db9e17baae90071a2b812fc9179152fe393eb090",
+   "clean": "output/投稿扩充-20261218/整帖-鹿321-v3/鹿321-02-月猫.png",
+   "clean_sha256": "165e8d4f97908a89fdabf94cbc10c10f463f8ce7f5de83782f807dc0e51c899b",
+   "jpeg75_agree": 1.0
+  },
+  {
+   "platform": "X",
+   "board_id": "cart-02",
+   "code": 3214,
+   "k": 4,
+   "file": "~/Pictures/发布/X-卡带/第26帖-五场巡演复古像素卡带/03-月光.png",
+   "sha256": "7e3511a2f4a931dbdec7174d989fcda2cb42a62eac7c043880ec807a6ab00863",
+   "clean": "output/投稿扩充-20261218/整帖-鹿321-v3/鹿321-03-月光.png",
+   "clean_sha256": "07620edf0867cc3f4ad0e1c7fb64982851a87429163906f3335ec3e0b17a6ec5",
+   "jpeg75_agree": 1.0
+  },
+  {
+   "platform": "X",
+   "board_id": "cart-03",
+   "code": 3214,
+   "k": 4,
+   "file": "~/Pictures/发布/X-卡带/第26帖-五场巡演复古像素卡带/04-盗作.png",
+   "sha256": "60451d8384bb8b0e4865c71ce964708048eb603e4279a51febfddd715a3d38b3",
+   "clean": "output/投稿扩充-20261218/整帖-鹿321-v3/鹿321-04-盗作.png",
+   "clean_sha256": "f88173355fef984a1f4aa856b3ec6edf18ce4ff9e382fc430eeb857add81d9b3",
+   "jpeg75_agree": 0.9583
+  },
+  {
+   "platform": "X",
+   "board_id": "cart-04",
+   "code": 3214,
+   "k": 4,
+   "file": "~/Pictures/发布/X-卡带/第26帖-五场巡演复古像素卡带/05-前世2024.png",
+   "sha256": "c0ea9c61b70f59a702b7b8fb94f1c4cbfa8e2f9f878df7d90bba308ce59682a8",
+   "clean": "output/投稿扩充-20261218/整帖-鹿321-v3/鹿321-05-前世2024.png",
+   "clean_sha256": "78ad134586f506412c062cd3ff936f0171ba5758d0bf9c5dba4d2b909e2b3960",
+   "jpeg75_agree": 1.0
+  },
+  {
+   "platform": "X",
+   "board_id": "cart-05",
+   "code": 3214,
+   "k": 4,
+   "file": "~/Pictures/发布/X-卡带/第26帖-五场巡演复古像素卡带/06-前世2021.png",
+   "sha256": "9078b1543241b66c9b9ed8e96f95050c723a77c25884434e96650f7d5bc6f1cf",
+   "clean": "output/投稿扩充-20261218/整帖-鹿321-v3/鹿321-06-前世2021.png",
+   "clean_sha256": "511128a2146020fc8871ba18ade486a6372445bbfef621b0f2d0f48c36287ea5",
+   "jpeg75_agree": 0.9792
+  },
+  {
+   "platform": "X",
+   "board_id": "cart-321-07",
+   "code": 3214,
+   "k": 4,
+   "file": "~/Pictures/发布/X-卡带/第26帖-五场巡演复古像素卡带/07-五盘集齐.png",
+   "sha256": "e2bbd118360d1985556b01f7ad3a02139794cb4e9ae8ccd9e52dffbc4a8c50d0",
+   "clean": "output/投稿扩充-20261218/整帖-鹿321-v3/鹿321-07-五盘集齐.png",
+   "clean_sha256": "a74567f0b3d9e2381e7d2045f4476d7cd4573d3c39ad1982d06257bed41116ac",
+   "jpeg75_agree": 1.0
+  }
+ ]
+}

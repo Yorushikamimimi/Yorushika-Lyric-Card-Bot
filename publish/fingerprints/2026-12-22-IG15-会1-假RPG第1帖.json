@@ -1,0 +1,106 @@
+{
+ "post": "Instagram 第15帖：ヨルシカ Live 变像素RPG（1）（会-1，9张）",
+ "made": "2026-12-22",
+ "tool": "publish/watermark.py",
+ "files": [
+  {
+   "platform": "Instagram",
+   "board_id": "fav-r12",
+   "code": 1223,
+   "k": 4,
+   "file": "~/Pictures/发布/Instagram-4比5/第15帖-假RPG第1帖/01-月光2022-歩く-会話.png",
+   "sha256": "290e6eb8906a3f2eefbf44342d2fbc1d990d70828a619a982368abe02c129efa",
+   "clean": "output/pixel-rpg-talk2-20261126/待验收-鹿114/鹿114-12-R12-月光-会話.png",
+   "clean_sha256": "32d68c178d11e46d3c4b655e202e2b1aea8f22d35ebeb3c5e237b7a15f5f723f",
+   "jpeg75_agree": 1.0
+  },
+  {
+   "platform": "Instagram",
+   "board_id": "fav-r09",
+   "code": 1223,
+   "k": 4,
+   "file": "~/Pictures/发布/Instagram-4比5/第15帖-假RPG第1帖/02-月猫2024-ブレーメン-会話.png",
+   "sha256": "a9e91a04f9e130bb4f8eab7ddea481b963b6002a585d79b8362352f5df7647a2",
+   "clean": "output/pixel-rpg-talk2-20261126/待验收-鹿114/鹿114-9-R09-月と猫-会話.png",
+   "clean_sha256": "6c3b14cdd7114c7edba598f8226db202e6e19944f5a38b4a1692e88422e00a1e",
+   "jpeg75_agree": 0.9583
+  },
+  {
+   "platform": "Instagram",
+   "board_id": "fav-r10",
+   "code": 1223,
+   "k": 4,
+   "file": "~/Pictures/发布/Instagram-4比5/第15帖-假RPG第1帖/03-月猫2024-春泥棒-会話.png",
+   "sha256": "39dfab88c6656b284795e02c910efe7a2cb4daa4aaa44fceeb0b80f6bf4072ac",
+   "clean": "output/pixel-rpg-talk2-20261126/待验收-鹿114/鹿114-10-R10-月と猫-会話.png",
+   "clean_sha256": "35115ef675ae7e8e1a3eeca0d65ce81aa5e0ac293d325818f8888ea40f1466b5",
+   "jpeg75_agree": 1.0
+  },
+  {
+   "platform": "Instagram",
+   "board_id": "fav-r11",
+   "code": 1223,
+   "k": 4,
+   "file": "~/Pictures/发布/Instagram-4比5/第15帖-假RPG第1帖/04-月光2022-神様のダンス-会話.png",
+   "sha256": "e652e3a8ce28d2d24d80da564786d18bd27844aadaf684ca0b45bd13482b598a",
+   "clean": "output/pixel-rpg-talk2-20261126/待验收-鹿114/鹿114-11-R11-月光-会話.png",
+   "clean_sha256": "bae32eee3c01a967afe81c7a338add239d3ee22fec29b469df944f4b9152d8b4",
+   "jpeg75_agree": 1.0
+  },
+  {
+   "platform": "Instagram",
+   "board_id": "fav-c01",
+   "code": 1223,
+   "k": 4,
+   "file": "~/Pictures/发布/Instagram-4比5/第15帖-假RPG第1帖/05-月光Poetry-海底にて-CG.png",
+   "sha256": "1948c54818865fcf27e8e781197a1e506fdb135f729711368ee2e9acdd89b13c",
+   "clean": "output/pixel-rpg-cg-20261126/待验收-鹿116/鹿116-1-C01-CG.png",
+   "clean_sha256": "b0fb7055e5d8ac0bd8febd20a9b8b15bf1f045566095a0bd3debcecf428a154e",
+   "jpeg75_agree": 1.0
+  },
+  {
+   "platform": "Instagram",
+   "board_id": "fav-c02",
+   "code": 1223,
+   "k": 4,
+   "file": "~/Pictures/发布/Instagram-4比5/第15帖-假RPG第1帖/06-月光Poetry-関町にて-CG.png",
+   "sha256": "caa4760c377dd749bc7ff73710387bb8094403f433a4178097c9a7ddf438ad0e",
+   "clean": "output/pixel-rpg-cg-20261126/待验收-鹿116/鹿116-2-C02-CG.png",
+   "clean_sha256": "1d2f519e6a1fbe68881e5d4003e26a2e7634714ed8d6b5b960ee0cf0d146dc7d",
+   "jpeg75_agree": 1.0
+  },
+  {
+   "platform": "Instagram",
+   "board_id": "fav-c03",
+   "code": 1223,
+   "k": 4,
+   "file": "~/Pictures/发布/Instagram-4比5/第15帖-假RPG第1帖/07-月光Poetry-雨の街について①-CG.png",
+   "sha256": "9824d0aa2f9c2cb8d25477398dfe342bc4c505d44b8fa639cc030bb209dfd91e",
+   "clean": "output/pixel-rpg-cg-20261126/待验收-鹿116/鹿116-3-C03-CG.png",
+   "clean_sha256": "d0cfa58b2387fdf5cc87ca2e55c38625fbc15e0dd1e73f8f6dbdb153dd759596",
+   "jpeg75_agree": 1.0
+  },
+  {
+   "platform": "Instagram",
+   "board_id": "rpg-l88-2",
+   "code": 1223,
+   "k": 4,
+   "file": "~/Pictures/发布/Instagram-4比5/第15帖-假RPG第1帖/08-月光2022-ステータス.png",
+   "sha256": "849f967e25edc136dc21666d1f2f1020f80a35e40216d0d7694b9073d1ee8850",
+   "clean": "output/pixel-rpg-status-20261125/待验收-鹿88/鹿88-2-gekkou2022-ステータス.png",
+   "clean_sha256": "cd1433590e7d9814a4a24342b2166b24d741820150f0b2ab724084fe7c7d2477",
+   "jpeg75_agree": 1.0
+  },
+  {
+   "platform": "Instagram",
+   "board_id": "rpg-l84-1",
+   "code": 1223,
+   "k": 4,
+   "file": "~/Pictures/发布/Instagram-4比5/第15帖-假RPG第1帖/09-月光2022-セーブ.png",
+   "sha256": "5319b050cbebfe1b9fd39766da13eb053d6d180ce46b4784ee9b1bbd0dd549e1",
+   "clean": "output/pixel-rpg-save-solo-20261125/待验收-鹿84/鹿84-1-月光-セーブ.png",
+   "clean_sha256": "0390e497bb4563554026f7c3206452a2f0618f92fa8c8335abc74a7bc28d8897",
+   "jpeg75_agree": 1.0
+  }
+ ]
+}
