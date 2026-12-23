@@ -1,0 +1,115 @@
+{
+ "post": "Instagram 第16帖：ヨルシカ Live 变像素RPG（2）（会-2，9张）",
+ "made": "2026-12-23",
+ "tool": "publish/watermark.py",
+ "files": [
+  {
+   "platform": "Instagram",
+   "board_id": "fav-r16",
+   "code": 1233,
+   "k": 4,
+   "file": "~/Pictures/发布/Instagram-4比5/第16帖-假RPG第2帖/01-盗作2025-逃亡-会話.png",
+   "sha256": "f5041fa1ad2c27018e15a2c5dd76d5299f13e618ba127a5f4908b11ce619b3a1",
+   "clean": "output/pixel-rpg-talk2-20261126/待验收-鹿115/鹿115-16-R16-盗作-会話.png",
+   "clean_sha256": "a21bcf586577988096cb4cec7b7ffec0fafed83a941c59a05bb4f8767ab3e636",
+   "lossless_agree": 1.0,
+   "jpeg75_agree": 1.0
+  },
+  {
+   "platform": "Instagram",
+   "board_id": "fav-r15",
+   "code": 1233,
+   "k": 4,
+   "file": "~/Pictures/发布/Instagram-4比5/第16帖-假RPG第2帖/02-盗作2025-春ひさぎ-会話.png",
+   "sha256": "1cb8d6510f81063dd17dce6bf8438d1fb689300e1e26287dbadf900079b29a25",
+   "clean": "output/pixel-rpg-talk2-20261126/待验收-鹿115/鹿115-15-R15-盗作-会話.png",
+   "clean_sha256": "412d91ab8297e36c96f5b06643eee36b5526602200014689b4bf33034a1f1f99",
+   "lossless_agree": 1.0,
+   "jpeg75_agree": 1.0
+  },
+  {
+   "platform": "Instagram",
+   "board_id": "fav-r14",
+   "code": 1233,
+   "k": 4,
+   "file": "~/Pictures/发布/Instagram-4比5/第16帖-假RPG第2帖/03-月光2022-だから僕は音楽を辞めた-会話.png",
+   "sha256": "63e1958336b8182015e9989a3eb1897f432be7fb1e25ab0278027d6358dfac69",
+   "clean": "output/pixel-rpg-talk2-20261126/待验收-鹿115/鹿115-14-R14-月光-会話.png",
+   "clean_sha256": "ce4511fb45398b14cbe5526e544f377a067f644ad0fca730889845a71f8b485a",
+   "lossless_agree": 1.0,
+   "jpeg75_agree": 1.0
+  },
+  {
+   "platform": "Instagram",
+   "board_id": "fav-r13",
+   "code": 1233,
+   "k": 4,
+   "file": "~/Pictures/发布/Instagram-4比5/第16帖-假RPG第2帖/04-月光2022-ノーチラス-会話.png",
+   "sha256": "254e73893edf7734061420d7df65eaeac05c4c25bfe980b241321e96ccccb73f",
+   "clean": "output/pixel-rpg-talk2-20261126/待验收-鹿115/鹿115-13-R13-月光-会話.png",
+   "clean_sha256": "85b29aa9a8de385879a59cb9ed4d28f344b900dda2c6a25e25523312ae152b2c",
+   "lossless_agree": 1.0,
+   "jpeg75_agree": 1.0
+  },
+  {
+   "platform": "Instagram",
+   "board_id": "fav-c07",
+   "code": 1233,
+   "k": 4,
+   "file": "~/Pictures/发布/Instagram-4比5/第16帖-假RPG第2帖/05-盗作2025-追憶-CG.png",
+   "sha256": "96f098bf9f8d97af0884e731e64fa4a85272604ee5be2543a309bcbe0469b897",
+   "clean": "output/pixel-rpg-cg-20261126/待验收-鹿117/鹿117-7-C07-CG.png",
+   "clean_sha256": "7561ffbdd36e6f4ae866b6a82a69a59e2768cc3d2e73f921188a721482286b9a",
+   "lossless_agree": 1.0,
+   "jpeg75_agree": 0.9792
+  },
+  {
+   "platform": "Instagram",
+   "board_id": "fav-c08",
+   "code": 1233,
+   "k": 4,
+   "file": "~/Pictures/发布/Instagram-4比5/第16帖-假RPG第2帖/06-盗作2025-バスを降りて-CG.png",
+   "sha256": "c35e824e43861c52d73722be6fb57ea637f4fa883b86105632cbf289724aa1e5",
+   "clean": "output/pixel-rpg-cg-20261126/待验收-鹿117/鹿117-8-C08-CG.png",
+   "clean_sha256": "d1f09ad6fc54557c5b1fa152ef4065784d6542d6555fdc9af054b7d2b07cf6a3",
+   "lossless_agree": 1.0,
+   "jpeg75_agree": 1.0
+  },
+  {
+   "platform": "Instagram",
+   "board_id": "fav-c09",
+   "code": 1233,
+   "k": 4,
+   "file": "~/Pictures/发布/Instagram-4比5/第16帖-假RPG第2帖/07-盗作2025-山の草原-CG.png",
+   "sha256": "3e4417efa2d50a3e850ffd33bfa8042526a798e3f70918d715799d56e7596c6b",
+   "clean": "output/pixel-rpg-cg-20261126/待验收-鹿117/鹿117-9-C09-CG.png",
+   "clean_sha256": "a5fabaaf8590812186e020b2b59593a52f7f6c35104301fe8c8d806b1b2bfae4",
+   "lossless_agree": 1.0,
+   "jpeg75_agree": 1.0
+  },
+  {
+   "platform": "Instagram",
+   "board_id": "rpg-l88-5",
+   "code": 1233,
+   "k": 4,
+   "file": "~/Pictures/发布/Instagram-4比5/第16帖-假RPG第2帖/08-盗作2025-ステータス.png",
+   "sha256": "7e5dcf78d110e0a6a5bdc83cc93b76d672bf32b6f9b214140ca87c56c8985b27",
+   "clean": "output/pixel-rpg-status-20261125/待验收-鹿88/鹿88-5-tousaku2025-ステータス.png",
+   "clean_sha256": "1eccc202e734e3f393a7ad1f820ab0991cd412b5b99f819f9010ad8611b67767",
+   "lossless_agree": 1.0,
+   "jpeg75_agree": 1.0
+  },
+  {
+   "platform": "Instagram",
+   "board_id": "rpg-l84-2",
+   "code": 1233,
+   "k": 4,
+   "file": "~/Pictures/发布/Instagram-4比5/第16帖-假RPG第2帖/09-盗作2025-セーブ.png",
+   "sha256": "17b9e035df0df60f8b931bab4904d7711d1d65cbbb7d530f5d332b0f377dba9a",
+   "clean": "output/pixel-rpg-save-solo-20261125/待验收-鹿84/鹿84-2-盗作-セーブ.png",
+   "clean_sha256": "c4b8fc297f1dbd6a1b09f2ba8fd05c8935b648ff37230bd458b21060ecf886f9",
+   "lossless_agree": 1.0,
+   "jpeg75_agree": 1.0
+  }
+ ]
+}
