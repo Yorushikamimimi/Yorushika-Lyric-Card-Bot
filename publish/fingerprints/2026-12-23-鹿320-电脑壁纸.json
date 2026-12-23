@@ -1,0 +1,311 @@
+{
+  "date": "2026-12-23",
+  "post": "壁纸-电脑",
+  "card": "鹿320",
+  "title": "把suis装进电脑里（壁纸3/3）",
+  "source_dir": "output/三方向试做-20261215/验收定版/鹿320",
+  "output_dir": "~/Pictures/发布/20261223-夜鹿电脑壁纸",
+  "count": 14,
+  "platforms": {
+    "小红书": [
+      {
+        "file": "鹿320-01-系列封面.png",
+        "watermark_code": 3201,
+        "k": 8,
+        "status": "embedded",
+        "lossless_code": 3201,
+        "lossless_acc": 1.0,
+        "jpeg75_code": 3201,
+        "jpeg75_acc": 1.0,
+        "sha256": "b52ccf75406526ad99ec72bd32d555b0a7be4befec04e9bb83a883caf0a94aac"
+      },
+      {
+        "file": "鹿320-02-宽屏-圣诞星夜蓝.png",
+        "watermark_code": 3201,
+        "k": 8,
+        "status": "embedded",
+        "lossless_code": 3201,
+        "lossless_acc": 1.0,
+        "jpeg75_code": 3201,
+        "jpeg75_acc": 1.0,
+        "sha256": "a3ce6171507b80d1421549167a775ad33261c6c969827d54d95e46241bd3ea2b"
+      },
+      {
+        "file": "鹿320-03-宽屏-星月雾蓝.png",
+        "watermark_code": 3201,
+        "k": 8,
+        "status": "embedded",
+        "lossless_code": 3201,
+        "lossless_acc": 1.0,
+        "jpeg75_code": 3201,
+        "jpeg75_acc": 1.0,
+        "sha256": "99dfc966097d0dfc0fd8f3e2942c23d91ea05e0b4e654ef6591e0d39b61bc433"
+      },
+      {
+        "file": "鹿320-04-宽屏-圣诞莓果红.png",
+        "watermark_code": 3201,
+        "k": 8,
+        "status": "embedded",
+        "lossless_code": 3201,
+        "lossless_acc": 1.0,
+        "jpeg75_code": 3201,
+        "jpeg75_acc": 1.0,
+        "sha256": "fc26edfe499a5599bdd6bd745392e5ea09161b15424ef00f975b005800c17596"
+      },
+      {
+        "file": "鹿320-05-宽屏-Elma向日葵.png",
+        "watermark_code": 3201,
+        "k": 8,
+        "status": "embedded",
+        "lossless_code": 3201,
+        "lossless_acc": 1.0,
+        "jpeg75_code": 3201,
+        "jpeg75_acc": 1.0,
+        "sha256": "172e4862eb088049526ef70d6a2bd15551b7f80389cdb2175557ebb3e5925ca8"
+      },
+      {
+        "file": "鹿320-06-宽屏-圣诞奶油暖冬.png",
+        "watermark_code": null,
+        "k": null,
+        "status": "clean_copy_bright_bg",
+        "note": "可用方块只有 0 块，不够 48 块",
+        "sha256": "b345d3ee0479ed1a9067f1e08869507269bcbc726dfd4e68f85066d45def8534"
+      },
+      {
+        "file": "鹿320-07-宽屏-盗作薰衣草-像素.png",
+        "watermark_code": 3201,
+        "k": 8,
+        "status": "embedded",
+        "lossless_code": 3201,
+        "lossless_acc": 1.0,
+        "jpeg75_code": 3201,
+        "jpeg75_acc": 1.0,
+        "sha256": "3d2c9826ba9d83a62bd5bdd38459c763162868c47ddcb53d93d28f72dc8ff18a"
+      },
+      {
+        "file": "鹿320-08-宽屏-圣诞深夜蓝.png",
+        "watermark_code": 3201,
+        "k": 8,
+        "status": "embedded",
+        "lossless_code": 3201,
+        "lossless_acc": 1.0,
+        "jpeg75_code": 3201,
+        "jpeg75_acc": 1.0,
+        "sha256": "a0610c7ecd1ac485076e67abca09088b9f6cfc2832ffa28475819a142c86efe5"
+      },
+      {
+        "file": "鹿320-09-宽屏-春泥棒樱花粉.png",
+        "watermark_code": null,
+        "k": null,
+        "status": "clean_copy_bright_bg",
+        "note": "可用方块只有 0 块，不够 48 块",
+        "sha256": "8b04c89c90120f8b07dec54ae1e6e699de9eef42f9b7d273887d36260117746c"
+      },
+      {
+        "file": "鹿320-10-宽屏-圣诞奶油白.png",
+        "watermark_code": 3201,
+        "k": 8,
+        "status": "embedded",
+        "lossless_code": 3201,
+        "lossless_acc": 1.0,
+        "jpeg75_code": 3201,
+        "jpeg75_acc": 1.0,
+        "sha256": "6e20d14715f63e0432124416697c400f3a581522cf9d03efb290b08bf37af054"
+      },
+      {
+        "file": "鹿320-11-宽屏-晴空蓝信纸.png",
+        "watermark_code": 3201,
+        "k": 8,
+        "status": "embedded",
+        "lossless_code": 3201,
+        "lossless_acc": 1.0,
+        "jpeg75_code": 3201,
+        "jpeg75_acc": 1.0,
+        "sha256": "c9fed295414dca97bad9d2b299d10d7a819e2556971711cc947d29a526825a6b"
+      },
+      {
+        "file": "鹿320-12-宽屏-圣诞暖可可.png",
+        "watermark_code": 3201,
+        "k": 8,
+        "status": "embedded",
+        "lossless_code": 3201,
+        "lossless_acc": 1.0,
+        "jpeg75_code": 3201,
+        "jpeg75_acc": 1.0,
+        "sha256": "fa457202d3cdf3e17b5ab913739d08549a9ac8c4653d0d1975b27aa18bb928d7"
+      },
+      {
+        "file": "鹿320-13-宽屏-日常薄荷-像素.png",
+        "watermark_code": 3201,
+        "k": 8,
+        "status": "embedded",
+        "lossless_code": 3201,
+        "lossless_acc": 1.0,
+        "jpeg75_code": 3201,
+        "jpeg75_acc": 1.0,
+        "sha256": "22ee3f736421ab3c15aac709d339dda5409ca4d32d5d0cb4055613a781821c7b"
+      },
+      {
+        "file": "鹿320-14-宽屏-幻燈夕阳橘.png",
+        "watermark_code": 3201,
+        "k": 8,
+        "status": "embedded",
+        "lossless_code": 3201,
+        "lossless_acc": 1.0,
+        "jpeg75_code": 3201,
+        "jpeg75_acc": 1.0,
+        "sha256": "8499e33c6ff1279048a1f1d373b8d3eeebdc2bab2fb8b7277451fa03634f5045"
+      }
+    ],
+    "抖音": [
+      {
+        "file": "鹿320-01-系列封面.png",
+        "watermark_code": 3202,
+        "k": 8,
+        "status": "embedded",
+        "lossless_code": 3202,
+        "lossless_acc": 1.0,
+        "jpeg75_code": 3202,
+        "jpeg75_acc": 1.0,
+        "sha256": "5d9d093380280285cc42ed04742c4766e1d193ffe8ad3e8f453dbc9ec313b709"
+      },
+      {
+        "file": "鹿320-02-宽屏-圣诞星夜蓝.png",
+        "watermark_code": 3202,
+        "k": 8,
+        "status": "embedded",
+        "lossless_code": 3202,
+        "lossless_acc": 1.0,
+        "jpeg75_code": 3202,
+        "jpeg75_acc": 1.0,
+        "sha256": "b5f09fb1d8bb1a195068ec59e0bc3d307a83b2c8d3f2006dc9cc3ebb7c930411"
+      },
+      {
+        "file": "鹿320-03-宽屏-星月雾蓝.png",
+        "watermark_code": 3202,
+        "k": 8,
+        "status": "embedded",
+        "lossless_code": 3202,
+        "lossless_acc": 1.0,
+        "jpeg75_code": 3202,
+        "jpeg75_acc": 1.0,
+        "sha256": "d6e960f5d11414754b405d88e80bc103e11e348e339f3130209a67bab43d309b"
+      },
+      {
+        "file": "鹿320-04-宽屏-圣诞莓果红.png",
+        "watermark_code": 3202,
+        "k": 8,
+        "status": "embedded",
+        "lossless_code": 3202,
+        "lossless_acc": 1.0,
+        "jpeg75_code": 3202,
+        "jpeg75_acc": 1.0,
+        "sha256": "7eaf05ea13f8b35cbf8822aea2ba2062084b48d537faeeb5ef05ba0f57eb7ee5"
+      },
+      {
+        "file": "鹿320-05-宽屏-Elma向日葵.png",
+        "watermark_code": 3202,
+        "k": 8,
+        "status": "embedded",
+        "lossless_code": 3202,
+        "lossless_acc": 1.0,
+        "jpeg75_code": 3202,
+        "jpeg75_acc": 1.0,
+        "sha256": "21d0f944de0bced9ab7dd24a06d004b59851151f7ac266c432c1ec3af1554c20"
+      },
+      {
+        "file": "鹿320-06-宽屏-圣诞奶油暖冬.png",
+        "watermark_code": null,
+        "k": null,
+        "status": "clean_copy_bright_bg",
+        "note": "可用方块只有 0 块，不够 48 块",
+        "sha256": "b345d3ee0479ed1a9067f1e08869507269bcbc726dfd4e68f85066d45def8534"
+      },
+      {
+        "file": "鹿320-07-宽屏-盗作薰衣草-像素.png",
+        "watermark_code": 3202,
+        "k": 8,
+        "status": "embedded",
+        "lossless_code": 3202,
+        "lossless_acc": 1.0,
+        "jpeg75_code": 3202,
+        "jpeg75_acc": 1.0,
+        "sha256": "f53771cd65eb5d6835d92817ac05638c8f01dcbc1f1e6ac0c317d13e9e449702"
+      },
+      {
+        "file": "鹿320-08-宽屏-圣诞深夜蓝.png",
+        "watermark_code": 3202,
+        "k": 8,
+        "status": "embedded",
+        "lossless_code": 3202,
+        "lossless_acc": 1.0,
+        "jpeg75_code": 3202,
+        "jpeg75_acc": 1.0,
+        "sha256": "2cdbc326c30a411b704e8ef284be0500e60853a4ba953de98d66f5826d19c97c"
+      },
+      {
+        "file": "鹿320-09-宽屏-春泥棒樱花粉.png",
+        "watermark_code": null,
+        "k": null,
+        "status": "clean_copy_bright_bg",
+        "note": "可用方块只有 0 块，不够 48 块",
+        "sha256": "8b04c89c90120f8b07dec54ae1e6e699de9eef42f9b7d273887d36260117746c"
+      },
+      {
+        "file": "鹿320-10-宽屏-圣诞奶油白.png",
+        "watermark_code": 3202,
+        "k": 8,
+        "status": "embedded",
+        "lossless_code": 3202,
+        "lossless_acc": 1.0,
+        "jpeg75_code": 3202,
+        "jpeg75_acc": 1.0,
+        "sha256": "0657618d2e9e4c671a2257cc5924b066cb8b3e416707a8f546e59b7db1d1f99d"
+      },
+      {
+        "file": "鹿320-11-宽屏-晴空蓝信纸.png",
+        "watermark_code": 3202,
+        "k": 8,
+        "status": "embedded",
+        "lossless_code": 3202,
+        "lossless_acc": 1.0,
+        "jpeg75_code": 3202,
+        "jpeg75_acc": 1.0,
+        "sha256": "876cfc14848b3293eb8a3097c5dcaf9abcdc939b683345d1ccf23c2d5d5cb715"
+      },
+      {
+        "file": "鹿320-12-宽屏-圣诞暖可可.png",
+        "watermark_code": 3202,
+        "k": 8,
+        "status": "embedded",
+        "lossless_code": 3202,
+        "lossless_acc": 1.0,
+        "jpeg75_code": 3202,
+        "jpeg75_acc": 1.0,
+        "sha256": "79f41d59c13ed56b9882cff33d29c29449bf3057e53afe13fb19041769d3d74e"
+      },
+      {
+        "file": "鹿320-13-宽屏-日常薄荷-像素.png",
+        "watermark_code": 3202,
+        "k": 8,
+        "status": "embedded",
+        "lossless_code": 3202,
+        "lossless_acc": 1.0,
+        "jpeg75_code": 3202,
+        "jpeg75_acc": 1.0,
+        "sha256": "49c84a633f209d8428fb7a1c5d92785bd53766fae014dd3dbe3c2799de1e102f"
+      },
+      {
+        "file": "鹿320-14-宽屏-幻燈夕阳橘.png",
+        "watermark_code": 3202,
+        "k": 8,
+        "status": "embedded",
+        "lossless_code": 3202,
+        "lossless_acc": 1.0,
+        "jpeg75_code": 3202,
+        "jpeg75_acc": 1.0,
+        "sha256": "fd4f79481427884d54bb5cd1d94eb8842aefab10b54dc34712d6416b7ae04816"
+      }
+    ]
+  }
+}
