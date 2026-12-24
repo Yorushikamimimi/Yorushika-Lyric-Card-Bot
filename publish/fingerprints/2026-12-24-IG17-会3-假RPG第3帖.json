@@ -1,0 +1,115 @@
+{
+ "post": "Instagram 第17帖：ヨルシカ Live 变像素RPG（3）（会-3，9张 3:4 原版不裁边）",
+ "made": "2026-12-24",
+ "tool": "publish/watermark.py",
+ "files": [
+  {
+   "platform": "Instagram",
+   "board_id": "fav-r05",
+   "code": 1263,
+   "k": 4,
+   "file": "~/Pictures/发布/Instagram-4比5/第17帖-假RPG第3帖/01-前世2024-晴る-会話.jpg",
+   "sha256": "68c269992d87c9d6bebcb2de9f9f4581d81b611cfd9c6088f4734fe716b22add",
+   "clean": "output/pixel-rpg-talk2-20261126/待验收-鹿113/鹿113-5-R05-前世-会話.png",
+   "clean_sha256": "694e0404173b8bcb86ec28f4b0b3ed8c3c27f6dae552513653c8557590302484",
+   "lossless_agree": 1.0,
+   "jpg95_agree": 1.0
+  },
+  {
+   "platform": "Instagram",
+   "board_id": "fav-r06",
+   "code": 1263,
+   "k": 4,
+   "file": "~/Pictures/发布/Instagram-4比5/第17帖-假RPG第3帖/02-前世2024-ルバート-会話.jpg",
+   "sha256": "2bbd2f80782709793437d2ee0d0fcfb84b09e6dd8c1be2a17396c42d9d5115b9",
+   "clean": "output/pixel-rpg-talk2-20261126/待验收-鹿113/鹿113-6-R06-前世-会話.png",
+   "clean_sha256": "6bc3da480378f8698b8ec45e394bffd6c00229a228a22500328f8305d4d2de8e",
+   "lossless_agree": 1.0,
+   "jpg95_agree": 1.0
+  },
+  {
+   "platform": "Instagram",
+   "board_id": "fav-r07",
+   "code": 1263,
+   "k": 4,
+   "file": "~/Pictures/发布/Instagram-4比5/第17帖-假RPG第3帖/03-月猫2024-チノカテ-会話.jpg",
+   "sha256": "34f1ac5dc3d785ce8c60629ed5d229c0c9f95aacca06ac71206f59ca12d77a0e",
+   "clean": "output/pixel-rpg-talk2-20261126/待验收-鹿113/鹿113-7-R07-月と猫-会話.png",
+   "clean_sha256": "649ecdbf31dca0763209b04a3ef12bd6e49487ddde010986a3d91220829d1d97",
+   "lossless_agree": 1.0,
+   "jpg95_agree": 1.0
+  },
+  {
+   "platform": "Instagram",
+   "board_id": "fav-r08",
+   "code": 1263,
+   "k": 4,
+   "file": "~/Pictures/发布/Instagram-4比5/第17帖-假RPG第3帖/04-月猫2024-雨とカプチーノ-会話.jpg",
+   "sha256": "896afb27028bd3757e5c7022077fe84493d7acf3cf113c531d7a08bd0fbcfc46",
+   "clean": "output/pixel-rpg-talk2-20261126/待验收-鹿113/鹿113-8-R08-月と猫-会話.png",
+   "clean_sha256": "fab3bf4641cd8686343f245d4e773e02c25447b71f57bfadfc0966543e9f5ed3",
+   "lossless_agree": 1.0,
+   "jpg95_agree": 1.0
+  },
+  {
+   "platform": "Instagram",
+   "board_id": "fav-c10",
+   "code": 1263,
+   "k": 4,
+   "file": "~/Pictures/发布/Instagram-4比5/第17帖-假RPG第3帖/05-月猫2024-さよならモルテン-CG.jpg",
+   "sha256": "c4e7c8b057c5bb7f0fa762febd752b03122425949450ec1b05c907bd67013f09",
+   "clean": "output/pixel-rpg-cg-20261126/待验收-鹿117/鹿117-10-C10-CG.png",
+   "clean_sha256": "5f97a63b6cda85066b7a2050948b791895364ddecf7e0bf97343f5ce1ce1acf1",
+   "lossless_agree": 1.0,
+   "jpg95_agree": 1.0
+  },
+  {
+   "platform": "Instagram",
+   "board_id": "fav-c11",
+   "code": 1263,
+   "k": 4,
+   "file": "~/Pictures/发布/Instagram-4比5/第17帖-假RPG第3帖/06-月猫2024-春泥棒1-CG.jpg",
+   "sha256": "eec603eb040e5495da08fb958274f7193a39ca1f684f16ff4a4cd83166b6a19b",
+   "clean": "output/pixel-rpg-cg-20261126/待验收-鹿117/鹿117-11-C11-CG.png",
+   "clean_sha256": "8fe2278a2043d30d76bde693daa5d2178a0457e16716b2047128d5e265876c74",
+   "lossless_agree": 1.0,
+   "jpg95_agree": 1.0
+  },
+  {
+   "platform": "Instagram",
+   "board_id": "fav-c12",
+   "code": 1263,
+   "k": 4,
+   "file": "~/Pictures/发布/Instagram-4比5/第17帖-假RPG第3帖/07-月猫2024-春泥棒2-CG.jpg",
+   "sha256": "ee69d2bb475392a6723ec1f5623355061bcdc14b51bf02755dfae70c600b03f6",
+   "clean": "output/pixel-rpg-cg-20261126/待验收-鹿117/鹿117-12-C12-CG.png",
+   "clean_sha256": "e991dbd64237206f0d50c07a7f7985ee99fb64c6466e4a61fd56187346f22152",
+   "lossless_agree": 1.0,
+   "jpg95_agree": 1.0
+  },
+  {
+   "platform": "Instagram",
+   "board_id": "rpg-l88-4",
+   "code": 1263,
+   "k": 4,
+   "file": "~/Pictures/发布/Instagram-4比5/第17帖-假RPG第3帖/08-月猫2024-ステータス.jpg",
+   "sha256": "2fb8d8f3bd02f3d822f712d5c76abf61dc388b1b61cce0712f4ad240d406b1d5",
+   "clean": "output/pixel-rpg-status-20261125/待验收-鹿88/鹿88-4-tsukineko2024-ステータス.png",
+   "clean_sha256": "4a18e4e6ac78c31c69c80a2c13dd7634ab51c821cb1b49f58c0f9e8ccf9cad95",
+   "lossless_agree": 1.0,
+   "jpg95_agree": 1.0
+  },
+  {
+   "platform": "Instagram",
+   "board_id": "rpg-l87-2",
+   "code": 1263,
+   "k": 4,
+   "file": "~/Pictures/发布/Instagram-4比5/第17帖-假RPG第3帖/09-月猫2024-セーブ.jpg",
+   "sha256": "ba408206bee969d91234a09f4e1d36f39d3e52de4007b83e61f7b1ee4101d1ca",
+   "clean": "output/pixel-rpg-save-solo2-20261125/待验收-鹿87/鹿87-2-tsukineko2024-セーブ.png",
+   "clean_sha256": "8aeb54c9322985d4810204b4b5947e6a328ba3467ebbb13ffd65db3cf5822eb4",
+   "lossless_agree": 1.0,
+   "jpg95_agree": 1.0
+  }
+ ]
+}

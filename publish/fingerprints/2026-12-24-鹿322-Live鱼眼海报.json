@@ -1,0 +1,256 @@
+{
+  "date": "2026-12-24",
+  "post": "Live 鱼眼海报 8 张（鹿272＋鹿322）",
+  "cards": [
+    "鹿272",
+    "鹿322"
+  ],
+  "output_dir": "~/Pictures/发布/20261224-夜鹿Live鱼眼海报",
+  "codes": {
+    "小红书": "3221",
+    "抖音": "3222"
+  },
+  "generated_at": "2026-12-24 11:02:58",
+  "items": [
+    {
+      "platform": "小红书",
+      "work_id": "fisheye-l322-1",
+      "file": "01-开场.png",
+      "source": "output/投稿扩充-20261218/待验收-鹿322/鹿322-01-开场.png",
+      "code": "3221",
+      "k": 4,
+      "status": "watermarked",
+      "lossless_acc": 1.0,
+      "jpeg75_acc": 0.9792,
+      "size": [
+        1080,
+        1440
+      ]
+    },
+    {
+      "platform": "小红书",
+      "work_id": "fisheye-l272-2",
+      "file": "02-月光2022.png",
+      "source": "output/live-fisheye-20261209/鹿272-2/鹿272-2-2-gekkou2022.png",
+      "code": "3221",
+      "k": 4,
+      "status": "watermarked",
+      "lossless_acc": 1.0,
+      "jpeg75_acc": 1.0,
+      "size": [
+        1080,
+        1440
+      ]
+    },
+    {
+      "platform": "小红书",
+      "work_id": "fisheye-l272-1",
+      "file": "03-月猫2024.png",
+      "source": "output/live-fisheye-20261209/鹿272-2/鹿272-2-1-tsukineko2024.png",
+      "code": "3221",
+      "k": 4,
+      "status": "watermarked",
+      "lossless_acc": 1.0,
+      "jpeg75_acc": 1.0,
+      "size": [
+        1080,
+        1440
+      ]
+    },
+    {
+      "platform": "小红书",
+      "work_id": "fisheye-l322-4",
+      "file": "04-场间.png",
+      "source": "output/投稿扩充-20261218/待验收-鹿322/鹿322-04-场间.png",
+      "code": "3221",
+      "k": 4,
+      "status": "watermarked",
+      "lossless_acc": 1.0,
+      "jpeg75_acc": 0.9792,
+      "size": [
+        1080,
+        1440
+      ]
+    },
+    {
+      "platform": "小红书",
+      "work_id": "fisheye-l272-3",
+      "file": "05-盗作2025.png",
+      "source": "output/live-fisheye-20261209/鹿272-2/鹿272-2-3-tousaku2025.png",
+      "code": "3221",
+      "k": 4,
+      "status": "watermarked",
+      "lossless_acc": 1.0,
+      "jpeg75_acc": 1.0,
+      "size": [
+        1080,
+        1440
+      ]
+    },
+    {
+      "platform": "小红书",
+      "work_id": "fisheye-l272-4",
+      "file": "06-前世2024.png",
+      "source": "output/live-fisheye-20261209/鹿272-2/鹿272-2-4-zense2024.png",
+      "code": "3221",
+      "k": 4,
+      "status": "watermarked",
+      "lossless_acc": 1.0,
+      "jpeg75_acc": 0.9792,
+      "size": [
+        1080,
+        1440
+      ]
+    },
+    {
+      "platform": "小红书",
+      "work_id": "fisheye-l272-5",
+      "file": "07-前世2021.png",
+      "source": "output/live-fisheye-20261209/鹿272-2/鹿272-2-5-zense2021.png",
+      "code": "3221",
+      "k": 4,
+      "status": "watermarked",
+      "lossless_acc": 1.0,
+      "jpeg75_acc": 0.9583,
+      "size": [
+        1080,
+        1440
+      ]
+    },
+    {
+      "platform": "小红书",
+      "work_id": "fisheye-l322-8",
+      "file": "08-散场.png",
+      "source": "output/投稿扩充-20261218/待验收-鹿322/鹿322-08-散场.png",
+      "code": "3221",
+      "k": 4,
+      "status": "watermarked",
+      "lossless_acc": 1.0,
+      "jpeg75_acc": 1.0,
+      "size": [
+        1080,
+        1440
+      ]
+    },
+    {
+      "platform": "抖音",
+      "work_id": "fisheye-l322-1",
+      "file": "01-开场.png",
+      "source": "output/投稿扩充-20261218/待验收-鹿322/鹿322-01-开场.png",
+      "code": "3222",
+      "k": 4,
+      "status": "watermarked",
+      "lossless_acc": 1.0,
+      "jpeg75_acc": 0.9792,
+      "size": [
+        1080,
+        1440
+      ]
+    },
+    {
+      "platform": "抖音",
+      "work_id": "fisheye-l272-2",
+      "file": "02-月光2022.png",
+      "source": "output/live-fisheye-20261209/鹿272-2/鹿272-2-2-gekkou2022.png",
+      "code": "3222",
+      "k": 4,
+      "status": "watermarked",
+      "lossless_acc": 1.0,
+      "jpeg75_acc": 1.0,
+      "size": [
+        1080,
+        1440
+      ]
+    },
+    {
+      "platform": "抖音",
+      "work_id": "fisheye-l272-1",
+      "file": "03-月猫2024.png",
+      "source": "output/live-fisheye-20261209/鹿272-2/鹿272-2-1-tsukineko2024.png",
+      "code": "3222",
+      "k": 4,
+      "status": "watermarked",
+      "lossless_acc": 1.0,
+      "jpeg75_acc": 0.9792,
+      "size": [
+        1080,
+        1440
+      ]
+    },
+    {
+      "platform": "抖音",
+      "work_id": "fisheye-l322-4",
+      "file": "04-场间.png",
+      "source": "output/投稿扩充-20261218/待验收-鹿322/鹿322-04-场间.png",
+      "code": "3222",
+      "k": 4,
+      "status": "watermarked",
+      "lossless_acc": 1.0,
+      "jpeg75_acc": 0.9583,
+      "size": [
+        1080,
+        1440
+      ]
+    },
+    {
+      "platform": "抖音",
+      "work_id": "fisheye-l272-3",
+      "file": "05-盗作2025.png",
+      "source": "output/live-fisheye-20261209/鹿272-2/鹿272-2-3-tousaku2025.png",
+      "code": "3222",
+      "k": 4,
+      "status": "watermarked",
+      "lossless_acc": 1.0,
+      "jpeg75_acc": 1.0,
+      "size": [
+        1080,
+        1440
+      ]
+    },
+    {
+      "platform": "抖音",
+      "work_id": "fisheye-l272-4",
+      "file": "06-前世2024.png",
+      "source": "output/live-fisheye-20261209/鹿272-2/鹿272-2-4-zense2024.png",
+      "code": "3222",
+      "k": 4,
+      "status": "watermarked",
+      "lossless_acc": 1.0,
+      "jpeg75_acc": 0.9792,
+      "size": [
+        1080,
+        1440
+      ]
+    },
+    {
+      "platform": "抖音",
+      "work_id": "fisheye-l272-5",
+      "file": "07-前世2021.png",
+      "source": "output/live-fisheye-20261209/鹿272-2/鹿272-2-5-zense2021.png",
+      "code": "3222",
+      "k": 4,
+      "status": "watermarked",
+      "lossless_acc": 1.0,
+      "jpeg75_acc": 0.9583,
+      "size": [
+        1080,
+        1440
+      ]
+    },
+    {
+      "platform": "抖音",
+      "work_id": "fisheye-l322-8",
+      "file": "08-散场.png",
+      "source": "output/投稿扩充-20261218/待验收-鹿322/鹿322-08-散场.png",
+      "code": "3222",
+      "k": 4,
+      "status": "watermarked",
+      "lossless_acc": 1.0,
+      "jpeg75_acc": 1.0,
+      "size": [
+        1080,
+        1440
+      ]
+    }
+  ]
+}
