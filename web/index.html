@@ -1,10 +1,10 @@
 <!doctype html>
 <html lang="zh-CN">
-<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>ヨルシカ · 留住这一帧</title><link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' shape-rendering='crispEdges' role='img' aria-label='%E7%A2%8E%E9%B8%A3'%3E%3Crect width='16' height='16' rx='2' fill='#14182E'/%3E%3Cpath fill='#F3E5AB' d='M2 1h2v1h-2zM12 1h2v1h-2zM2 2h2v1h-2zM12 2h2v1h-2zM3 3h2v1h-2zM11 3h2v1h-2zM4 4h2v1h-2zM10 4h2v1h-2zM5 5h2v1h-2zM9 5h2v1h-2zM6 6h4v1h-4zM7 7h2v1h-2zM7 8h2v1h-2zM6 9h2v1h-2zM6 10h2v1h-2zM5 11h2v1h-2z'/%3E%3Cpath fill='#FFD166' d='M3 13h2v1h-2zM3 14h2v1h-2zM1 15h1v1h-1z'/%3E%3C/svg%3E"><link rel="stylesheet" href="/static/style.css?v=20261107c"><script src="/static/app.js?v=20261107c" defer></script><script src="/static/review.js?v=20261107c" defer></script></head>
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>ヨルシカ · 留住这一帧</title><link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' shape-rendering='crispEdges' role='img' aria-label='%E7%A2%8E%E9%B8%A3'%3E%3Crect width='16' height='16' rx='2' fill='#14182E'/%3E%3Cpath fill='#F3E5AB' d='M2 1h2v1h-2zM12 1h2v1h-2zM2 2h2v1h-2zM12 2h2v1h-2zM3 3h2v1h-2zM11 3h2v1h-2zM4 4h2v1h-2zM10 4h2v1h-2zM5 5h2v1h-2zM9 5h2v1h-2zM6 6h4v1h-4zM7 7h2v1h-2zM7 8h2v1h-2zM6 9h2v1h-2zM6 10h2v1h-2zM5 11h2v1h-2z'/%3E%3Cpath fill='#FFD166' d='M3 13h2v1h-2zM3 14h2v1h-2zM1 15h1v1h-1z'/%3E%3C/svg%3E"><link rel="stylesheet" href="/static/style.css?v=20261225a"><script src="/static/app.js?v=20261225a" defer></script><script src="/static/review.js?v=20261225a" defer></script><script src="/static/diy.js?v=20261225a" defer></script></head>
 <body>
   <header class="masthead"><a href="/" class="brand" aria-label="夜鹿工作室首页">ヨルシカ<span>FAN'S ATELIER / 私人收藏</span></a><div class="edition">PHOTO & DRAWING<br>01 — 留住这一帧</div></header>
   <main>
-    <div class="page-heading"><div><p class="eyebrow">THE MOMENT, KEPT.</p><h1>把喜欢的画面，留下来。</h1></div><nav class="tabs" aria-label="作品类型"><button id="wallpaper-tab" class="active" aria-pressed="true">视频壁纸 <span>01</span></button><button id="avatar-tab" aria-pressed="false">头像与插画 <span>02</span></button><button id="review-tab" aria-pressed="false">待挑 <span>03</span><b id="review-tab-count" class="tab-badge" hidden></b></button><i id="tab-ink" class="tab-ink" aria-hidden="true"></i></nav></div>
+    <div class="page-heading"><div><p class="eyebrow">THE MOMENT, KEPT.</p><h1>把喜欢的画面，留下来。</h1></div><nav class="tabs" aria-label="作品类型"><button id="wallpaper-tab" class="active" aria-pressed="true">视频壁纸 <span>01</span></button><button id="avatar-tab" aria-pressed="false">头像与插画 <span>02</span></button><button id="review-tab" aria-pressed="false">待挑 <span>03</span><b id="review-tab-count" class="tab-badge" hidden></b></button><button id="diy-tab" aria-pressed="false">模板换图 <span>04</span></button><i id="tab-ink" class="tab-ink" aria-hidden="true"></i></nav></div>
     <section id="wallpaper-panel" aria-label="视频壁纸工作台">
       <div class="workspace">
         <div class="preview-column"><div class="preview-topline"><span><span id="preview-label">视频原帧</span> · <span id="preview-dimensions">3456 × 2234</span></span><div class="preview-nav"><button id="workspace-prev" type="button" aria-label="上一张">‹ 上一张</button><span id="workspace-position" aria-live="polite"></span><button id="workspace-next" type="button" aria-label="下一张">下一张 ›</button></div></div><div id="preview-stage" class="preview-stage"><div id="preview-frame" class="preview-frame"><img id="main-preview" alt="所选视频画面的裁切预览" title="点画面进入看图模式" hidden><p id="preview-empty">正在打开视频画廊…</p></div><div id="preview-load" class="load-bar" aria-hidden="true"><i></i></div></div><div class="image-caption"><div><h2 id="image-title">选一张你喜欢的画面</h2><p id="image-source">从本地 Live 与 MV 中寻找一个值得留下的瞬间。</p></div><div class="caption-side"><span id="review-badge" class="review-badge" hidden></span><button id="back-to-gallery" class="back-link" type="button">↓ 回到图库中的这一张</button></div></div><p id="image-note" class="image-note"></p><div class="preview-source-line"><span id="preview-quality" role="status" aria-live="polite">等待选片</span><a id="native-preview-link" target="_blank" rel="noopener" hidden>查看原帧 ↗</a><a id="native-download-link" download hidden>下载原帧 ↓</a></div><p class="preview-hint">列表用小图选片，主预览会读取视频原帧。亮度为近似预览，实际以导出 PNG 为准。</p>
@@ -72,6 +72,45 @@
       </div>
       <div id="review-queue" class="review-queue" aria-label="这一批的全部候选"></div>
       <div id="review-toast" class="review-toast" role="status"><span id="review-toast-text"></span><button id="review-undo" type="button">撤销</button></div>
+    </section>
+    <section id="diy-panel" hidden aria-label="模板换图工作台">
+      <div class="diy-layout">
+        <div class="diy-preview-col">
+          <div class="preview-topline"><span>实时模板预览 · 1200 × 1600 (3:4)</span><span id="diy-source-label">先在下方选一张 Live 截图</span></div>
+          <div class="diy-stage"><img id="diy-preview-img" alt="模板换图实时预览" hidden><p id="diy-empty" class="empty-state">选一张 Live 截图，立刻套进黑胶、画报、天气签、胶卷、小票或车票。</p></div>
+        </div>
+        <aside class="inspector diy-controls" aria-label="模板换图参数">
+          <div class="inspector-title"><h2>DIY 换图与校对</h2><button id="diy-rerender" class="text-button" type="button">刷新预览 ↻</button></div>
+          <fieldset>
+            <legend>1 · 选模板</legend>
+            <div id="diy-tpl-chips" class="diy-chips"></div>
+            <div id="diy-vinyl-wrap" hidden><label for="diy-vinyl-color">黑胶盘面颜色</label><select id="diy-vinyl-color"></select></div>
+          </fieldset>
+          <fieldset>
+            <legend>2 · 巡演场次与歌名（严谨联动）</legend>
+            <label for="diy-tour">巡演场次</label><select id="diy-tour"></select>
+            <label for="diy-song-preset">该场曲目快选</label><select id="diy-song-preset"></select>
+            <label for="diy-song">曲目名（可微调）</label><input id="diy-song" maxlength="60" autocomplete="off">
+            <div id="diy-costume-wrap"><label for="diy-costume">suis 像素服装（按场次自动匹配）</label><select id="diy-costume"></select></div>
+          </fieldset>
+          <fieldset>
+            <legend>3 · 标题与画面焦点</legend>
+            <label for="diy-title">主标题（票面路线 / 天气 / 标题）</label><input id="diy-title" maxlength="60" placeholder="留空则自动用曲目名" autocomplete="off">
+            <label for="diy-note">短句文案</label><input id="diy-note" maxlength="80" placeholder="贴合当前 Live 场景或歌曲氛围的一句话" autocomplete="off">
+            <div class="range-row"><label for="diy-fx">截图横向焦点</label><output id="diy-fx-val">50%</output></div>
+            <input id="diy-fx" type="range" min="0" max="1" step="0.02" value="0.5">
+            <div class="range-row"><label for="diy-fy">截图纵向焦点</label><output id="diy-fy-val">50%</output></div>
+            <input id="diy-fy" type="range" min="0" max="1" step="0.02" value="0.5">
+          </fieldset>
+          <button id="diy-export-btn" class="primary-button" type="button" disabled>导出高清 PNG <span>↓</span></button>
+          <p id="diy-status" class="status" role="status" aria-live="polite">点下方任意 Live 截图即可实时换图。</p>
+          <a id="diy-download-link" class="download-link" hidden download>再次下载成品 ↓</a>
+        </aside>
+      </div>
+      <section class="gallery-section" aria-label="选择要套入模板的截图">
+        <div class="section-heading"><div><p class="eyebrow">PICK A FRAME</p><h2>从本地 Live 图库挑一张换上去</h2></div><div class="diy-pick-filters"><select id="diy-src-filter" aria-label="按来源筛选"><option value="">全部来源</option></select><label class="check"><input id="diy-fav-only" type="checkbox"> 只看收藏</label></div></div>
+        <div id="diy-grid" class="candidate-grid"></div>
+      </section>
     </section>
   </main>
   <div id="viewer" class="viewer" tabindex="-1" role="dialog" aria-modal="true" aria-label="看图模式" hidden><div id="viewer-load" class="load-bar viewer-load" aria-hidden="true"><i></i></div><div class="viewer-stage"><img id="viewer-image" alt="" title="点画面或按空格：只看画面"></div><button id="viewer-prev" class="viewer-arrow viewer-prev" type="button" aria-label="上一张">‹</button><button id="viewer-next" class="viewer-arrow viewer-next" type="button" aria-label="下一张">›</button><div id="viewer-edge" class="viewer-edge" role="status" aria-live="polite"><span id="viewer-edge-text"></span><span class="viewer-edge-bar"></span></div><div class="viewer-top"><span id="viewer-position"></span><div class="viewer-top-actions"><span id="viewer-quality" class="viewer-quality" role="status" aria-live="polite"></span><button id="viewer-pure" type="button">空格 只看画面</button><button id="viewer-close" type="button">Esc 关闭 ×</button></div></div><div class="viewer-bottom"><div class="viewer-info"><div class="viewer-text"><h2 id="viewer-title"></h2><button id="viewer-rename" class="rename-toggle viewer-rename" type="button" title="改名（N）" aria-label="给这张截图改名" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20h4L19 9l-4-4L4 16z M14 6l4 4"/></svg></button><span id="viewer-source" class="viewer-source"></span><p id="viewer-note" class="viewer-note"></p></div><div class="viewer-actions"><button id="viewer-favorite" type="button">♡ 收藏<span>F</span></button><a id="viewer-download" download hidden>下载原帧</a><button id="viewer-use" class="viewer-primary" type="button">用这张做壁纸<span>↵</span></button></div></div><div id="viewer-strip" class="viewer-strip"></div></div></div>

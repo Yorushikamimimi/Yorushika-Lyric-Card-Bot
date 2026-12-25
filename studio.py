@@ -218,6 +218,25 @@ class ShowcaseHideRequest(BaseModel):
     hidden: bool = True
 
 
+import diy_templates
+
+
+class DiyRenderRequest(BaseModel):
+    model_config = ConfigDict(extra="forbid", allow_inf_nan=False)
+    candidate_id: str = Field(min_length=1, max_length=64)
+    template: Literal["vinyl", "magazine", "weather", "film", "receipt", "ticket"] = "vinyl"
+    tour_id: str = Field(default="tousaku2025", max_length=32)
+    song: str = Field(default="", max_length=80)
+    title: str = Field(default="", max_length=80)
+    subtitle: str = Field(default="", max_length=80)
+    note: str = Field(default="", max_length=120)
+    costume: str = Field(default="", max_length=32)
+    vinyl_color: Literal["classic", "ocean", "sakura", "amber", "ice", "coffee"] = "ocean"
+    focus_x: float = Field(default=.5, ge=0, le=1)
+    focus_y: float = Field(default=.5, ge=0, le=1)
+    export: bool = False
+
+
 class AvatarExportRequest(BaseModel):
     model_config = ConfigDict(extra="forbid", allow_inf_nan=False)
     avatar_id: str = Field(min_length=1, max_length=64)
@@ -1599,6 +1618,51 @@ def create_app(project_root: Path = ROOT, renderer: Renderer | None = None, prev
             await asyncio.to_thread(resize_avatar)
         image_url = register_image(destination / "avatar.png")
         return {"preview": image_url, "download": image_url + "?download=true", "width": target_size[0], "height": target_size[1], "original": False, "scale": round(scale, 3), "upscaled": scale > 1}
+
+    @app.get("/api/diy-meta")
+    async def get_diy_meta():
+        return {
+            "templates": diy_templates.TEMPLATES,
+            "tours": diy_templates.TOURS,
+            "costumes": list(diy_templates.COSTUME_SPRITES.keys()),
+            "vinyl_colors": [{"id": k, "label": v[0]} for k, v in diy_templates.VINYL_COLORS.items()],
+        }
+
+    @app.post("/api/diy-render")
+    async def render_diy(params: DiyRenderRequest):
+        cand = candidates.get(params.candidate_id)
+        if cand is None:
+            raise HTTPException(404, "所选画面不存在，请刷新图库。")
+        photo_path = cand.get("preview_path")
+        if not photo_path or not Path(photo_path).is_file():
+            raise HTTPException(404, "该画面暂无可用预览图。")
+        folder = output / "exports" / ("diy-" + uuid.uuid4().hex[:12]) if params.export else output / "exports" / "diy-preview"
+        if not within(folder, output):
+            raise HTTPException(400, "输出目录异常。")
+        out_name = f"diy-{params.template}-{params.tour_id}.png" if params.export else "preview.png"
+        out_path = folder / out_name
+
+        def _do():
+            diy_templates.render_diy_template(
+                root=root,
+                photo_path=Path(photo_path),
+                template_id=params.template,
+                tour_id=params.tour_id,
+                song=params.song,
+                title=params.title,
+                subtitle=params.subtitle,
+                note=params.note,
+                costume=params.costume,
+                vinyl_color=params.vinyl_color,
+                focus_x=params.focus_x,
+                focus_y=params.focus_y,
+                output_path=out_path,
+            )
+
+        async with artwork_slots:
+            await asyncio.to_thread(_do)
+        image_url = register_image(out_path, download_name=out_name)
+        return {"preview": image_url, "download": image_url + "?download=true", "width": diy_templates.W, "height": diy_templates.H, "export": params.export, "filename": out_name}
 
     @app.get("/media/{media_id}")
     async def get_media(media_id: str, download: bool = False):

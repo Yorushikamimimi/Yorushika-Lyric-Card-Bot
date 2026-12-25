@@ -263,3 +263,14 @@ body.viewer-open{overflow:hidden}
 .review-toast button{background:none;border:0;color:#c9d5b9;text-decoration:underline;text-underline-offset:3px;font-size:12px}
 @media(max-width:1100px){.review-desk{grid-template-columns:minmax(0,1fr) 260px;gap:22px}}
 @media(max-width:760px){.review-desk{display:block}.review-side{margin-top:20px}.review-batch{flex-direction:column;align-items:start;gap:10px}.review-moment{flex-basis:76px}.review-moment em{display:none}.review-q{flex-basis:96px}}
+
+
+/* === 模板换图 04 (DIY Template Switcher) === */
+.diy-layout { display: grid; grid-template-columns: minmax(0, 1fr) 360px; gap: 28px; align-items: start; margin-bottom: 36px; }
+@media (max-width: 960px) { .diy-layout { grid-template-columns: 1fr; } }
+.diy-stage { background: var(--surface, #151822); border: 1px solid var(--line, rgba(255,255,255,.1)); border-radius: 14px; min-height: 540px; display: flex; align-items: center; justify-content: center; padding: 20px; }
+.diy-stage img { max-width: 100%; max-height: 76vh; border-radius: 8px; box-shadow: 0 18px 46px rgba(0,0,0,.35); }
+.diy-chips { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 10px; }
+.diy-chips button { padding: 7px 12px; border-radius: 999px; border: 1px solid var(--line, rgba(255,255,255,.18)); background: transparent; color: inherit; font-size: 13px; cursor: pointer; }
+.diy-chips button.active { background: var(--ink, #1c2230); color: var(--paper, #f7f4ec); border-color: transparent; }
+.diy-pick-filters { display: flex; gap: 14px; align-items: center; }
