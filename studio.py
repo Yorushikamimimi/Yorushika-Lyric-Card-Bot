@@ -221,9 +221,16 @@ class ShowcaseHideRequest(BaseModel):
 import diy_templates
 
 
+class DiyGrabFrameRequest(BaseModel):
+    model_config = ConfigDict(extra="forbid", allow_inf_nan=False)
+    source_id: str = Field(min_length=1, max_length=64)
+    timestamp: float = Field(ge=0, le=86400)
+
+
 class DiyRenderRequest(BaseModel):
     model_config = ConfigDict(extra="forbid", allow_inf_nan=False)
-    candidate_id: str = Field(min_length=1, max_length=64)
+    candidate_id: str = Field(default="", max_length=64)
+    media_id: str = Field(default="", max_length=64)
     template: Literal["vinyl", "magazine", "weather", "film", "receipt", "ticket"] = "vinyl"
     tour_id: str = Field(default="tousaku2025", max_length=32)
     song: str = Field(default="", max_length=80)
@@ -235,6 +242,8 @@ class DiyRenderRequest(BaseModel):
     focus_x: float = Field(default=.5, ge=0, le=1)
     focus_y: float = Field(default=.5, ge=0, le=1)
     export: bool = False
+    save_post_id: str = Field(default="", max_length=64)
+    save_filename: str = Field(default="", max_length=160)
 
 
 class AvatarExportRequest(BaseModel):
@@ -1619,6 +1628,18 @@ def create_app(project_root: Path = ROOT, renderer: Renderer | None = None, prev
         image_url = register_image(destination / "avatar.png")
         return {"preview": image_url, "download": image_url + "?download=true", "width": target_size[0], "height": target_size[1], "original": False, "scale": round(scale, 3), "upscaled": scale > 1}
 
+    DIY_POST_TEMPLATES = {
+        "鹿427": "vinyl",
+        "鹿432": "vinyl",
+        "鹿409": "weather",
+        "鹿413": "weather",
+        "鹿428": "magazine",
+        "鹿431": "magazine",
+        "鹿419": "film",
+        "鹿420": "receipt",
+        "鹿421": "ticket",
+    }
+
     @app.get("/api/diy-meta")
     async def get_diy_meta():
         return {
@@ -1628,18 +1649,140 @@ def create_app(project_root: Path = ROOT, renderer: Renderer | None = None, prev
             "vinyl_colors": [{"id": k, "label": v[0]} for k, v in diy_templates.VINYL_COLORS.items()],
         }
 
+    @app.get("/api/diy-posts")
+    async def get_diy_posts():
+        cal_fp = root / "publish" / "排期.json"
+        try:
+            cal = json.loads(cal_fp.read_text(encoding="utf-8")) if cal_fp.is_file() else {}
+        except (OSError, ValueError):
+            cal = {}
+        cat_dir = output / "三方向试做-20261215"
+        cat = read_json(cat_dir / "清单.json") or {}
+        by_id = {}
+        for g in cat.get("groups", []):
+            for it in g.get("items", []):
+                if isinstance(it, dict) and it.get("id"):
+                    by_id[str(it["id"])] = it
+        posts = []
+        for day in cal.get("days", []):
+            cards = (day.get("ref") or {}).get("cards") or []
+            matched_card = next((c for c in cards if c in DIY_POST_TEMPLATES), None)
+            if not matched_card:
+                continue
+            item = by_id.get(matched_card)
+            if not item:
+                continue
+            vers = item.get("versions") or []
+            imgs = (vers[-1].get("images") if vers else []) or []
+            tpl = DIY_POST_TEMPLATES[matched_card]
+            slides = []
+            repl_dir = output / "diy-replacements" / matched_card
+            for idx, rel in enumerate(imgs):
+                fp = cat_dir / rel
+                if not fp.is_file():
+                    continue
+                fname = fp.name
+                orig_url = register_image(fp)
+                repl_fp = repl_dir / fname
+                repl_url = register_image(repl_fp) if repl_fp.is_file() else None
+                stem = fp.stem
+                slides.append({
+                    "index": idx,
+                    "filename": fname,
+                    "label": stem,
+                    "orig_url": orig_url,
+                    "replaced_url": repl_url,
+                    "saved": bool(repl_url),
+                })
+            if slides:
+                posts.append({
+                    "id": matched_card,
+                    "date": day.get("date", ""),
+                    "title": day.get("title", item.get("title", matched_card)),
+                    "template": tpl,
+                    "slides": slides,
+                })
+        return {"posts": posts}
+
+    @app.post("/api/diy-grab-frame")
+    async def diy_grab_frame(params: DiyGrabFrameRequest):
+        source = capture_sources.get(params.source_id)
+        if source is None:
+            await get_capture_sources()
+            source = capture_sources.get(params.source_id)
+        if source is None:
+            raise HTTPException(404, "视频不存在，请刷新视频列表。")
+        async with source_lock:
+            metadata = await source_metadata(source)
+        ts = max(0.0, min(params.timestamp, max(0.0, metadata["duration"] - 0.1)))
+        chapter = next((c["title"] for c in metadata.get("chapters", [])
+                        if c["start"] <= ts < c["end"]), "")
+        folder = output / "exports" / "diy-frames"
+        folder.mkdir(parents=True, exist_ok=True)
+        out_fp = folder / f"{opaque(source['id'] + '|' + f'{ts:.2f}')}.jpg"
+
+        def _grab():
+            if out_fp.is_file() and out_fp.stat().st_size > 1000:
+                return
+            color = color_filters(metadata)
+            vf = ",".join(["scale='min(1920,iw)':-2", *color])
+            cmd = [
+                "ffmpeg", "-hide_banner", "-loglevel", "error", "-nostdin", "-y",
+                "-ss", f"{ts:.3f}", "-i", source["source"],
+                "-map", "0:v:0", "-an", "-sn", "-vf", vf,
+                "-frames:v", "1", "-q:v", "2", "-pix_fmt", "yuvj420p", str(out_fp),
+            ]
+            subprocess.run(cmd, check=True, timeout=30)
+
+        async with artwork_slots:
+            await asyncio.to_thread(_grab)
+        url = register_image(out_fp)
+        if not url:
+            raise HTTPException(500, "截帧失败。")
+        mid = url.rsplit("/", 1)[-1]
+        return {
+            "media_id": mid,
+            "preview": url,
+            "timestamp": ts,
+            "timecode": timecode(ts),
+            "chapter": chapter,
+            "source_label": source["label"],
+        }
+
     @app.post("/api/diy-render")
     async def render_diy(params: DiyRenderRequest):
-        cand = candidates.get(params.candidate_id)
-        if cand is None:
-            raise HTTPException(404, "所选画面不存在，请刷新图库。")
-        photo_path = cand.get("preview_path")
+        photo_path: Path | None = None
+        if params.media_id:
+            photo_path = media.get(params.media_id)
+        elif params.candidate_id:
+            cand = candidates.get(params.candidate_id)
+            if cand is None:
+                await asyncio.to_thread(library)
+                cand = candidates.get(params.candidate_id)
+            if cand is not None:
+                prev_url = cand.get("preview") or ""
+                if isinstance(prev_url, str) and prev_url.startswith("/media/"):
+                    photo_path = media.get(prev_url.rsplit("/", 1)[-1])
         if not photo_path or not Path(photo_path).is_file():
-            raise HTTPException(404, "该画面暂无可用预览图。")
-        folder = output / "exports" / ("diy-" + uuid.uuid4().hex[:12]) if params.export else output / "exports" / "diy-preview"
+            raise HTTPException(404, "未找到可用的源图，请在左侧先选一张壁纸或截取一帧。")
+
+        if params.export and params.save_post_id and params.save_filename:
+            safe_post = re.sub(r"[^0-9A-Za-z_\-\u4e00-\u9fff]", "_", params.save_post_id)
+            safe_name = Path(params.save_filename).name
+            if not safe_name.lower().endswith(".png"):
+                safe_name = Path(safe_name).stem + ".png"
+            folder = output / "diy-replacements" / safe_post
+            out_name = safe_name
+        elif params.export:
+            folder = output / "exports" / ("diy-" + uuid.uuid4().hex[:12])
+            out_name = f"diy-{params.template}-{params.tour_id}.png"
+        else:
+            folder = output / "exports" / "diy-preview"
+            out_name = f"preview-{uuid.uuid4().hex[:8]}.png"
+
         if not within(folder, output):
             raise HTTPException(400, "输出目录异常。")
-        out_name = f"diy-{params.template}-{params.tour_id}.png" if params.export else "preview.png"
+        folder.mkdir(parents=True, exist_ok=True)
         out_path = folder / out_name
 
         def _do():
@@ -1661,8 +1804,18 @@ def create_app(project_root: Path = ROOT, renderer: Renderer | None = None, prev
 
         async with artwork_slots:
             await asyncio.to_thread(_do)
-        image_url = register_image(out_path, download_name=out_name)
-        return {"preview": image_url, "download": image_url + "?download=true", "width": diy_templates.W, "height": diy_templates.H, "export": params.export, "filename": out_name}
+        image_url = register_image(out_path)
+        if not image_url:
+            raise HTTPException(500, "合成图片注册失败。")
+        return {
+            "preview": image_url,
+            "download": image_url + "?download=true",
+            "width": diy_templates.W,
+            "height": diy_templates.H,
+            "export": params.export,
+            "filename": out_name,
+            "saved_path": str(out_path.relative_to(root)) if params.export else "",
+        }
 
     @app.get("/media/{media_id}")
     async def get_media(media_id: str, download: bool = False):
