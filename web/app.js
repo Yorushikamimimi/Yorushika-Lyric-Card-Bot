@@ -626,6 +626,7 @@ async function loadLibrary(options = {}) {
     if (selected) { if (options.chooseFrame !== false) choose(selected); }
     else {state.selected = null; $("main-preview").hidden = true; $("preview-empty").hidden = false; $("preview-empty").textContent = "等待第一组视频选片"; $("export-button").disabled = true;}
     renderAvatars();
+    if (!$("diy-panel").hidden) window.diyOpen?.(state.candidates);
     if (restore) {
       const index = wanted ? state.visible.findIndex(c => c.id === wanted.id) : -1;
       if (index >= state.renderLimit) { state.renderLimit = limitFor(index); renderGallery(); }

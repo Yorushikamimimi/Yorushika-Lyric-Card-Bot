@@ -1,426 +1,467 @@
 (() => {
-  const $ = id => document.getElementById(id);
-  const state = {
-    meta: null,
-    posts: [],
-    candidates: [],
-    captureSources: [],
-    currentPost: null,
-    currentSlideIdx: 0,
-    pickedCandidate: null,
-    pickedMediaId: "",
-    capMediaId: "",
-    capTimer: null,
-    renderTimer: null,
-    renderedUrl: "",
-    showingOrig: false,
-    inited: false,
-  };
-
-  function fmtTime(sec) {
-    const s = Math.max(0, Math.floor(sec || 0));
-    const h = Math.floor(s / 3600);
-    const m = Math.floor((s % 3600) / 60);
-    const r = s % 60;
-    return h > 0
-      ? `${h}:${String(m).padStart(2, "0")}:${String(r).padStart(2, "0")}`
-      : `${String(m).padStart(2, "0")}:${String(r).padStart(2, "0")}`;
+  const panel = document.getElementById("diy-panel");
+  const $=id=>document.getElementById('diy-'+id)
+  const paths={
+    moon:'M21 14A9 9 0 0 1 10 3a9 9 0 1 0 11 11Z',
+    sun:'M7 12a5 5 0 1 1 10 0a5 5 0 1 1-10 0M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1 1m12 12 1 1M5 19l1-1M18 6l1-1',
+    film:'M3 4h18v16H3zM7 4v16m10 0V4M3 9h4m-4 6h4M17 9h4m-4 6h4',
+    image:'M3 4h18v16H3zM3 17l6-6 5 5 3-3 4 4M15 9a1.5 1.5 0 1 0 3 0a1.5 1.5 0 1 0-3 0',
+    search:'M17 10a7 7 0 1 1-14 0a7 7 0 1 1 14 0M15 15l6 6',
+    star:'M12 2l3 6.6 7 .9-5 5 1.3 7-6.3-3.4-6.3 3.4 1.3-7-5-5 7-.9Z',
+    compare:'M12 2v20M9 5H3v14h6M15 5h6v14h-6',
+    sliders:'M3 7h4m5 0h9M3 17h9m5 0h4M7 7a2.5 2.5 0 1 0 5 0 2.5 2.5 0 1 0-5 0M12 17a2.5 2.5 0 1 0 5 0 2.5 2.5 0 1 0-5 0',
+    left:'M15 5l-7 7 7 7',right:'M9 5l7 7-7 7',x:'M6 6l12 12M6 18L18 6',
+    check:'M5 12l5 5L20 7',expand:'M3 9V3h6m6 0h6v6M3 15v6h6m6 0h6v-6',
+    save:'M4 3h13l4 4v14H4zM8 3v6h8V3M8 21v-8h9v8',undo:'M9 4L3 10l6 6M4 10h10a7 7 0 0 1 7 7v2'
   }
+  const icon=id=>'<svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="'+paths[id]+'"/></svg>'
+  panel.querySelectorAll('[data-icon]').forEach(el=>el.insertAdjacentHTML('afterbegin',icon(el.dataset.icon)))
 
-  function guessTourId(text) {
-    const s = String(text || "");
-    if (s.includes("2021")) return "zense2021";
-    if (s.includes("2022") || s.includes("月光")) return "gekkou2022";
-    if (s.includes("月猫") || s.includes("月と猫")) return "tsukineko2024";
-    if (s.includes("2024") && s.includes("前世")) return "zense2024";
-    if (s.includes("2025") || s.includes("盗作")) return "tousaku2025";
-    return $("diy-tour").value || "tousaku2025";
-  }
+  const pressed = (key, on) => $(key).setAttribute('aria-pressed', String(on));
+  const tick = '<i class="tick">' + icon('check') + '</i>';
+  const fields = ['template', 'disc', 'x', 'y', 'group', 'song', 'title', 'note', 'suit'];
+  const pad = n => String(n).padStart(2, '0');
+  const clean = label => label.replace(/^(鹿\d+-)?\d+-/, '');
+  const options = (id, rows) => $(id).replaceChildren(...rows.map(([text, value]) => new Option(text, value)));
+  let meta, posts = [], candidates = [], sources = [], loading = false;
+  let post, index, current, original = false, favorites = false;
+  const edits = new Map();
 
-  function syncTourFields(tourId, keepSong = false) {
-    const tour = state.meta?.tours.find(t => t.id === tourId) || state.meta?.tours[0];
-    if (!tour) return;
-    $("diy-tour").value = tour.id;
-    const sp = $("diy-song-preset");
-    sp.innerHTML = "";
-    for (const s of tour.songs) {
-      const o = document.createElement("option");
-      o.value = s; o.textContent = s;
-      sp.appendChild(o);
+  async function api(path, body) {
+    const response = await fetch('/api/' + path, body && {
+      method: 'POST', headers: {'Content-Type': 'application/json'}, body: JSON.stringify(body)
+    });
+    if (!response.ok) {
+      const info = await response.json().catch(() => ({}));
+      throw new Error(typeof info.detail === 'string' ? info.detail : '请求失败，请重试');
     }
-    if (!keepSong) $("diy-song").value = tour.songs[0] || "";
-    $("diy-costume").value = tour.default_costume;
+    return response.json();
   }
 
-  function syncTemplateVisibility() {
-    const tpl = $("diy-tpl-select").value;
-    $("diy-vinyl-wrap").hidden = tpl !== "vinyl";
-    $("diy-costume-wrap").hidden = tpl === "vinyl" || tpl === "magazine";
+  function tourFor(label) {
+    const id = /2021/.test(label) ? 'zense2021' :
+      /2022|月光/.test(label) ? 'gekkou2022' :
+      /月猫|月と猫/.test(label) ? 'tsukineko2024' :
+      /2024.*前世|前世.*2024/.test(label) ? 'zense2024' :
+      /2025|盗作/.test(label) ? 'tousaku2025' : $('group').value;
+    return meta.tours.find(t => t.id === id) || meta.tours[0];
   }
 
-  function currentSlide() {
-    if (!state.currentPost) return null;
-    return state.currentPost.slides[state.currentSlideIdx] || null;
+  function defaults(edit, source) {
+    const tour = tourFor(source?.label || meta.tours[0].label);
+    return {
+      template: edit.post?.template || meta.templates[0].id, disc: 'ocean', x: 50, y: 50,
+      group: tour.id, song: source?.song || '', suit: tour.default_costume,
+      title: '', note: ''
+    };
   }
 
-  function showSlidePreview() {
-    const slide = currentSlide();
-    const img = $("diy-preview-img");
-    const empty = $("diy-empty");
-    const cmp = $("diy-compare-btn");
-    if (state.renderedUrl && !state.showingOrig) {
-      img.src = state.renderedUrl;
-      img.hidden = false;
-      empty.hidden = true;
-      cmp.hidden = !slide;
-      cmp.textContent = "看换图前的原图";
+  function updateFields() {
+    const data = current.form;
+    for (const id of fields) $(id).value = data[id];
+    const tour = meta.tours.find(t => t.id === data.group);
+    options('songs', tour.songs.map(song => [song, song]));
+    $('colour').hidden = data.template !== 'vinyl';
+    $('suitLabel').hidden = ['vinyl', 'magazine'].includes(data.template);
+    for (const id of ['x','y']) $('o' + id).textContent = data[id] + '%';
+  }
+
+  function strip() {
+    $('strip').hidden = !post;
+    $('strip').replaceChildren(...(post?.slides || []).map((slide, i) => {
+      const btn = document.createElement('button');
+      btn.className = 'slide';
+      btn.setAttribute('aria-pressed', String(index === i));
+      btn.title = '第 ' + (i+1) + ' 张 · ' + clean(slide.label);
+      btn.setAttribute('aria-label', btn.title);
+      const img = new Image();
+      img.src = slide.replaced_url || slide.orig_url;
+      img.alt = '';
+      btn.append(img);
+      if (slide.saved) btn.insertAdjacentHTML('beforeend', tick);
+      btn.onclick = () => select(i);
+      return btn;
+    }));
+    $('strip').children[index]?.scrollIntoView({block:'nearest'});
+  }
+
+  function select(i) {
+    index = i;
+    original = false;
+    const slide = post?.slides[i];
+    // One independent editing session per slide, plus one for free creation.
+    const key = slide || 'free';
+    if (!edits.has(key)) {
+      const edit = {post, slide, revision:0, source:null};
+      edit.form = defaults(edit);
+      edits.set(key, edit);
+    }
+    current = edits.get(key);
+    strip();
+    updateFields();
+    highlight();
+    show();
+  }
+
+  function show() {
+    const {slide, form, dirty, result, busy, saving, error} = current;
+    const url = original ? slide.orig_url : result?.url || slide?.replaced_url || slide?.orig_url;
+    const img = $('preview');
+    $('empty').hidden = !!url;
+    $('empty').textContent = '从左侧选一张图';
+    img.hidden = !url;
+    if (url && img.getAttribute('src') !== url) {
+      img.src = url;
+      $('art').classList.remove('enter');
+      void $('art').offsetWidth;
+      $('art').classList.add('enter');
+    }
+    $('art').disabled = $('full').hidden = !url;
+    panel.querySelector('.mat').setAttribute('aria-busy', String(!!(busy || saving)));
+    $('compare').disabled = !slide || !(result || slide.saved);
+    pressed('compare', original);
+    $('compare').innerHTML = icon('compare') + (original ? '回到换图' : '查看原图');
+    $('save').disabled = !!(saving || busy || original || error || !dirty || !result);
+    $('save').innerHTML = icon('save') + (saving ? '保存中…' : slide ? '保存替换' : '保存副本');
+    $('undo').hidden = !dirty;
+    $('undo').disabled = !!saving;
+    $('settings').inert = !!saving;
+    $('download').hidden = !result || original || !!busy || !!error;
+    if (result) {
+      $('download').href = result.download;
+      $('download').download = result.filename;
+    }
+    const label = slide ? clean(slide.label) : '自由创作';
+    $('name').textContent = original || !result ? label : form.title || form.song || label;
+    $('count').textContent = post ? pad(index + 1) + ' / ' + pad(post.slides.length) : '';
+    $('prev').hidden = $('next').hidden = !post || post.slides.length < 2;
+    $('status').classList.toggle('error', !!error);
+    $('status').title = $('status').textContent = error || (saving ? '正在保存高清图…' :
+      busy ? '正在合成预览…' : original ? '正在查看原图' :
+      dirty && result ? (form.song.trim() ? '换图预览 · 未保存' : '曲名未识别，可在微调里填写') :
+      result || slide?.saved ? (slide ? '已保存替换图 · 原图保留' : '已保存副本') : '选左侧素材，预览换图效果');
+    $('retry').hidden = !error;
+  }
+
+  // Ignore superseded renders even when a slow request finishes after a newer one.
+  function schedule(delay = 180) {
+    const edit = current;
+    original = false;
+    edit.dirty = true;
+    edit.error = '';
+    clearTimeout(edit.timer);
+    edit.revision++;
+    edit.busy = !!edit.source;
+    if (edit.source) edit.timer = setTimeout(() => render(edit, false), delay);
+    show();
+  }
+
+  async function render(edit, save) {
+    const {source, form, revision, slide} = edit;
+    if (!source || edit.saving) return;
+    edit.saving = save;
+    if (edit === current) show();
+    try {
+      const data = await api('diy-render', {
+        candidate_id: source.id || '', media_id: source.media || '',
+        // Prevent the renderer from substituting the first song of an unknown chapter.
+        template: form.template, tour_id: form.group, song: form.song.trim() || 'ヨルシカ', title: form.title,
+        note: form.note, costume: form.suit, vinyl_color: form.disc,
+        focus_x: form.x / 100, focus_y: form.y / 100, export: save,
+        save_post_id: save && slide ? edit.post.id : '', save_filename: save && slide ? slide.filename : ''
+      });
+      if (revision !== edit.revision) return;
+      const url = data.preview + '?v=' + Date.now();
+      const image = new Image();
+      image.src = url;
+      await image.decode();
+      if (revision !== edit.revision) return;
+      edit.result = {...data, url, download: data.download + '&v=' + Date.now()};
+      if (save) {
+        edit.dirty = false;
+        edit.saved = {form: {...form}, source, result:edit.result};
+        if (slide) {
+          slide.replaced_url = url;
+          slide.saved = true;
+          if (edit.post === post) strip();
+        }
+      }
+    } catch (e) {
+      if (revision === edit.revision) edit.error = e.message || '图片读取失败';
+    } finally {
+      if (revision === edit.revision) {
+        edit.busy = edit.saving = false;
+        if (edit === current) show();
+      }
+    }
+  }
+
+  function choose(source) {
+    if (!current || current.saving) return;
+    current.source = source;
+    const tour = tourFor(source.label);
+    if (current.form.group !== tour.id) current.form.suit = tour.default_costume;
+    current.form.group = tour.id;
+    current.form.song = source.song || '';
+    updateFields();
+    highlight();
+    schedule(0);
+  }
+
+  function highlight() {
+    for (const btn of $('grid').querySelectorAll('.pick')) {
+      const selected = btn.dataset.id === current?.source?.id;
+      btn.setAttribute('aria-pressed', String(selected));
+      btn.querySelector('.tick')?.remove();
+      if (selected) btn.firstChild.insertAdjacentHTML('beforeend', tick);
+    }
+  }
+
+  function grid() {
+    const q = $('search').value.trim().toLowerCase();
+    const label = $('tour').value;
+    const list = candidates.filter(c => (!label || label === c.source_label) &&
+      (!favorites || c.favorite) && [c.title,c.chapter,c.name].join(' ').toLowerCase().includes(q));
+    $('grid').replaceChildren();
+    if (!list.length) {
+      $('grid').innerHTML = '<div class="blank">没有匹配的素材<button class="outline">清除筛选</button></div>';
+      $('grid').querySelector('button').onclick = () => {
+        $('search').value = $('tour').value = '';
+        favorites = false;
+        pressed('favs', false);
+        grid();
+      };
       return;
     }
-    if (slide) {
-      img.src = (state.showingOrig ? slide.orig_url : (slide.replaced_url || slide.orig_url)) + `?t=${Date.now()}`;
-      img.hidden = false;
-      empty.hidden = true;
-      cmp.hidden = !state.renderedUrl;
-      cmp.textContent = "回到新换图预览";
-    } else {
-      img.hidden = true;
-      empty.hidden = false;
-      cmp.hidden = true;
+    // Keep the grid stable during selection and load larger libraries in batches.
+    let shown = 0;
+    function more() {
+      const chunk = list.slice(shown, shown + 100);
+      for (const c of chunk) {
+        const btn = document.createElement('button');
+        btn.className = 'pick';
+        btn.dataset.id = c.id;
+        const title = displayTitle(c) || c.chapter || c.id;
+        btn.title = title + ' · ' + c.source_label;
+        btn.innerHTML = '<span class="photo"><img loading="lazy" alt=""><i class="tc"></i></span><span class="info"><b></b><small></small></span>';
+        btn.querySelector('img').src = c.preview;
+        btn.querySelector('.tc').textContent = shortTime(c).replace(/^00:(?=\d\d:)/,'');
+        btn.querySelector('b').textContent = title;
+        btn.querySelector('small').textContent = c.source_label;
+        if (c.favorite) btn.firstChild.insertAdjacentHTML('beforeend','<i class="star">' + icon('star') + '</i>');
+        btn.onclick = () => choose({id:c.id, label:c.source_label, song:c.chapter || title});
+        $('grid').append(btn);
+      }
+      shown += chunk.length;
+      if (shown < list.length) {
+        const btn = document.createElement('button');
+        btn.className = 'outline more';
+        btn.textContent = '加载更多 · ' + shown + ' / ' + list.length;
+        btn.onclick = () => {btn.remove(); more();};
+        $('grid').append(btn);
+      }
+      highlight();
     }
+    more();
   }
 
-  function renderSlideStrip() {
-    const strip = $("diy-slide-strip");
-    strip.innerHTML = "";
-    if (!state.currentPost) return;
-    state.currentPost.slides.forEach((s, idx) => {
-      const btn = document.createElement("button");
-      btn.type = "button";
-      btn.className = "diy-slide-item" + (idx === state.currentSlideIdx ? " active" : "") + (s.saved ? " saved" : "");
-      const thumb = s.replaced_url || s.orig_url;
-      btn.innerHTML = `<img src="${thumb}" alt=""><span>${s.label}</span>${s.saved ? "<i>✓</i>" : ""}`;
-      btn.addEventListener("click", () => selectSlide(idx));
-      strip.appendChild(btn);
+  let capture, grabTimer, grabRevision = 0, loadingSources = false;
+  function grab(delay = 0) {
+    const source = sources.find(s => s.id === $('show').value);
+    if (!source) return;
+    clearTimeout(grabTimer);
+    const revision = ++grabRevision;
+    const timestamp = +$('scrub').value;
+    capture = null;
+    $('apply').disabled = true;
+    $('tc').textContent = new Date(timestamp * 1000).toISOString().slice(11,19) + ' · 截取中…';
+    const chapter = source.chapters?.find(c => timestamp >= c.start && timestamp < c.end);
+    $('chapter').value = chapter?.start ?? '';
+    panel.querySelectorAll('[data-nudge]').forEach(btn => {
+      btn.disabled = +btn.dataset.nudge < 0 ? timestamp <= 0 : timestamp >= +$('scrub').max;
     });
+    grabTimer = setTimeout(async () => {
+      try {
+        const data = await api('diy-grab-frame', {source_id:source.id, timestamp});
+        if (revision !== grabRevision) return;
+        const img = new Image();
+        img.src = data.preview;
+        await img.decode();
+        if (revision !== grabRevision) return;
+        $('frame').src = data.preview;
+        $('frame').hidden = false;
+        $('cap-empty').hidden = true;
+        capture = {media:data.media_id, label:source.label, song:data.chapter};
+        $('tc').textContent = [data.timecode, data.chapter].filter(Boolean).join(' · ');
+        $('apply').disabled = false;
+      } catch (e) {
+        if (revision === grabRevision) $('tc').textContent = e.message;
+      }
+    }, delay);
   }
 
-  function selectSlide(idx) {
-    if (!state.currentPost || !state.currentPost.slides.length) return;
-    state.currentSlideIdx = Math.max(0, Math.min(idx, state.currentPost.slides.length - 1));
-    state.renderedUrl = "";
-    state.showingOrig = false;
-    $("diy-save-btn").disabled = true;
-    $("diy-download-link").hidden = true;
-    const s = currentSlide();
-    if (s) {
-      const cleanTitle = s.label.replace(/^鹿\d+-\d+-/, "").replace(/^\d+-/, "");
-      $("diy-title").value = cleanTitle;
-      $("diy-status").textContent = `当前选中：${s.label}。点左边任意图片即可实时换图预览。`;
-    }
-    renderSlideStrip();
-    showSlidePreview();
+  function selectVideo() {
+    const source = sources.find(s => s.id === $('show').value);
+    if (!source) return;
+    const chapters = source.chapters || [];
+    options('chapter', [['跳到曲目',''], ...chapters.map(c => [c.title,c.start])]);
+    $('chapter').disabled = !chapters.length;
+    $('scrub').max = Math.max(0, source.duration - .1);
+    $('scrub').value = Math.min(60, source.duration * .1);
+    $('frame').hidden = true;
+    $('cap-empty').hidden = false;
+    $('cap-empty').textContent = '正在截帧…';
+    grab();
   }
 
-  function selectPost(postId) {
-    state.currentPost = state.posts.find(p => p.id === postId) || null;
-    if (state.currentPost) {
-      $("diy-tpl-select").value = state.currentPost.template;
-      syncTemplateVisibility();
-      selectSlide(0);
-    } else {
-      $("diy-slide-strip").innerHTML = "";
-      state.renderedUrl = "";
-      showSlidePreview();
-    }
-  }
-
-  async function renderPreview(doSave = false) {
-    if (!state.pickedCandidate && !state.pickedMediaId) return;
-    const slide = currentSlide();
-    $("diy-status").textContent = doSave ? "正在保存高清替换图…" : "正在实时合成预览…";
-    $("diy-save-btn").disabled = true;
+  async function toggleCapture(cap) {
+    $('library').hidden = cap;
+    $('capture').hidden = !cap;
+    pressed('lib', !cap);
+    pressed('live', cap);
+    if (!cap || sources.length || loadingSources) return;
+    loadingSources = true;
+    $('cap-empty').textContent = '正在读取视频…';
     try {
-      const payload = {
-        candidate_id: state.pickedMediaId ? "" : (state.pickedCandidate?.id || ""),
-        media_id: state.pickedMediaId || "",
-        template: $("diy-tpl-select").value,
-        tour_id: $("diy-tour").value,
-        song: $("diy-song").value,
-        title: $("diy-title").value,
-        subtitle: "",
-        note: $("diy-note").value,
-        costume: $("diy-costume").value,
-        vinyl_color: $("diy-vinyl-color").value || "ocean",
-        focus_x: parseFloat($("diy-fx").value),
-        focus_y: parseFloat($("diy-fy").value),
-        export: doSave,
-        save_post_id: doSave && state.currentPost ? state.currentPost.id : "",
-        save_filename: doSave && slide ? slide.filename : "",
-      };
-      const res = await fetch("/api/diy-render", {
-        method: "POST",
-        headers: {"Content-Type": "application/json"},
-        body: JSON.stringify(payload),
-      });
-      if (!res.ok) throw new Error((await res.json().catch(() => ({}))).detail || "合成失败");
-      const data = await res.json();
-      state.renderedUrl = `${data.preview}?t=${Date.now()}`;
-      state.showingOrig = false;
-      showSlidePreview();
-      $("diy-save-btn").disabled = false;
-      const dl = $("diy-download-link");
-      dl.href = data.download;
-      dl.download = data.filename || "diy.png";
-      dl.hidden = false;
-      if (doSave) {
-        if (slide) {
-          slide.replaced_url = state.renderedUrl;
-          slide.saved = true;
-          renderSlideStrip();
-        }
-        $("diy-status").textContent = `已保存替换：${data.saved_path || data.filename}（可点「下一张 →」继续）`;
-      } else {
-        $("diy-status").textContent = "新图已套上！不满意继续点左边换图，满意点「保存替换这张 ✓」。";
+      const data = await api('capture-sources');
+      sources = data.sources.filter(s => s.available);
+      options('show', sources.map(s => [s.label, s.id]));
+      if (sources.length) selectVideo();
+      else $('cap-empty').textContent = '暂无可用视频';
+    } catch (e) {
+      $('cap-empty').textContent = '视频未载入，点 Live 截帧重试';
+    } finally {
+      loadingSources = false;
+    }
+  }
+
+  function tune(on) {
+    $('settings').hidden = !on;
+    panel.querySelector('.desk').classList.toggle('edit', on);
+    $('tune').setAttribute('aria-expanded', String(on));
+    if (!on) $('tune').focus();
+  }
+
+  function tab(copy) {
+    $('formats').hidden = copy;
+    $('content').hidden = !copy;
+    pressed('layout', !copy);
+    pressed('copy', copy);
+  }
+
+  $('dark').onclick = () => {
+    const night = document.body.classList.toggle('diy-night');
+    $('dark').innerHTML = icon(night ? 'sun' : 'moon');
+    pressed('dark', night);
+  };
+  $('lib').onclick = () => toggleCapture(false);
+  $('live').onclick = () => toggleCapture(true);
+  $('show').onchange = selectVideo;
+  $('chapter').onchange = () => {
+    if (!$('chapter').value) return;
+    const chapter = sources.find(s => s.id === $('show').value).chapters[$('chapter').selectedIndex - 1];
+    $('scrub').value = Math.min(chapter.start + 3, chapter.end - .1);
+    grab();
+  };
+  $('scrub').oninput = () => grab(220);
+  panel.querySelectorAll('[data-nudge]').forEach(btn => btn.onclick = () => {
+    $('scrub').value = +$('scrub').value + Number(btn.dataset.nudge);
+    grab();
+  });
+  $('apply').onclick = () => { if (capture) choose(capture); };
+  $('tour').onchange = $('search').oninput = grid;
+  $('favs').onclick = () => {favorites = !favorites; pressed('favs', favorites); grid();};
+  $('post').onchange = () => {post = posts.find(p => p.id === $('post').value); select(0);};
+  for (const [id, step] of [['prev',-1],['next',1]]) {
+    $(id).onclick = () => {if (post) select((index + step + post.slides.length) % post.slides.length);};
+  }
+  $('tune').onclick = () => tune($('settings').hidden);
+  $('done').onclick = $('close').onclick = () => tune(false);
+  $('layout').onclick = () => tab(false);
+  $('copy').onclick = () => tab(true);
+  for (const id of fields) $(id).oninput = () => {
+    const form = current.form;
+    form[id] = $(id).value;
+    if (id === 'group') {
+      form.suit = meta.tours.find(t => t.id === form.group).default_costume;
+      form.song = '';
+    }
+    if (['group','template'].includes(id)) updateFields();
+    if (['x','y'].includes(id)) $('o' + id).textContent = form[id] + '%';
+    schedule();
+  };
+  $('reset').onclick = () => {
+    current.form = defaults(current, current.source);
+    updateFields();
+    schedule();
+  };
+  $('undo').onclick = () => {
+    clearTimeout(current.timer);
+    current.revision++;
+    const saved = current.saved;
+    current.form = saved ? {...saved.form} : defaults(current);
+    current.source = saved?.source;
+    current.result = saved?.result;
+    current.dirty = current.busy = original = false;
+    current.error = '';
+    updateFields();
+    highlight();
+    show();
+  };
+  $('compare').onclick = () => {original = !original; show();};
+  $('save').onclick = () => render(current, true);
+  $('retry').onclick = () => current ? schedule(0) : init(candidates);
+  $('art').onclick = $('full').onclick = () => {
+    if ($('preview').hidden) return;
+    $('zoom').src = $('preview').src;
+    $('viewer').showModal();
+  };
+  $('viewer').onclick = () => $('viewer').close();
+  document.addEventListener('keydown', e => {
+    if (panel.hidden || $('viewer').open || e.altKey || e.ctrlKey || e.metaKey) return;
+    if (e.key === 'Escape' && !$('settings').hidden) tune(false);
+    if (!$('settings').hidden || !post || e.target.matches('input,select,textarea')) return;
+    if (e.key === 'ArrowLeft') $('prev').click();
+    if (e.key === 'ArrowRight') $('next').click();
+  });
+
+  async function init(data) {
+    candidates = data || [];
+    if (loading) return;
+    if (!meta) {
+      loading = true;
+      $('retry').hidden = true;
+      $('lib').disabled = $('live').disabled = true;
+      $('grid').inert = true;
+      try {
+        const [config, collection] = await Promise.all([api('diy-meta'), api('diy-posts')]);
+        posts = collection.posts.filter(p => p.slides.length);
+        options('template', config.templates.map(t => [t.name || t.label || t.id, t.id]));
+        options('post', [...posts.map(p => [p.date.slice(5) + ' · ' + p.title,p.id]), ['自由创作','']]);
+        options('group', config.tours.map(t => [t.label,t.id]));
+        options('disc', config.vinyl_colors.map(c => [c.label,c.id]));
+        options('suit', config.costumes.map(c => [c,c]));
+        meta = config;
+        post = posts[0];
+        select(0);
+        $('post').disabled = $('tune').disabled = $('lib').disabled = $('live').disabled = false;
+        $('grid').inert = false;
+      } catch (e) {
+        meta = null;
+        $('empty').textContent = '模板载入失败';
+        $('status').textContent = e.message;
+        $('retry').hidden = false;
+        return;
+      } finally {
+        loading = false;
       }
-    } catch (err) {
-      $("diy-status").textContent = err.message;
-      $("diy-save-btn").disabled = false;
     }
+    const previous = $('tour').value;
+    const labels = [...new Set(candidates.map(c => c.source_label).filter(Boolean))];
+    options('tour', [['全部巡演',''], ...labels.map(label => [label,label])]);
+    if (labels.includes(previous)) $('tour').value = previous;
+    grid();
   }
-
-  function scheduleRender() {
-    if (!state.pickedCandidate && !state.pickedMediaId) return;
-    clearTimeout(state.renderTimer);
-    state.renderTimer = setTimeout(() => renderPreview(false), 180);
-  }
-
-  function renderLibGrid() {
-    const grid = $("diy-grid");
-    grid.innerHTML = "";
-    const srcFilter = $("diy-src-filter").value;
-    const favOnly = $("diy-fav-only").checked;
-    const list = state.candidates.filter(c => (!srcFilter || c.source_label === srcFilter) && (!favOnly || c.favorite));
-    $("diy-lib-count").textContent = `共 ${list.length} 张`;
-    for (const c of list.slice(0, 150)) {
-      const btn = document.createElement("button");
-      btn.type = "button";
-      const isAct = !state.pickedMediaId && state.pickedCandidate?.id === c.id;
-      btn.className = "diy-thumb" + (isAct ? " active" : "");
-      btn.innerHTML = `<img loading="lazy" src="${c.preview}" alt=""><span>${c.favorite ? "★ " : ""}${c.title || c.id}</span><small>${c.source_label || ""}</small>`;
-      btn.addEventListener("click", () => {
-        state.pickedCandidate = c;
-        state.pickedMediaId = "";
-        const guessed = guessTourId(`${c.source_label || ""} ${c.title || ""}`);
-        if (guessed !== $("diy-tour").value) syncTourFields(guessed);
-        renderLibGrid();
-        renderPreview(false);
-      });
-      grid.appendChild(btn);
-    }
-  }
-
-  async function grabCapFrame() {
-    const vid = $("diy-cap-video").value;
-    if (!vid) return;
-    const ts = parseFloat($("diy-cap-time").value) || 0;
-    $("diy-cap-tc").textContent = fmtTime(ts) + " 截取中…";
-    try {
-      const res = await fetch("/api/diy-grab-frame", {
-        method: "POST",
-        headers: {"Content-Type": "application/json"},
-        body: JSON.stringify({source_id: vid, timestamp: ts}),
-      });
-      if (!res.ok) throw new Error((await res.json().catch(() => ({}))).detail || "截帧失败");
-      const data = await res.json();
-      state.capMediaId = data.media_id;
-      const img = $("diy-cap-img");
-      img.src = data.preview;
-      img.hidden = false;
-      $("diy-cap-empty").hidden = true;
-      $("diy-cap-apply").disabled = false;
-      $("diy-cap-tc").textContent = `${data.timecode}${data.chapter ? " · " + data.chapter : ""}`;
-    } catch (err) {
-      $("diy-cap-tc").textContent = err.message;
-    }
-  }
-
-  function scheduleGrab() {
-    clearTimeout(state.capTimer);
-    state.capTimer = setTimeout(grabCapFrame, 240);
-  }
-
-  function syncCapVideo() {
-    const src = state.captureSources.find(s => s.id === $("diy-cap-video").value);
-    if (!src) return;
-    const slider = $("diy-cap-time");
-    slider.max = Math.max(10, Math.floor(src.duration || 3600));
-    slider.value = Math.min(60, Math.floor((src.duration || 120) * 0.1));
-    const ch = $("diy-cap-chapter");
-    ch.innerHTML = `<option value="">跳到某首歌（${(src.chapters || []).length} 章）…</option>`;
-    for (const c of (src.chapters || [])) {
-      const o = document.createElement("option");
-      o.value = c.start;
-      o.textContent = `${fmtTime(c.start)} ${c.title}`;
-      ch.appendChild(o);
-    }
-    grabCapFrame();
-  }
-
-  async function loadCaptureSources() {
-    if (state.captureSources.length) return;
-    const data = await fetch("/api/capture-sources").then(r => r.json()).catch(() => ({sources: []}));
-    state.captureSources = (data.sources || []).filter(s => s.available);
-    const sel = $("diy-cap-video");
-    sel.innerHTML = "";
-    for (const s of state.captureSources) {
-      const o = document.createElement("option");
-      o.value = s.id; o.textContent = s.label;
-      sel.appendChild(o);
-    }
-    if (state.captureSources.length) syncCapVideo();
-  }
-
-  async function initOnce(candidates) {
-    state.candidates = Array.isArray(candidates) ? candidates : [];
-    if (!state.inited) {
-      state.inited = true;
-      const [meta, postsData] = await Promise.all([
-        fetch("/api/diy-meta").then(r => r.json()),
-        fetch("/api/diy-posts").then(r => r.json()).catch(() => ({posts: []})),
-      ]);
-      state.meta = meta;
-      state.posts = postsData.posts || [];
-
-      const tplSel = $("diy-tpl-select");
-      tplSel.innerHTML = "";
-      for (const t of meta.templates) {
-        const o = document.createElement("option");
-        o.value = t.id; o.textContent = t.label;
-        tplSel.appendChild(o);
-      }
-
-      const postSel = $("diy-post-select");
-      postSel.innerHTML = "";
-      for (const p of state.posts) {
-        const o = document.createElement("option");
-        o.value = p.id;
-        o.textContent = `${p.date.slice(5)} · ${p.title}`;
-        postSel.appendChild(o);
-      }
-      const freeOpt = document.createElement("option");
-      freeOpt.value = ""; freeOpt.textContent = "自由创作（不绑定具体帖子）";
-      postSel.appendChild(freeOpt);
-
-      const vc = $("diy-vinyl-color");
-      vc.innerHTML = "";
-      for (const c of meta.vinyl_colors) {
-        const o = document.createElement("option");
-        o.value = c.id; o.textContent = c.label;
-        vc.appendChild(o);
-      }
-
-      const tourSel = $("diy-tour");
-      tourSel.innerHTML = "";
-      for (const t of meta.tours) {
-        const o = document.createElement("option");
-        o.value = t.id; o.textContent = t.label;
-        tourSel.appendChild(o);
-      }
-
-      const cosSel = $("diy-costume");
-      cosSel.innerHTML = "";
-      for (const c of meta.costumes) {
-        const o = document.createElement("option");
-        o.value = c; o.textContent = c;
-        cosSel.appendChild(o);
-      }
-
-      syncTourFields(meta.tours[0].id);
-      if (state.posts.length) selectPost(state.posts[0].id);
-      else syncTemplateVisibility();
-
-      // Source tabs
-      $("diy-src-tab-lib").addEventListener("click", () => {
-        $("diy-src-tab-lib").classList.add("active");
-        $("diy-src-tab-cap").classList.remove("active");
-        $("diy-src-lib").hidden = false;
-        $("diy-src-cap").hidden = true;
-      });
-      $("diy-src-tab-cap").addEventListener("click", () => {
-        $("diy-src-tab-cap").classList.add("active");
-        $("diy-src-tab-lib").classList.remove("active");
-        $("diy-src-cap").hidden = false;
-        $("diy-src-lib").hidden = true;
-        loadCaptureSources();
-      });
-
-      // Video capture controls
-      $("diy-cap-video").addEventListener("change", syncCapVideo);
-      $("diy-cap-chapter").addEventListener("change", e => {
-        if (e.target.value !== "") {
-          $("diy-cap-time").value = parseFloat(e.target.value) + 3;
-          grabCapFrame();
-        }
-      });
-      $("diy-cap-time").addEventListener("input", e => {
-        $("diy-cap-tc").textContent = fmtTime(e.target.value);
-        scheduleGrab();
-      });
-      document.querySelectorAll("[data-nudge]").forEach(btn => {
-        btn.addEventListener("click", () => {
-          const sl = $("diy-cap-time");
-          sl.value = Math.max(0, Math.min(parseFloat(sl.max), parseFloat(sl.value) + parseFloat(btn.dataset.nudge)));
-          $("diy-cap-tc").textContent = fmtTime(sl.value);
-          grabCapFrame();
-        });
-      });
-      $("diy-cap-apply").addEventListener("click", () => {
-        if (!state.capMediaId) return;
-        state.pickedMediaId = state.capMediaId;
-        state.pickedCandidate = null;
-        const src = state.captureSources.find(s => s.id === $("diy-cap-video").value);
-        if (src) syncTourFields(guessTourId(src.label), false);
-        renderLibGrid();
-        renderPreview(false);
-      });
-
-      // Right pane controls
-      postSel.addEventListener("change", e => selectPost(e.target.value));
-      tplSel.addEventListener("change", () => { syncTemplateVisibility(); scheduleRender(); });
-      tourSel.addEventListener("change", e => { syncTourFields(e.target.value); scheduleRender(); });
-      $("diy-song-preset").addEventListener("change", e => { $("diy-song").value = e.target.value; scheduleRender(); });
-      ["diy-song", "diy-title", "diy-note", "diy-costume", "diy-vinyl-color"].forEach(id => {
-        $(id).addEventListener("input", scheduleRender);
-        $(id).addEventListener("change", scheduleRender);
-      });
-      $("diy-fx").addEventListener("input", e => { $("diy-fx-val").textContent = `${Math.round(e.target.value * 100)}%`; scheduleRender(); });
-      $("diy-fy").addEventListener("input", e => { $("diy-fy-val").textContent = `${Math.round(e.target.value * 100)}%`; scheduleRender(); });
-      $("diy-compare-btn").addEventListener("click", () => {
-        state.showingOrig = !state.showingOrig;
-        showSlidePreview();
-      });
-      $("diy-save-btn").addEventListener("click", () => renderPreview(true));
-      $("diy-next-btn").addEventListener("click", () => {
-        if (!state.currentPost) return;
-        selectSlide((state.currentSlideIdx + 1) % state.currentPost.slides.length);
-      });
-      $("diy-src-filter").addEventListener("change", renderLibGrid);
-      $("diy-fav-only").addEventListener("change", renderLibGrid);
-    }
-
-    const srcFilter = $("diy-src-filter");
-    const curVal = srcFilter.value;
-    const labels = [...new Set(state.candidates.map(c => c.source_label).filter(Boolean))];
-    srcFilter.innerHTML = `<option value="">全部巡演 / 来源 (${state.candidates.length})</option>`;
-    for (const l of labels) {
-      const o = document.createElement("option");
-      o.value = l; o.textContent = l;
-      srcFilter.appendChild(o);
-    }
-    srcFilter.value = curVal;
-    renderLibGrid();
-  }
-
-  window.diyOpen = initOnce;
-  window.YorushikaDIY = { init: initOnce };
+  window.diyOpen = init;
+  window.YorushikaDIY = {init};
 })();
