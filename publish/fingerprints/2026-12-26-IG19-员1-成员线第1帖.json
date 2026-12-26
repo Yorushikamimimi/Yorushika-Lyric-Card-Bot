@@ -1,0 +1,89 @@
+{
+  "date": "2026-12-26",
+  "platform": "Instagram",
+  "post": "IG第19帖",
+  "source_post": "员-1",
+  "title": "ヨルシカ Live 成员名场面像素（1）",
+  "note": "鹿98/鹿100均取12-15刘海遮眼新版，3:4原版不裁边",
+  "output_dir": "~/Pictures/发布/Instagram-4比5/第19帖-成员线第1帖",
+  "count": 7,
+  "files": [
+    {
+      "file": "01-盗作2025-爆弾魔火柱全乐队.jpg",
+      "work_id": "mem-l98-2",
+      "clean": "output/pixel-member-20261125/待验收-鹿98/鹿98-2-bakudanma-首帧.png",
+      "watermark_code": 1243,
+      "k": 4,
+      "lossless_acc": 1.0,
+      "jpg95_acc": 1.0,
+      "sha256": "70183ebaade6ac63ccf5361fa25b40d2a424fab3dca3d6d9153e67ef216a9163",
+      "clean_sha256": "ccf2b53400673f54ef8a86e715d1645ca63d4a0986a95f2a41b44090f10d3089"
+    },
+    {
+      "file": "02-月猫2024-451-nbuna.jpg",
+      "work_id": "mem-l100-1",
+      "clean": "output/pixel-451-20261125/待验收-鹿100/鹿100-1-nbuna451.png",
+      "watermark_code": 1243,
+      "k": 8,
+      "lossless_acc": 1.0,
+      "jpg95_acc": 1.0,
+      "sha256": "32f69ebe23873a3561d4bfcaac570f723cb586fbfd8fa4518e923a3601eb4a8d",
+      "clean_sha256": "25e267b5ff54b0263cfbc8f8463910c6afc10a8399a0daeb3ea0903fe618cc78"
+    },
+    {
+      "file": "03-盗作2025-春ひさぎ粉月剪影.jpg",
+      "work_id": "fav-m01",
+      "clean": "output/pixel-member2-20261126/待验收-鹿106-5/鹿106-1-tousaku2025moon.png",
+      "watermark_code": 1243,
+      "k": 4,
+      "lossless_acc": 1.0,
+      "jpg95_acc": 1.0,
+      "sha256": "89d75717347a4275203df0242509a23b5525627b8d5251fd87bd857e41114118",
+      "clean_sha256": "e8d7c399683225f8e3d1c122718c8f4b1f5bf332a52bcbefd762626b8905aea5"
+    },
+    {
+      "file": "04-前世2024-ヒッチコック红键盘.jpg",
+      "work_id": "fav-m07",
+      "clean": "output/pixel-member2-20261126/待验收-鹿107-2/鹿107-5-zense2024nord.png",
+      "watermark_code": 1243,
+      "k": 4,
+      "lossless_acc": 1.0,
+      "jpg95_acc": 1.0,
+      "sha256": "b7a60d1ddec5c16c340d1b73f49c8469d1fc67e28872d43cdc46f937821184f2",
+      "clean_sha256": "06e843aef384255c657b285411fc69562dc4d3e565b1c7504c53a7c838a58899"
+    },
+    {
+      "file": "05-盗作2025-夜行屋台双吉他.jpg",
+      "work_id": "fav-m02",
+      "clean": "output/pixel-member2-20261126/待验收-鹿108-2/鹿108-7-tousaku2025yatai2.png",
+      "watermark_code": 1243,
+      "k": 4,
+      "lossless_acc": 1.0,
+      "jpg95_acc": 1.0,
+      "sha256": "cf53cfa1783fad3e5bdfe0aa1356b86ae5c4ea5712725cd934ae45feff801292",
+      "clean_sha256": "b6be1519c5d23f0909ab33b6e6f38c16ecce0bae356e67b3c7c44191493a42e5"
+    },
+    {
+      "file": "06-前世2024-靴の花火四人剪影.jpg",
+      "work_id": "fav-m09",
+      "clean": "output/pixel-member2-20261126/待验收-鹿108-2/鹿108-9-zense2024silhouette.png",
+      "watermark_code": 1243,
+      "k": 4,
+      "lossless_acc": 1.0,
+      "jpg95_acc": 1.0,
+      "sha256": "929feb677af833e11488d3e0e5a4243c74034ef684593da5e4722cf6bde822fa",
+      "clean_sha256": "20cd3ad3864eb0677a2e5901b92163c0db65b1743d88f9a46ce1b9700fd178ab"
+    },
+    {
+      "file": "07-前世2021-CRT电视与红圆凳.jpg",
+      "work_id": "mem-l98-3",
+      "clean": "output/pixel-member-20261125/待验收-鹿98/鹿98-3-crt2021.png",
+      "watermark_code": 1243,
+      "k": 8,
+      "lossless_acc": 1.0,
+      "jpg95_acc": 1.0,
+      "sha256": "f280c4ecfa8a668f727cc1f26813c203d738c975aa8c3438c91b49f5389bea7e",
+      "clean_sha256": "14e088233481ef57a80f304ee3f7c612b84dfb19ac031637817192009ebd391f"
+    }
+  ]
+}

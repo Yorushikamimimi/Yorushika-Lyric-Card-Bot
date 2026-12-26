@@ -1745,7 +1745,8 @@
       "media": "pixel-tarot-20261124/待验收-鹿78/鹿78-08_chariot-战车.png",
       "versions": 1,
       "disposition": "待排发",
-      "note": "【塔-2】 中配曲；鹿81终核拍板保留《夜行》"
+      "note": "【塔-2】 中配曲；鹿81终核拍板保留《夜行》",
+      "ledger_match": "tarot-07-chariot"
     },
     {
       "id": "tarot-08-strength",
@@ -1759,7 +1760,8 @@
       "media": "pixel-tarot-20261124/待验收-鹿85/鹿85-14_strength-力量.png",
       "versions": 1,
       "disposition": "待排发",
-      "note": "【塔-2】 强配曲；迷宫中的缓慢成长，40色"
+      "note": "【塔-2】 强配曲；迷宫中的缓慢成长，40色",
+      "ledger_match": "tarot-08-strength"
     },
     {
       "id": "tarot-09-hermit",
@@ -1773,7 +1775,8 @@
       "media": "pixel-tarot-20261124/待验收-鹿78/鹿78-09_hermit-隐者.png",
       "versions": 1,
       "disposition": "待排发",
-      "note": "【塔-2】 鹿81已改强配曲《六月は雨上がりの街を書く》，不用重画"
+      "note": "【塔-2】 鹿81已改强配曲《六月は雨上がりの街を書く》，不用重画",
+      "ledger_match": "tarot-09-hermit"
     },
     {
       "id": "tarot-10-wheel",
@@ -1787,7 +1790,8 @@
       "media": "pixel-tarot-20261124/发帖原图/07-X命运之轮.png",
       "versions": 2,
       "disposition": "待排发",
-      "note": "【塔-2】 强配曲；第2版樱枝绕轮过"
+      "note": "【塔-2】 强配曲；第2版樱枝绕轮过",
+      "ledger_match": "tarot-10-wheel"
     },
     {
       "id": "tarot-11-justice",
@@ -1801,7 +1805,8 @@
       "media": "pixel-tarot-20261124/待验收-鹿85/鹿85-15_justice-正义.png",
       "versions": 1,
       "disposition": "待排发",
-      "note": "【塔-2】 强配曲；49色"
+      "note": "【塔-2】 强配曲；49色",
+      "ledger_match": "tarot-11-justice"
     },
     {
       "id": "tarot-12-hangedman",
@@ -1815,7 +1820,8 @@
       "media": "pixel-tarot-20261124/待验收-鹿85/鹿85-16_hangedman-倒吊人.png",
       "versions": 1,
       "disposition": "待排发",
-      "note": "【塔-2】 强配曲；55色"
+      "note": "【塔-2】 强配曲；55色",
+      "ledger_match": "tarot-12-hangedman"
     },
     {
       "id": "tarot-13-death",
@@ -1829,7 +1835,8 @@
       "media": "pixel-tarot-20261124/待验收-鹿86/鹿86-18_death-死神.png",
       "versions": 1,
       "disposition": "待排发",
-      "note": "【塔-2】 强配曲；44色"
+      "note": "【塔-2】 强配曲；44色",
+      "ledger_match": "tarot-13-death"
     },
     {
       "id": "tarot-14-temperance",
@@ -1843,7 +1850,8 @@
       "media": "pixel-tarot-20261124/待验收-鹿86/鹿86-19_temperance-节制.png",
       "versions": 1,
       "disposition": "待排发",
-      "note": "【塔-2】 中配曲；39色"
+      "note": "【塔-2】 中配曲；39色",
+      "ledger_match": "tarot-14-temperance"
     },
     {
       "id": "tarot-15-devil",
@@ -5270,7 +5278,8 @@
       ],
       "versions": 2,
       "disposition": "待排发",
-      "note": "鹿155 第 2 版（= 表情包-三版，md5 对过）；单张有字／无字在 xmas-20261202/表情包-三版/。鹿152 首版搁置不收"
+      "note": "鹿155 第 2 版（= 表情包-三版，md5 对过）；单张有字／无字在 xmas-20261202/表情包-三版/。鹿152 首版搁置不收",
+      "ledger_match": "xmas-emoji"
     },
     {
       "id": "anim2-01",
