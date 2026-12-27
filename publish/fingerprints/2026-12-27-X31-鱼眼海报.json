@@ -1,0 +1,135 @@
+{
+  "date": "2026-12-27",
+  "post": "X31-鱼眼海报",
+  "output_dir": "~/Pictures/发布/20261227-夜鹿",
+  "items": [
+    {
+      "platform": "X",
+      "work_id": "fisheye-l322-1",
+      "file": "01-开场.png",
+      "source": "output/投稿扩充-20261218/待验收-鹿322/鹿322-01-开场.png",
+      "code": 3224,
+      "k": 4,
+      "lossless_acc": 1.0,
+      "jpeg75_acc": 0.9792,
+      "sha256": "dcbac75584a74bf39af53521676777e80462c1ddaf9cb0a75b279cbad8edf33b",
+      "source_sha256": "e0d2700121ae58298e1603963377bdc4b24559cbcaca16df4c0239754f955a2d",
+      "size": [
+        1080,
+        1440
+      ]
+    },
+    {
+      "platform": "X",
+      "work_id": "fisheye-l272-2",
+      "file": "02-月光2022.png",
+      "source": "output/live-fisheye-20261209/鹿272-2/鹿272-2-2-gekkou2022.png",
+      "code": 3224,
+      "k": 4,
+      "lossless_acc": 1.0,
+      "jpeg75_acc": 1.0,
+      "sha256": "3b121c076d4bfe9f16a0fd68791ce16bdb5523c3131e59793cf60e720ff68ebd",
+      "source_sha256": "79f74d756fc0ab1df2a795a28aac104ed4d126c19580ef6b35baad23c4cdf8a6",
+      "size": [
+        1080,
+        1440
+      ]
+    },
+    {
+      "platform": "X",
+      "work_id": "fisheye-l272-1",
+      "file": "03-月猫2024.png",
+      "source": "output/live-fisheye-20261209/鹿272-2/鹿272-2-1-tsukineko2024.png",
+      "code": 3224,
+      "k": 4,
+      "lossless_acc": 1.0,
+      "jpeg75_acc": 0.9792,
+      "sha256": "714d1b77aadcdb65a200af419b652256ae45b4b4e0e33628cf80fea87289a589",
+      "source_sha256": "a5f54590343f4058aae4b21bb3ded53c088b33a822ff92aa040af142a801d9fa",
+      "size": [
+        1080,
+        1440
+      ]
+    },
+    {
+      "platform": "X",
+      "work_id": "fisheye-l322-4",
+      "file": "04-场间.png",
+      "source": "output/投稿扩充-20261218/待验收-鹿322/鹿322-04-场间.png",
+      "code": 3224,
+      "k": 4,
+      "lossless_acc": 1.0,
+      "jpeg75_acc": 0.9583,
+      "sha256": "827ad6f08f6bfc468a23f9da37dc9e1c9d91dc86d899086fb8d07f53c1c1ad01",
+      "source_sha256": "9aa0ea1540d6032685a652dddad60dbc4a385cc94f826189eca553916622004e",
+      "size": [
+        1080,
+        1440
+      ]
+    },
+    {
+      "platform": "X",
+      "work_id": "fisheye-l272-3",
+      "file": "05-盗作2025.png",
+      "source": "output/live-fisheye-20261209/鹿272-2/鹿272-2-3-tousaku2025.png",
+      "code": 3224,
+      "k": 4,
+      "lossless_acc": 1.0,
+      "jpeg75_acc": 0.9792,
+      "sha256": "8147347925e40276184156f88ff9842cd7fbb47257371bbf429a5395a1cd2e83",
+      "source_sha256": "1493bede3fa514823dd9027097c37d20b23a8b1c1fc856f3bf1679a064c8fee8",
+      "size": [
+        1080,
+        1440
+      ]
+    },
+    {
+      "platform": "X",
+      "work_id": "fisheye-l272-4",
+      "file": "06-前世2024.png",
+      "source": "output/live-fisheye-20261209/鹿272-2/鹿272-2-4-zense2024.png",
+      "code": 3224,
+      "k": 4,
+      "lossless_acc": 1.0,
+      "jpeg75_acc": 0.9792,
+      "sha256": "fd652df30b6c9e1e02436355e987eaafaa4d80d5963167b5719857edc2f19a13",
+      "source_sha256": "e33bb0996e6d2af5863af9508cc5344048db500580b83da000f960825056a867",
+      "size": [
+        1080,
+        1440
+      ]
+    },
+    {
+      "platform": "X",
+      "work_id": "fisheye-l272-5",
+      "file": "07-前世2021.png",
+      "source": "output/live-fisheye-20261209/鹿272-2/鹿272-2-5-zense2021.png",
+      "code": 3224,
+      "k": 4,
+      "lossless_acc": 1.0,
+      "jpeg75_acc": 0.9583,
+      "sha256": "766c8ade7235dfc32abe2a60b5960ddd6cddb7800c67a04441d84d4fcd94c3c6",
+      "source_sha256": "1f46e91d965d26af02089b01642d563004332ae5f537e0b3725af6e03ec7f067",
+      "size": [
+        1080,
+        1440
+      ]
+    },
+    {
+      "platform": "X",
+      "work_id": "fisheye-l322-8",
+      "file": "08-散场.png",
+      "source": "output/投稿扩充-20261218/待验收-鹿322/鹿322-08-散场.png",
+      "code": 3224,
+      "k": 4,
+      "lossless_acc": 1.0,
+      "jpeg75_acc": 1.0,
+      "sha256": "621d12ae1b7db288dc52b385e6f91f105ace54da58d8fa9de8a1758e7f4e8f3c",
+      "source_sha256": "cc0f13dd2a6b8c3f3073b839dcff12749e2c71e4c573a99f06958534ed3a4723",
+      "size": [
+        1080,
+        1440
+      ]
+    }
+  ]
+}

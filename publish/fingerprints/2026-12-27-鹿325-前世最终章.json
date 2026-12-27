@@ -1,0 +1,263 @@
+{
+  "date": "2026-12-27",
+  "post": "鹿325-前世最终章",
+  "output_dir": "~/Pictures/发布/20261227-夜鹿",
+  "items": [
+    {
+      "platform": "小红书",
+      "work_id": "rpg-l325-01",
+      "file": "01-状态.png",
+      "source": "output/投稿扩充-20261218/整帖-鹿325-v3/鹿325-01-状态.png",
+      "code": 3251,
+      "k": 4,
+      "lossless_acc": 1.0,
+      "jpeg75_acc": 1.0,
+      "sha256": "c57c2788149f6be13e1d2839dc53322f87d890d9d9bd6f0c28e23b364e66621a",
+      "source_sha256": "f099e6781520ef630157a464781d2fe8b56b8486862ea2d967b8d870ceffedad",
+      "size": [
+        1080,
+        1440
+      ]
+    },
+    {
+      "platform": "小红书",
+      "work_id": "rpg-l325-02",
+      "file": "02-会话R01.png",
+      "source": "output/投稿扩充-20261218/整帖-鹿325-v3/鹿325-02-会话R01.png",
+      "code": 3251,
+      "k": 4,
+      "lossless_acc": 1.0,
+      "jpeg75_acc": 0.9792,
+      "sha256": "c45cdb3db2acffe969c25a4c5b5be1830e4a4d598fc63880441d4301f2e30f38",
+      "source_sha256": "1e5353a7d5b3663ed584c5eb793a3ef8f9d4baedc54b5329bd92c6835fe4ee9f",
+      "size": [
+        1080,
+        1440
+      ]
+    },
+    {
+      "platform": "小红书",
+      "work_id": "rpg-l325-03",
+      "file": "03-会话R02.png",
+      "source": "output/投稿扩充-20261218/整帖-鹿325-v3/鹿325-03-会话R02.png",
+      "code": 3251,
+      "k": 4,
+      "lossless_acc": 1.0,
+      "jpeg75_acc": 0.9583,
+      "sha256": "74a853792def81cc93ccb944779cc5d699168d8fd9e129afdfe98994fae8b81c",
+      "source_sha256": "5738c98b5f0f8d42d95f878795cdf2eff5f709dd7f48c413a18c1fb83693d703",
+      "size": [
+        1080,
+        1440
+      ]
+    },
+    {
+      "platform": "小红书",
+      "work_id": "rpg-l325-04",
+      "file": "04-会话花に亡霊.png",
+      "source": "output/投稿扩充-20261218/整帖-鹿325-v3/鹿325-04-会话花に亡霊.png",
+      "code": 3251,
+      "k": 4,
+      "lossless_acc": 1.0,
+      "jpeg75_acc": 1.0,
+      "sha256": "686cd5fb83bedbbdb9eb59e33378a29ec9d51a480e2195043fefc15556489522",
+      "source_sha256": "0290858f102c24ab9d3aa507a9bfdd18bcaed9155403e741f69d426daaac6c12",
+      "size": [
+        1080,
+        1440
+      ]
+    },
+    {
+      "platform": "小红书",
+      "work_id": "rpg-l325-05",
+      "file": "05-会话R03.png",
+      "source": "output/投稿扩充-20261218/整帖-鹿325-v3/鹿325-05-会话R03.png",
+      "code": 3251,
+      "k": 4,
+      "lossless_acc": 1.0,
+      "jpeg75_acc": 0.9583,
+      "sha256": "6a5f020bb271e2c058b126fedb103d18b2b7282dc3efb072e1acdbf7130aa138",
+      "source_sha256": "d73936712974dad8905ea18921ca05840e25277e7d050546b04b4ce8c62ab21c",
+      "size": [
+        1080,
+        1440
+      ]
+    },
+    {
+      "platform": "小红书",
+      "work_id": "rpg-l325-06",
+      "file": "06-会话R04.png",
+      "source": "output/投稿扩充-20261218/整帖-鹿325-v3/鹿325-06-会话R04.png",
+      "code": 3251,
+      "k": 4,
+      "lossless_acc": 1.0,
+      "jpeg75_acc": 0.9792,
+      "sha256": "7a90aa926f42da25cae214dfdf0351581a0a4debaf35fdfc21c2697936cb0525",
+      "source_sha256": "4b20031531e95deb9cda9839ed0d52730edb51d83182dd3b11dd9f23779a45ab",
+      "size": [
+        1080,
+        1440
+      ]
+    },
+    {
+      "platform": "小红书",
+      "work_id": "rpg-l325-07",
+      "file": "07-会话春泥棒.png",
+      "source": "output/投稿扩充-20261218/整帖-鹿325-v3/鹿325-07-会话春泥棒.png",
+      "code": 3251,
+      "k": 4,
+      "lossless_acc": 1.0,
+      "jpeg75_acc": 0.9792,
+      "sha256": "2b689a37db04e260c29565fade8c5881acacc64ebe7a62885e55049ad12e3d30",
+      "source_sha256": "da4b562af0f7e0437894abaee2066886640da722e9d54dd4945ac6746b5eb201",
+      "size": [
+        1080,
+        1440
+      ]
+    },
+    {
+      "platform": "小红书",
+      "work_id": "rpg-l325-08",
+      "file": "08-存档.png",
+      "source": "output/投稿扩充-20261218/整帖-鹿325-v3/鹿325-08-存档.png",
+      "code": 3251,
+      "k": 4,
+      "lossless_acc": 1.0,
+      "jpeg75_acc": 0.9792,
+      "sha256": "63158705f6fa395494cac3c1ac86758978fbc5991758360f60a3653f45c046c9",
+      "source_sha256": "0bb04ff34e581ccbebb651af14180fc10f2adfa572680bc5187033eeabfa1883",
+      "size": [
+        1080,
+        1440
+      ]
+    },
+    {
+      "platform": "抖音",
+      "work_id": "rpg-l325-01",
+      "file": "01-状态.png",
+      "source": "output/投稿扩充-20261218/整帖-鹿325-v3/鹿325-01-状态.png",
+      "code": 3252,
+      "k": 4,
+      "lossless_acc": 1.0,
+      "jpeg75_acc": 1.0,
+      "sha256": "d6b56ea048244eee4c3006f6a9765c67bd56e7d580abb736aa1a3d8ae26bd99d",
+      "source_sha256": "f099e6781520ef630157a464781d2fe8b56b8486862ea2d967b8d870ceffedad",
+      "size": [
+        1080,
+        1440
+      ]
+    },
+    {
+      "platform": "抖音",
+      "work_id": "rpg-l325-02",
+      "file": "02-会话R01.png",
+      "source": "output/投稿扩充-20261218/整帖-鹿325-v3/鹿325-02-会话R01.png",
+      "code": 3252,
+      "k": 4,
+      "lossless_acc": 1.0,
+      "jpeg75_acc": 0.9792,
+      "sha256": "3411904d9d96026c4bdba156a76f0be44a20f130aa348b7f2ce22082bbf92aea",
+      "source_sha256": "1e5353a7d5b3663ed584c5eb793a3ef8f9d4baedc54b5329bd92c6835fe4ee9f",
+      "size": [
+        1080,
+        1440
+      ]
+    },
+    {
+      "platform": "抖音",
+      "work_id": "rpg-l325-03",
+      "file": "03-会话R02.png",
+      "source": "output/投稿扩充-20261218/整帖-鹿325-v3/鹿325-03-会话R02.png",
+      "code": 3252,
+      "k": 4,
+      "lossless_acc": 1.0,
+      "jpeg75_acc": 0.9583,
+      "sha256": "9b0ffdfe790d04375606c42b275e31501449a29d24e1b8156908b0bcc56ff06d",
+      "source_sha256": "5738c98b5f0f8d42d95f878795cdf2eff5f709dd7f48c413a18c1fb83693d703",
+      "size": [
+        1080,
+        1440
+      ]
+    },
+    {
+      "platform": "抖音",
+      "work_id": "rpg-l325-04",
+      "file": "04-会话花に亡霊.png",
+      "source": "output/投稿扩充-20261218/整帖-鹿325-v3/鹿325-04-会话花に亡霊.png",
+      "code": 3252,
+      "k": 4,
+      "lossless_acc": 1.0,
+      "jpeg75_acc": 1.0,
+      "sha256": "805326af17c2c176c762be0255c8096466276c446db02549b947bb551ceda3b9",
+      "source_sha256": "0290858f102c24ab9d3aa507a9bfdd18bcaed9155403e741f69d426daaac6c12",
+      "size": [
+        1080,
+        1440
+      ]
+    },
+    {
+      "platform": "抖音",
+      "work_id": "rpg-l325-05",
+      "file": "05-会话R03.png",
+      "source": "output/投稿扩充-20261218/整帖-鹿325-v3/鹿325-05-会话R03.png",
+      "code": 3252,
+      "k": 4,
+      "lossless_acc": 1.0,
+      "jpeg75_acc": 0.9792,
+      "sha256": "74253cedc69a93cbd4b56797e7c10646eb2218a34f2723e8514e53497635a534",
+      "source_sha256": "d73936712974dad8905ea18921ca05840e25277e7d050546b04b4ce8c62ab21c",
+      "size": [
+        1080,
+        1440
+      ]
+    },
+    {
+      "platform": "抖音",
+      "work_id": "rpg-l325-06",
+      "file": "06-会话R04.png",
+      "source": "output/投稿扩充-20261218/整帖-鹿325-v3/鹿325-06-会话R04.png",
+      "code": 3252,
+      "k": 4,
+      "lossless_acc": 1.0,
+      "jpeg75_acc": 1.0,
+      "sha256": "9e755433962484bc87c190b1c0abc0ecd4e22150ee2b38a4b3e73f745bf0b8d3",
+      "source_sha256": "4b20031531e95deb9cda9839ed0d52730edb51d83182dd3b11dd9f23779a45ab",
+      "size": [
+        1080,
+        1440
+      ]
+    },
+    {
+      "platform": "抖音",
+      "work_id": "rpg-l325-07",
+      "file": "07-会话春泥棒.png",
+      "source": "output/投稿扩充-20261218/整帖-鹿325-v3/鹿325-07-会话春泥棒.png",
+      "code": 3252,
+      "k": 4,
+      "lossless_acc": 1.0,
+      "jpeg75_acc": 0.9792,
+      "sha256": "56614b075bf34a28c87a705fe5dca6a474e7c0fd3f128e95457cf280f2201db9",
+      "source_sha256": "da4b562af0f7e0437894abaee2066886640da722e9d54dd4945ac6746b5eb201",
+      "size": [
+        1080,
+        1440
+      ]
+    },
+    {
+      "platform": "抖音",
+      "work_id": "rpg-l325-08",
+      "file": "08-存档.png",
+      "source": "output/投稿扩充-20261218/整帖-鹿325-v3/鹿325-08-存档.png",
+      "code": 3252,
+      "k": 4,
+      "lossless_acc": 1.0,
+      "jpeg75_acc": 0.9792,
+      "sha256": "4601a10f5f7d5dda43a946ae547d83dcff4aa9decb1572b67cc57fa691fad404",
+      "source_sha256": "0bb04ff34e581ccbebb651af14180fc10f2adfa572680bc5187033eeabfa1883",
+      "size": [
+        1080,
+        1440
+      ]
+    }
+  ]
+}

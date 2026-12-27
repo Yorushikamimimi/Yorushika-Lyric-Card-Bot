@@ -1,0 +1,103 @@
+{
+  "date": "2026-12-27",
+  "post": "IG20-箱庭静图第2期",
+  "output_dir": "~/Pictures/发布/20261227-夜鹿",
+  "items": [
+    {
+      "platform": "Instagram",
+      "work_id": "fav-x1",
+      "file": "01-前世2024-花に亡霊-书房烟花.png",
+      "source": "output/pixel-iso4-20261126/待验收-鹿102/鹿102-1-zense2024fire-箱庭.png",
+      "code": 1253,
+      "k": 4,
+      "lossless_acc": 1.0,
+      "jpeg75_acc": 0.9583,
+      "sha256": "3cc7b7e2d6504d31408e64c59193f67e1ec4e70d690db304bb7c6b26a1d72f68",
+      "source_sha256": "c8acce423edb5cdfc2c2439149ea4a9e51cc3b30ea95b3defc9db8911810ab07",
+      "size": [
+        1080,
+        1440
+      ]
+    },
+    {
+      "platform": "Instagram",
+      "work_id": "fav-x2",
+      "file": "02-前世2024-春泥棒-洋楼红花树.png",
+      "source": "output/pixel-iso4-20261126/待验收-鹿103/鹿103-3-zense2024tree-箱庭.png",
+      "code": 1253,
+      "k": 4,
+      "lossless_acc": 1.0,
+      "jpeg75_acc": 1.0,
+      "sha256": "5c1a652c03926d789063e1a1d5c50c1fc26b28ec14c250f695620e380ae26fc3",
+      "source_sha256": "bff13ac1c947bcafab0b191a31d6dac0f485f4af29850bf273d049afdf762dba",
+      "size": [
+        1080,
+        1440
+      ]
+    },
+    {
+      "platform": "Instagram",
+      "work_id": "fav-x3",
+      "file": "03-月猫2024-ブレーメン-黄光小屋.png",
+      "source": "output/pixel-iso4-20261126/待验收-鹿102/鹿102-2-tsukineko2024suit-箱庭.png",
+      "code": 1253,
+      "k": 4,
+      "lossless_acc": 1.0,
+      "jpeg75_acc": 1.0,
+      "sha256": "4fded80dd61c03088da9ae62a767d51dc2e6c506a66df61e50fe20a398d17867",
+      "source_sha256": "41faad946e8df0ba0fca09826007943660d48652016a1728129f403bf081467e",
+      "size": [
+        1080,
+        1440
+      ]
+    },
+    {
+      "platform": "Instagram",
+      "work_id": "fav-x6",
+      "file": "04-月光2022-憂一乗-大新月长椅.png",
+      "source": "output/pixel-iso4-20261126/待验收-鹿103/鹿103-4-gekkou2022moon-箱庭.png",
+      "code": 1253,
+      "k": 4,
+      "lossless_acc": 1.0,
+      "jpeg75_acc": 1.0,
+      "sha256": "80b129c2d5d2a52e7f65974b69936c2b7dee1771e9fa35e88544deedfe63acea",
+      "source_sha256": "1d1f1263752a36f23166a2483feca15cc1f3524dfef568f25559358fc28adcb8",
+      "size": [
+        1080,
+        1440
+      ]
+    },
+    {
+      "platform": "Instagram",
+      "work_id": "fav-x4",
+      "file": "05-盗作2025-逃亡-灯笼台阶.png",
+      "source": "output/pixel-iso4-20261126/待验收-鹿104/鹿104-5-tousaku2025steps-箱庭.png",
+      "code": 1253,
+      "k": 4,
+      "lossless_acc": 1.0,
+      "jpeg75_acc": 0.9583,
+      "sha256": "65b088ba4d0d7b644f297642eba1ab7caddcae90ccdbc4b984bdc5181882a8a5",
+      "source_sha256": "8aebe875c6f97e9bb6a6b7ff0dd3500da1d6e29fbd35477d753c428911f85036",
+      "size": [
+        1080,
+        1440
+      ]
+    },
+    {
+      "platform": "Instagram",
+      "work_id": "fav-x5",
+      "file": "06-盗作2025-夜行-苹果糖屋台.png",
+      "source": "output/pixel-iso4-20261126/待验收-鹿104/鹿104-6-tousaku2025yatai-箱庭.png",
+      "code": 1253,
+      "k": 4,
+      "lossless_acc": 1.0,
+      "jpeg75_acc": 1.0,
+      "sha256": "2006e4f17ea0fbec442a46d91afb48e4ed4c722410af736877a3488bc98e1409",
+      "source_sha256": "3200d13940b9ef5335d974052a6227af8b63ac00e1ac2ef5154a445541c08288",
+      "size": [
+        1080,
+        1440
+      ]
+    }
+  ]
+}
