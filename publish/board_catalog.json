@@ -135,6 +135,13 @@
       "cards_hint": "manifest 141 项（只读）＋ 鹿101（X 15张）"
     },
     {
+      "id": "concert-live-photos",
+      "name": "原 Live 实况照片",
+      "tagline": "本地演出选段，手机端使用配对照片和动态文件。",
+      "cover": "live-photo-real-20261227/实况首期-20261228/台历预览/鹿466-03-前世2024-詩書きとコーヒー-转身张臂.jpg",
+      "cards_hint": "五场 Live · 首期选段"
+    },
+    {
       "id": "shelved-live-photo",
       "name": "原 Live 实拍苹果实况（鹿72 · 搁置）",
       "tagline": "HLG→SDR 带原声实况；重开时由本人自选片源场景，不让 Agent 挑。",
@@ -2987,6 +2994,91 @@
       },
       "post_folder": "~/Pictures/发布/X-前世2024新造型/第3帖-前世2024第三批/",
       "note": "已入 X 第3帖夹"
+    },
+    {
+      "id": "concert-lp-466-03",
+      "direction": "concert-live-photos",
+      "batch": "原 Live 实况第一期",
+      "title": "01 前世2024 · 詩書きとコーヒー · 转身张臂",
+      "live": "前世2024",
+      "song": "詩書きとコーヒー",
+      "tc": 3575.17,
+      "card": "鹿466",
+      "media": "live-photo-real-20261227/实况首期-20261228/台历预览/鹿466-03-前世2024-詩書きとコーヒー-转身张臂.mp4",
+      "alt_media": [
+        "live-photo-real-20261227/实况首期-20261228/台历预览/鹿466-03-前世2024-詩書きとコーヒー-转身张臂.jpg"
+      ],
+      "versions": 1,
+      "disposition": "待排发",
+      "note": "【原Live实况01】鹿466-03，手机实况图帖。台历放小红书顺序，抖音互换前两张。发前复看。"
+    },
+    {
+      "id": "concert-lp-466-01",
+      "direction": "concert-live-photos",
+      "batch": "原 Live 实况第一期",
+      "title": "02 月猫2024 · 月に吠える · 狼影与主唱",
+      "live": "月猫2024",
+      "song": "月に吠える",
+      "tc": 1461.08,
+      "card": "鹿466",
+      "media": "live-photo-real-20261227/实况首期-20261228/台历预览/鹿466-01-月猫2024-月に吠える-狼影与主唱.mp4",
+      "alt_media": [
+        "live-photo-real-20261227/实况首期-20261228/台历预览/鹿466-01-月猫2024-月に吠える-狼影与主唱.jpg"
+      ],
+      "versions": 1,
+      "disposition": "待排发",
+      "note": "【原Live实况01】鹿466-01，手机实况图帖。台历放小红书顺序，抖音互换前两张。发前复看。"
+    },
+    {
+      "id": "concert-lp-466-12",
+      "direction": "concert-live-photos",
+      "batch": "原 Live 实况第一期",
+      "title": "03 前世2021 · 雨とカプチーノ · 鱼影穿过光束",
+      "live": "前世2021",
+      "song": "雨とカプチーノ",
+      "tc": 842.5,
+      "card": "鹿466",
+      "media": "live-photo-real-20261227/实况首期-20261228/台历预览/鹿466-12-前世2021-雨とカプチーノ-鱼影穿过光束.mp4",
+      "alt_media": [
+        "live-photo-real-20261227/实况首期-20261228/台历预览/鹿466-12-前世2021-雨とカプチーノ-鱼影穿过光束.jpg"
+      ],
+      "versions": 1,
+      "disposition": "待排发",
+      "note": "【原Live实况01】鹿466-12，手机实况图帖。台历放小红书顺序，抖音互换前两张。发前复看。"
+    },
+    {
+      "id": "concert-lp-464-05",
+      "direction": "concert-live-photos",
+      "batch": "原 Live 实况第一期",
+      "title": "04 月光2022 · 歩く · 海边与剪影",
+      "live": "月光2022",
+      "song": "歩く",
+      "tc": 2851.663,
+      "card": "鹿464",
+      "media": "live-photo-real-20261227/实况首期-20261228/台历预览/鹿464-05-月光2022-歩く-海边与剪影.mp4",
+      "alt_media": [
+        "live-photo-real-20261227/实况首期-20261228/台历预览/鹿464-05-月光2022-歩く-海边与剪影.jpg"
+      ],
+      "versions": 1,
+      "disposition": "待排发",
+      "note": "【原Live实况01】鹿464-05，手机实况图帖。台历放小红书顺序，抖音互换前两张。发前复看。"
+    },
+    {
+      "id": "concert-lp-462-03",
+      "direction": "concert-live-photos",
+      "batch": "原 Live 实况第一期",
+      "title": "05 盗作2025 · 嘘月 · 红灯与月面",
+      "live": "盗作2025",
+      "song": "嘘月",
+      "tc": 3077.8,
+      "card": "鹿462",
+      "media": "live-photo-real-20261227/实况首期-20261228/台历预览/鹿462-03-盗作2025-嘘月-红灯与月面.mp4",
+      "alt_media": [
+        "live-photo-real-20261227/实况首期-20261228/台历预览/鹿462-03-盗作2025-嘘月-红灯与月面.jpg"
+      ],
+      "versions": 1,
+      "disposition": "待排发",
+      "note": "【原Live实况01】鹿462-03，手机实况图帖。台历放小红书顺序，抖音互换前两张。发前复看。"
     },
     {
       "id": "livephoto-01",
