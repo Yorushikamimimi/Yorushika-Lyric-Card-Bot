@@ -1,0 +1,263 @@
+{
+  "date": "2026-12-28",
+  "post": "鹿323-五场巡演世界大地图",
+  "output_dir": "~/Pictures/发布/20261228-夜鹿",
+  "items": [
+    {
+      "platform": "小红书",
+      "work_id": "fake-rpg-l323-01",
+      "file": "01-竖版海报.png",
+      "source": "output/三方向试做-20261215/验收定版/鹿323/鹿323-01-竖版海报.png",
+      "code": 3231,
+      "k": 4,
+      "lossless_acc": 1.0,
+      "jpeg75_acc": 0.9583,
+      "sha256": "33e2116fc4395c1cc2abb8c8549836f56b0af56ff2139700fc0928d63d890ac3",
+      "source_sha256": "5c0f0f4b2d02959e05dade60cf5531b91221023158c284117a534d1b9e535973",
+      "size": [
+        1080,
+        1440
+      ]
+    },
+    {
+      "platform": "小红书",
+      "work_id": "fake-rpg-l323-02",
+      "file": "02-横版全景.png",
+      "source": "output/三方向试做-20261215/验收定版/鹿323/鹿323-02-横版全景.png",
+      "code": 3231,
+      "k": 8,
+      "lossless_acc": 1.0,
+      "jpeg75_acc": 0.9792,
+      "sha256": "dda612d7b562636ceadc850139ba49083b7c024c49ec02614802e653fb083d5f",
+      "source_sha256": "75c719bb31e5cbab50dec2f80c96adf25a59259df1653fe01bcb2eccaa3cec54",
+      "size": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "platform": "小红书",
+      "work_id": "fake-rpg-l323-03",
+      "file": "03-西海巡礼.png",
+      "source": "output/三方向试做-20261215/验收定版/鹿323/鹿323-03-西海巡礼.png",
+      "code": 3231,
+      "k": 4,
+      "lossless_acc": 1.0,
+      "jpeg75_acc": 0.9792,
+      "sha256": "739be4d982e951718b471bb0766e6c27fa63f5e73dbfc5da1d821f4cb4123cb4",
+      "source_sha256": "64c01960f056301e98f736a89e66a61e6df539b7a83e250a85b59ad9d67ddc53",
+      "size": [
+        1080,
+        1440
+      ]
+    },
+    {
+      "platform": "小红书",
+      "work_id": "fake-rpg-l323-04",
+      "file": "04-蓝海岬.png",
+      "source": "output/三方向试做-20261215/验收定版/鹿323/鹿323-04-蓝海岬.png",
+      "code": 3231,
+      "k": 4,
+      "lossless_acc": 1.0,
+      "jpeg75_acc": 0.9375,
+      "sha256": "57960e28c8316b0cd0a8dd8f227607ae347c3e3eda0d17aaddd40ef5e8c24a05",
+      "source_sha256": "177cb67694eabe5440706af9831eb6c512dca626d83c056f3878deed94ad0bb6",
+      "size": [
+        1080,
+        1440
+      ]
+    },
+    {
+      "platform": "小红书",
+      "work_id": "fake-rpg-l323-05",
+      "file": "05-东岸终章.png",
+      "source": "output/三方向试做-20261215/验收定版/鹿323/鹿323-05-东岸终章.png",
+      "code": 3231,
+      "k": 4,
+      "lossless_acc": 1.0,
+      "jpeg75_acc": 1.0,
+      "sha256": "484742d9adc6dd09e5f0ff4dbe73d6eed10b397bb1f41f611a333ab176414907",
+      "source_sha256": "9a1f7ff233202da34e73183ebeb5f8dad7bb3c935780eb7eed4148cc011e50c0",
+      "size": [
+        1080,
+        1440
+      ]
+    },
+    {
+      "platform": "小红书",
+      "work_id": "fake-rpg-l323-06",
+      "file": "06-港湾列车.png",
+      "source": "output/三方向试做-20261215/验收定版/鹿323/鹿323-06-港湾列车.png",
+      "code": 3231,
+      "k": 4,
+      "lossless_acc": 1.0,
+      "jpeg75_acc": 1.0,
+      "sha256": "cefe6270f749881529f2b2050007de1e85b618fe5d0dd5ee1083be435d930335",
+      "source_sha256": "58f1452c374e66effde81f9fad62be5062a3a3facc4f727e085b42f4d62133d5",
+      "size": [
+        1080,
+        1440
+      ]
+    },
+    {
+      "platform": "小红书",
+      "work_id": "fake-rpg-l323-07",
+      "file": "07-灯海归途.png",
+      "source": "output/三方向试做-20261215/验收定版/鹿323/鹿323-07-灯海归途.png",
+      "code": 3231,
+      "k": 4,
+      "lossless_acc": 1.0,
+      "jpeg75_acc": 1.0,
+      "sha256": "da73f0e032d520ce21306106bdd387d7933d950ae8e56ba20f46f86cb8e3d79a",
+      "source_sha256": "1eb9b2767c4574f9119f1dcacec4de8c3b37d689700f93976fe03431d4bf40fb",
+      "size": [
+        1080,
+        1440
+      ]
+    },
+    {
+      "platform": "小红书",
+      "work_id": "fake-rpg-l323-08",
+      "file": "08-纯画壁纸.png",
+      "source": "output/三方向试做-20261215/验收定版/鹿323/鹿323-08-纯画壁纸.png",
+      "code": 3231,
+      "k": 4,
+      "lossless_acc": 1.0,
+      "jpeg75_acc": 1.0,
+      "sha256": "fe8d7eb889dbc048f8c9437275e28a2c5356fafac9b5c7da9ee5d3571c4dc938",
+      "source_sha256": "f1646c84a700ec9477b6ea7319903f4bb32682ecc868eae6f4a657f4f828ef57",
+      "size": [
+        1080,
+        1440
+      ]
+    },
+    {
+      "platform": "抖音",
+      "work_id": "fake-rpg-l323-01",
+      "file": "01-竖版海报.png",
+      "source": "output/三方向试做-20261215/验收定版/鹿323/鹿323-01-竖版海报.png",
+      "code": 3232,
+      "k": 4,
+      "lossless_acc": 1.0,
+      "jpeg75_acc": 1.0,
+      "sha256": "2c87244f5a353e906f9b3a56401e338ca88e981565e11aebaf4db601f56c8ed1",
+      "source_sha256": "5c0f0f4b2d02959e05dade60cf5531b91221023158c284117a534d1b9e535973",
+      "size": [
+        1080,
+        1440
+      ]
+    },
+    {
+      "platform": "抖音",
+      "work_id": "fake-rpg-l323-02",
+      "file": "02-横版全景.png",
+      "source": "output/三方向试做-20261215/验收定版/鹿323/鹿323-02-横版全景.png",
+      "code": 3232,
+      "k": 8,
+      "lossless_acc": 1.0,
+      "jpeg75_acc": 0.9792,
+      "sha256": "e87205dac78cab4db593a709f60b737ee29acace4fb6086b29f52de7a5b167d6",
+      "source_sha256": "75c719bb31e5cbab50dec2f80c96adf25a59259df1653fe01bcb2eccaa3cec54",
+      "size": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "platform": "抖音",
+      "work_id": "fake-rpg-l323-03",
+      "file": "03-西海巡礼.png",
+      "source": "output/三方向试做-20261215/验收定版/鹿323/鹿323-03-西海巡礼.png",
+      "code": 3232,
+      "k": 4,
+      "lossless_acc": 1.0,
+      "jpeg75_acc": 1.0,
+      "sha256": "f16ca75a8a0b10a047ad615bcbfe50eea5a92134f1b468335cb2109be9fe949f",
+      "source_sha256": "64c01960f056301e98f736a89e66a61e6df539b7a83e250a85b59ad9d67ddc53",
+      "size": [
+        1080,
+        1440
+      ]
+    },
+    {
+      "platform": "抖音",
+      "work_id": "fake-rpg-l323-04",
+      "file": "04-蓝海岬.png",
+      "source": "output/三方向试做-20261215/验收定版/鹿323/鹿323-04-蓝海岬.png",
+      "code": 3232,
+      "k": 4,
+      "lossless_acc": 1.0,
+      "jpeg75_acc": 0.9792,
+      "sha256": "2ff6e70ce5cd448ff92830b21f8974de5400b3078cb8363c5b611d0f6a995514",
+      "source_sha256": "177cb67694eabe5440706af9831eb6c512dca626d83c056f3878deed94ad0bb6",
+      "size": [
+        1080,
+        1440
+      ]
+    },
+    {
+      "platform": "抖音",
+      "work_id": "fake-rpg-l323-05",
+      "file": "05-东岸终章.png",
+      "source": "output/三方向试做-20261215/验收定版/鹿323/鹿323-05-东岸终章.png",
+      "code": 3232,
+      "k": 4,
+      "lossless_acc": 1.0,
+      "jpeg75_acc": 1.0,
+      "sha256": "aac25f08026c49487a06469faeb34b2a489e157ddfed0bc555854162c2c1bbb9",
+      "source_sha256": "9a1f7ff233202da34e73183ebeb5f8dad7bb3c935780eb7eed4148cc011e50c0",
+      "size": [
+        1080,
+        1440
+      ]
+    },
+    {
+      "platform": "抖音",
+      "work_id": "fake-rpg-l323-06",
+      "file": "06-港湾列车.png",
+      "source": "output/三方向试做-20261215/验收定版/鹿323/鹿323-06-港湾列车.png",
+      "code": 3232,
+      "k": 4,
+      "lossless_acc": 1.0,
+      "jpeg75_acc": 1.0,
+      "sha256": "87249e759ea72d0ca9363406c30f33963db03ef751936041a6d25b401f940287",
+      "source_sha256": "58f1452c374e66effde81f9fad62be5062a3a3facc4f727e085b42f4d62133d5",
+      "size": [
+        1080,
+        1440
+      ]
+    },
+    {
+      "platform": "抖音",
+      "work_id": "fake-rpg-l323-07",
+      "file": "07-灯海归途.png",
+      "source": "output/三方向试做-20261215/验收定版/鹿323/鹿323-07-灯海归途.png",
+      "code": 3232,
+      "k": 4,
+      "lossless_acc": 1.0,
+      "jpeg75_acc": 1.0,
+      "sha256": "23f533dbde16494ca993c198e3f1380f5d68c562205163ce60fb1c90ac31588d",
+      "source_sha256": "1eb9b2767c4574f9119f1dcacec4de8c3b37d689700f93976fe03431d4bf40fb",
+      "size": [
+        1080,
+        1440
+      ]
+    },
+    {
+      "platform": "抖音",
+      "work_id": "fake-rpg-l323-08",
+      "file": "08-纯画壁纸.png",
+      "source": "output/三方向试做-20261215/验收定版/鹿323/鹿323-08-纯画壁纸.png",
+      "code": 3232,
+      "k": 4,
+      "lossless_acc": 1.0,
+      "jpeg75_acc": 1.0,
+      "sha256": "4113aefe8a4d6970915299eb7e638a0e80ee273ce3ea2d8763afe5430a163c0b",
+      "source_sha256": "f1646c84a700ec9477b6ea7319903f4bb32682ecc868eae6f4a657f4f828ef57",
+      "size": [
+        1080,
+        1440
+      ]
+    }
+  ]
+}

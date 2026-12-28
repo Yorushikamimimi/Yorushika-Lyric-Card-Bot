@@ -1,0 +1,87 @@
+{
+  "date": "2026-12-28",
+  "post": "IG21-成员名场面第2期",
+  "output_dir": "~/Pictures/发布/20261228-夜鹿",
+  "items": [
+    {
+      "platform": "Instagram",
+      "work_id": "fav-m04",
+      "file": "01-月猫2024-春泥棒逆光抱吉他.png",
+      "source": "output/pixel-member2-20261126/待验收-鹿106/鹿106-2-tsukineko2024backlit.png",
+      "code": 1273,
+      "k": 4,
+      "lossless_acc": 1.0,
+      "jpeg75_acc": 0.9583,
+      "sha256": "e6e0f1f6008ad21e06a1670da2b2173141302afd46ba305d7a5d99fd5b662b2b",
+      "source_sha256": "5138eed96ac6a5ea9f98951939fc14b3d97f5814d900d5ab3d5cf08fa9bcb4be",
+      "size": [
+        1080,
+        1440
+      ]
+    },
+    {
+      "platform": "Instagram",
+      "work_id": "fav-m06",
+      "file": "02-月猫2024-春泥棒纵深同框.png",
+      "source": "output/pixel-member2-20261126/待验收-鹿107-2/鹿107-4-tsukineko2024depth.png",
+      "code": 1273,
+      "k": 4,
+      "lossless_acc": 1.0,
+      "jpeg75_acc": 1.0,
+      "sha256": "db426e782e423e957c8fd43ccacf3abcf48fa4288d4121f352afe31725c9e352",
+      "source_sha256": "9dd82fd470ec26f6fe8b707e8b371a21f051546e4e94f0946ca93105864a7cd8",
+      "size": [
+        1080,
+        1440
+      ]
+    },
+    {
+      "platform": "Instagram",
+      "work_id": "fav-m03",
+      "file": "03-盗作2025-逃亡换乐器全乐队.png",
+      "source": "output/pixel-member2-20261126/待验收-鹿108-2/鹿108-8-tousaku2025swap.png",
+      "code": 1273,
+      "k": 4,
+      "lossless_acc": 1.0,
+      "jpeg75_acc": 1.0,
+      "sha256": "5704e164e95e9bb89b3c89a5381e2ad3e78f79159843dd8dc1e06977d4e46cb2",
+      "source_sha256": "0e0cea566d0601efe6fc32046f00b336a7f6d5783d72bdd6735191c25a689a13",
+      "size": [
+        1080,
+        1440
+      ]
+    },
+    {
+      "platform": "Instagram",
+      "work_id": "fav-m08",
+      "file": "04-前世2024-パレード鼓组前景.png",
+      "source": "output/pixel-member2-20261126/待验收-鹿107-2/鹿107-6-zense2024drums.png",
+      "code": 1273,
+      "k": 4,
+      "lossless_acc": 1.0,
+      "jpeg75_acc": 0.9792,
+      "sha256": "98f8efdcfa4b37d746d1ff9edae7942686813e2dde8f9d8ccd389925561c7dee",
+      "source_sha256": "597127b6cc03f2e4062193663c04efe32fae75f1d9e15866fb4feb1c2490b11c",
+      "size": [
+        1080,
+        1440
+      ]
+    },
+    {
+      "platform": "Instagram",
+      "work_id": "fav-m10",
+      "file": "05-月光2022-追光suis与高台.png",
+      "source": "output/pixel-member2-20261126/待验收-鹿108-2/鹿108-10-gekkou2022spot.png",
+      "code": 1273,
+      "k": 4,
+      "lossless_acc": 1.0,
+      "jpeg75_acc": 0.9583,
+      "sha256": "e41fea663b889041e07892329364855aee5a23771735630d60e8bbeee94d30a0",
+      "source_sha256": "d4a617a79b466d535152afb3b16691198fd25aedce8d9e55db110681d6be33e7",
+      "size": [
+        1080,
+        1440
+      ]
+    }
+  ]
+}

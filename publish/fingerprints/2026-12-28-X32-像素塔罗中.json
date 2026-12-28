@@ -1,0 +1,135 @@
+{
+  "date": "2026-12-28",
+  "post": "X32-像素塔罗中",
+  "output_dir": "~/Pictures/发布/20261228-夜鹿",
+  "items": [
+    {
+      "platform": "X",
+      "work_id": "tarot-08-strength",
+      "file": "01-VIII力量-アルジャーノン.png",
+      "source": "output/pixel-tarot-20261124/发帖原图-塔2/02-VIII力量-アルジャーノン.png",
+      "code": 1304,
+      "k": 6,
+      "lossless_acc": 1.0,
+      "jpeg75_acc": 1.0,
+      "sha256": "e65faee33db2256956dc4678f2843623d0d1a41e0eb7028f303e3a12d9491bf8",
+      "source_sha256": "a50ed89e3f99ee2d2631209cf01f8c3021d0cc6433cfcf77397b74ad799dd28b",
+      "size": [
+        1080,
+        1440
+      ]
+    },
+    {
+      "platform": "X",
+      "work_id": "tarot-07-chariot",
+      "file": "02-VII战车-夜行.png",
+      "source": "output/pixel-tarot-20261124/发帖原图-塔2/01-VII战车-夜行.png",
+      "code": 1304,
+      "k": 6,
+      "lossless_acc": 1.0,
+      "jpeg75_acc": 1.0,
+      "sha256": "f18b2301819c4f4f3278612a76a0c1dd5ea440a2639a87767772b93a6dbe3602",
+      "source_sha256": "d5000abbff4036e13dd5d06d2d3145bea9fc3c8cfb9427f5b3a900c4a4e374d1",
+      "size": [
+        1080,
+        1440
+      ]
+    },
+    {
+      "platform": "X",
+      "work_id": "tarot-09-hermit",
+      "file": "03-IX隐者-六月は雨上がりの街を書く.png",
+      "source": "output/pixel-tarot-20261124/发帖原图-塔2/03-IX隐者-六月は雨上がりの街を書く.png",
+      "code": 1304,
+      "k": 6,
+      "lossless_acc": 1.0,
+      "jpeg75_acc": 1.0,
+      "sha256": "0ad2fd6b9981df71578d134f221ea25d501dcd5de656d1f509971ccee6ddab73",
+      "source_sha256": "f3ab2b87ebaa9d80ea72c69dc7204e738efc441fd9e496e9a301781d569ab635",
+      "size": [
+        1080,
+        1440
+      ]
+    },
+    {
+      "platform": "X",
+      "work_id": "tarot-10-wheel",
+      "file": "04-X命运之轮-春泥棒.png",
+      "source": "output/pixel-tarot-20261124/发帖原图-塔2/04-X命运之轮-春泥棒.png",
+      "code": 1304,
+      "k": 6,
+      "lossless_acc": 1.0,
+      "jpeg75_acc": 1.0,
+      "sha256": "e3f79c1a447fc39063fbaa232aaa8ae193579a01bd676413c95b908a516644f0",
+      "source_sha256": "867d6617ca4c18cef188d3521a266e760a3186be2b2172795ee290197490602c",
+      "size": [
+        1080,
+        1440
+      ]
+    },
+    {
+      "platform": "X",
+      "work_id": "tarot-11-justice",
+      "file": "05-XI正义-強盗と花束.png",
+      "source": "output/pixel-tarot-20261124/发帖原图-塔2/05-XI正义-強盗と花束.png",
+      "code": 1304,
+      "k": 6,
+      "lossless_acc": 1.0,
+      "jpeg75_acc": 1.0,
+      "sha256": "bebfb3bca7581f724a7a165c5c5c5342d427f7462fac6c6018057259d548b7da",
+      "source_sha256": "73b79854d0c13004c4f2ffb39025c06ce982c667fa5e013f25bc0a56d84cb987",
+      "size": [
+        1080,
+        1440
+      ]
+    },
+    {
+      "platform": "X",
+      "work_id": "tarot-12-hangedman",
+      "file": "06-XII倒吊人-チノカテ.png",
+      "source": "output/pixel-tarot-20261124/发帖原图-塔2/06-XII倒吊人-チノカテ.png",
+      "code": 1304,
+      "k": 6,
+      "lossless_acc": 1.0,
+      "jpeg75_acc": 1.0,
+      "sha256": "2e705c4cd07ffa17a361ef8653d849a10bfb85fb27b4e44c0cf2bf0b4f7435b8",
+      "source_sha256": "bae978cedaeb753dc789f159e122d1bd6f31edadc07edc3eac0bb4accf61874d",
+      "size": [
+        1080,
+        1440
+      ]
+    },
+    {
+      "platform": "X",
+      "work_id": "tarot-13-death",
+      "file": "07-XIII死神-雲と幽霊.png",
+      "source": "output/pixel-tarot-20261124/发帖原图-塔2/07-XIII死神-雲と幽霊.png",
+      "code": 1304,
+      "k": 6,
+      "lossless_acc": 1.0,
+      "jpeg75_acc": 1.0,
+      "sha256": "c95a8bdc0bab93f16e1962afe1b974ebb648e662d25885ece605bc5f981c8415",
+      "source_sha256": "315ed1980f41825038a5a69eb921f1399138c56b724b5a13989470008871f9d5",
+      "size": [
+        1080,
+        1440
+      ]
+    },
+    {
+      "platform": "X",
+      "work_id": "tarot-14-temperance",
+      "file": "08-XIV节制-風を食む.png",
+      "source": "output/pixel-tarot-20261124/发帖原图-塔2/08-XIV节制-風を食む.png",
+      "code": 1304,
+      "k": 6,
+      "lossless_acc": 1.0,
+      "jpeg75_acc": 1.0,
+      "sha256": "8ed5b31ca9db8b1016a5f295c6a1abb4a71c2b87850edee5f334123c72458b20",
+      "source_sha256": "c066dcb4e37047d7821c208370daab2edf3f5635045d4ad1ed8eaf242d23b09d",
+      "size": [
+        1080,
+        1440
+      ]
+    }
+  ]
+}
