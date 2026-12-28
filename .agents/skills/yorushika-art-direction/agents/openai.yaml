@@ -1,0 +1,4 @@
+interface:
+  display_name: "夜鹿画风图鉴"
+  short_description: "对照夜鹿的专辑、单曲封面与本地 MV，用原图核实作品细节，再推演原创构图"
+  default_prompt: "请用 $yorushika-art-direction 对照夜鹿的发行原图和 MV，区分能证实的细节和我们的设计，再提出一个原创画面方案。"

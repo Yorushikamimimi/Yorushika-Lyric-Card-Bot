@@ -1,0 +1,3602 @@
+{
+ "version": "2026-12-28",
+ "families": [
+  "薄雾与逆光",
+  "局部与质感",
+  "实景与线描",
+  "叠印与拼贴",
+  "纸张与微影",
+  "水色与室内",
+  "暗部与点光",
+  "景深与动势",
+  "几何与视角",
+  "版画与黑白",
+  "厚涂与色面"
+ ],
+ "items": [
+  {
+   "id": "A01",
+   "title": "夏草が邪魔をする",
+   "year": 2017,
+   "date": "2017-06-28",
+   "kind": "迷你专辑",
+   "detail": 8,
+   "source": "https://yorushika.com/discography/detail/8/",
+   "refs": [
+    {
+     "path": "output/mg-20261130/流水线/封面壁纸调研-20261218/鹿303-官方封面图册/图/8.jpg",
+     "width": 425,
+     "height": 419,
+     "sha256": "19afba9b0af0597f2d289bc8fb55bffc527e59fc7be6412adb837a8e9f4153ee",
+     "role": "官网发行主图",
+     "source": "https://yorushika.com/discography/detail/8/",
+     "seen": true
+    }
+   ],
+   "medium": "低反差花束照片，薄雾般的亮面上横过几条硬白线。",
+   "palette": "灰白占上半部，淡紫和叶绿集中在下方，两侧各有一小片亮黄。",
+   "composition": "花向两侧张开，后面只露出很浅的人形。上段一道宽白遮挡，下段几条细线穿过花。",
+   "transfer": "拍一扇挂着湿雨衣的窗，让磨砂玻璃遮去衣领，窗框横线切过透出的色块。",
+   "avoid": "不用原花束、遮脸白条与同样的人物关系。不要把低清边缘当作笔触。",
+   "seen": true,
+   "note": "官网图仅 425×419，人物身份和具体加工工序未知。",
+   "family": "薄雾与逆光",
+   "peers": []
+  },
+  {
+   "id": "A02",
+   "title": "負け犬にアンコールはいらない",
+   "year": 2018,
+   "date": "2018-05-09",
+   "kind": "迷你专辑",
+   "detail": 7,
+   "source": "https://yorushika.com/discography/detail/7/",
+   "refs": [
+    {
+     "path": "output/mg-20261130/流水线/封面壁纸调研-20261218/鹿303-官方封面图册/图/7.jpg",
+     "width": 1419,
+     "height": 1407,
+     "sha256": "26a7ebb78830a75a5fe63392cdc4bbb8b0bd8857e80a2a7c6df3eddad1bc8fb8",
+     "role": "官网发行主图",
+     "source": "https://yorushika.com/discography/detail/7/",
+     "seen": true
+    }
+   ],
+   "medium": "微距摄影，角膜有湿亮反光，短毛和浅灰外框的颗粒相衬。",
+   "palette": "黑蓝大圆占主体，焦糖棕围一圈，左上一道冷白。",
+   "composition": "方框内只容得下一只眼。瞳孔偏右下，眼白成弯月，极小竖字压在深色处。",
+   "transfer": "换成有雨水的天文馆玻璃穹顶，贴近取景，让窗的反光弧线说明曲率。",
+   "avoid": "避开整只兽眼、瞳内标题和石纹边框的组合。别凭微距图辨认动物个体。",
+   "seen": true,
+   "family": "局部与质感",
+   "peers": [
+    "V08"
+   ],
+   "aliases": [
+    "败犬",
+    "ただ君に晴れ",
+    "只为你放晴"
+   ]
+  },
+  {
+   "id": "A03",
+   "title": "だから僕は音楽を辞めた",
+   "year": 2019,
+   "date": "2019-04-10",
+   "kind": "全长专辑",
+   "detail": 6,
+   "source": "https://yorushika.com/discography/detail/6/",
+   "refs": [
+    {
+     "path": "output/mg-20261130/流水线/封面壁纸调研-20261218/鹿303-官方封面图册/图/6.jpg",
+     "width": 1500,
+     "height": 1500,
+     "sha256": "22b94282c58780d1957b56c4ec3eed97466390143ad94916693b9f0b39111836",
+     "role": "官网发行主图",
+     "source": "https://yorushika.com/discography/detail/6/",
+     "seen": true
+    },
+    {
+     "path": "output/mg-20261130/流水线/封面壁纸调研-20261218/鹿303-官方封面图册/版本补证/11678-1.jpg",
+     "width": 1023,
+     "height": 677,
+     "sha256": "2c3dcdd8aed723bd5a41d167a02557372bc82e96fcdc4d6f18102c5d1257f2b6",
+     "role": "2025-08-27 信箱套装商品展示，DUED-1266",
+     "source": "https://yorushika.com/news/detail/11678",
+     "seen": true
+    }
+   ],
+   "medium": "街拍底图上叠白色干笔，身体只给几根线，头部笔画横向堆叠。",
+   "palette": "赭红和米黄楼墙夹住蓝灰石路，亮白笔画落在深阴影前。",
+   "composition": "道路向后收窄，白线人站在消失点前方。右侧墙面厚重，左侧灯杆把视线引向巷内。",
+   "transfer": "从站台尽头拍向空候车亭，用粉笔线补一把遗失的伞，伞尖接住地砖透视。",
+   "avoid": "不要复刻窄巷机位、涂头站姿和牌匾。装信木盒仅作包装参考。",
+   "seen": true,
+   "note": "2025 年再售展示为木盒、信封和照片，见 A03.2。",
+   "family": "实景与线描",
+   "peers": [
+    "V18",
+    "A04",
+    "V36",
+    "V04",
+    "V29"
+   ],
+   "aliases": [
+    "首专",
+    "所以我放弃了音乐",
+    "斯德哥尔摩",
+    "瑞典",
+    "老城",
+    "街角",
+    "巡礼",
+    "Tyska Skolgränd",
+    "Baggensgatan",
+    "艾米",
+    "Amy",
+    "木盒",
+    "蓝墨水",
+    "藍二乗",
+    "八月、某、月明かり"
+   ]
+  },
+  {
+   "id": "A04",
+   "title": "エルマ",
+   "year": 2019,
+   "date": "2019-08-28",
+   "kind": "全长专辑",
+   "detail": 2,
+   "source": "https://yorushika.com/discography/detail/2/",
+   "refs": [
+    {
+     "path": "output/mg-20261130/流水线/封面壁纸调研-20261218/鹿303-官方封面图册/图/2.jpg",
+     "width": 500,
+     "height": 494,
+     "sha256": "a314359679aa1267e1f3ef35e68a8debeab3649f2c582657bf92d1374c6c66b2",
+     "role": "官网发行主图",
+     "source": "https://yorushika.com/discography/detail/2/",
+     "seen": true
+    },
+    {
+     "path": "output/mg-20261130/流水线/封面壁纸调研-20261218/鹿303-官方封面图册/版本补证/11678-2.jpg",
+     "width": 3721,
+     "height": 3057,
+     "sha256": "edc609155f99f3386ef17281449675fefb50d1f9169c1c2958781c01bafd4f01",
+     "role": "2025-08-27 日记套装商品展示，UPCH-7511",
+     "source": "https://yorushika.com/news/detail/11678",
+     "seen": true
+    }
+   ],
+   "medium": "树荫实拍和断续白色线描，坐姿靠少量斜线接到椅面。",
+   "palette": "深绿树冠占大半幅，草地和浅灰椅最亮，树阴衬出白线。",
+   "composition": "大树枝横过画面，长椅压在低处。人物只占左端，大段空椅和右塔平衡它。",
+   "transfer": "选一处落叶下的旧码头，把纸船线稿放到左侧台阶，另一端只留木板和反光。",
+   "avoid": "不沿用塔楼长椅、树枝走势和涂抹人像。别把照片地点或人物身份当作画面事实。",
+   "seen": true,
+   "note": "与 A03 共用照片加白线的方法。A04.2 是日记摊开后的商品照。",
+   "family": "实景与线描",
+   "peers": [
+    "A03",
+    "V36",
+    "V16"
+   ],
+   "aliases": [
+    "艾尔玛",
+    "Elma",
+    "长椅",
+    "瑞典",
+    "树荫",
+    "维斯比",
+    "哥特兰岛",
+    "城墙"
+   ]
+  },
+  {
+   "id": "A05",
+   "title": "盗作",
+   "year": 2020,
+   "date": "2020-07-29",
+   "kind": "全长专辑",
+   "detail": 15,
+   "source": "https://yorushika.com/discography/detail/15/",
+   "refs": [
+    {
+     "path": "output/mg-20261130/流水线/封面壁纸调研-20261218/鹿303-官方封面图册/图/15.png",
+     "width": 1076,
+     "height": 1072,
+     "sha256": "87fd5283b80611ca4513ec01d9ac1af850f9c1a1954d8a076f622f78c60ddbd8",
+     "role": "官网发行主图",
+     "source": "https://yorushika.com/discography/detail/15/",
+     "seen": true
+    },
+    {
+     "path": "output/mg-20261130/流水线/封面壁纸调研-20261218/鹿303-官方封面图册/图/upch-7562.png",
+     "width": 500,
+     "height": 500,
+     "sha256": "1686b2ef04edc4a2b29f12d3656bc9259a72c276b4175b2d3b2793e9f369c678",
+     "role": "初回限定盘书封，UPCH-7562，本地为 PNG，官网链接后缀为 .jpg",
+     "source": "https://www.universal-music.co.jp/yorushika/products/upch-7562/",
+     "seen": true
+    },
+    {
+     "path": "output/mg-20261130/流水线/封面壁纸调研-20261218/鹿303-官方封面图册/版本补证/11678-3.jpg",
+     "width": 1600,
+     "height": 1080,
+     "sha256": "c170b6e2494bdecdd4efede48f4207899cd8ef6eaa4fade4b192b78fb0a35679",
+     "role": "2025-08-27 初回限定盘修订版商品展示，UPCH-7751",
+     "source": "https://yorushika.com/news/detail/11678",
+     "seen": true
+    },
+    {
+     "path": "output/mg-20261130/流水线/封面壁纸调研-20261218/鹿303-官方封面图册/版本补证/11679-1.png",
+     "width": 1920,
+     "height": 1080,
+     "sha256": "7deb6a51b3877e1d4fdb1a99dc31c32feda69da79e16ae09a376f07723192275",
+     "role": "2025-08-27 双碟黑胶商品展示，UPJH-9098/9",
+     "source": "https://yorushika.com/news/detail/11679",
+     "seen": true
+    }
+   ],
+   "medium": "照片碎片、线图与印刷字叠印，主体边缘与纸片互相穿透。",
+   "palette": "中央银灰和冷青，左下有乳黄亮斑，黑边上白字和窄红边形成强对比。",
+   "composition": "上方大眼聚焦，双手与图解往下堆叠。字在画框两侧重复并被截断。",
+   "transfer": "把旧航图、玻璃碎光和自摄船坞分层，留一处分明的弧形轮廓，细图纸只在下半部交错。",
+   "avoid": "避开眼、手与两列截字的组合。勿复制图纸、标题字形或把书封误作通常盘。",
+   "seen": true,
+   "note": "S04、S06 与主图共用大量拼贴元素。A05.2 灰布书封、A05.3 改订版和 A05.4 黑胶展示需按版本选。",
+   "family": "叠印与拼贴",
+   "peers": [
+    "S06"
+   ],
+   "aliases": [
+    "撕纸",
+    "档案"
+   ]
+  },
+  {
+   "id": "A06",
+   "title": "創作",
+   "year": 2021,
+   "date": "2021-01-27",
+   "kind": "EP",
+   "detail": 18,
+   "source": "https://yorushika.com/discography/detail/18/",
+   "refs": [
+    {
+     "path": "output/mg-20261130/流水线/封面壁纸调研-20261218/鹿303-官方封面图册/图/18.jpg",
+     "width": 1582,
+     "height": 1368,
+     "sha256": "2a1ce185bec111e9186b6f7a3804aee81d6e1c2d7c1198aa7e2c2b24dc7aa4ae",
+     "role": "官网发行主图",
+     "source": "https://yorushika.com/discography/detail/18/",
+     "seen": true
+    },
+    {
+     "path": "output/mg-20261130/流水线/封面壁纸调研-20261218/鹿303-官方封面图册/版本补证/11679-2.png",
+     "width": 1920,
+     "height": 1080,
+     "sha256": "3e3da453d16de5e7e3252dc771ef4aee1bdb1425b3df54ebd4ad42304a72a4da",
+     "role": "2025-08-27 单碟黑胶商品展示，UPJH-9100",
+     "source": "https://yorushika.com/news/detail/11679",
+     "seen": true
+    }
+   ],
+   "medium": "白色纸面上的浅压纹，细字只靠边缘微影显形。",
+   "palette": "近白底配极浅灰，无鲜色重心。",
+   "composition": "中心两字竖排，上下弧形小字收住中轴，大部分面积留空。",
+   "transfer": "用无字白色陶片做主体，极浅的叶脉凹槽只靠斜光和微影可见，四周保持平整。",
+   "avoid": "不沿用两字、弧形外文和原版比例。不要把白封与晶体图混成一种设计。",
+   "seen": true,
+   "note": "官网 EP 主图是白封。2025 黑胶展示 A06.2 为浅色晶体与道路，另对照 S07。",
+   "family": "纸张与微影",
+   "peers": [],
+   "aliases": [
+    "创作"
+   ]
+  },
+  {
+   "id": "A07",
+   "title": "幻燈",
+   "year": 2023,
+   "date": "2023-04-05",
+   "kind": "音乐画集",
+   "detail": 30,
+   "source": "https://yorushika.com/discography/detail/30/",
+   "refs": [
+    {
+     "path": "output/mg-20261130/流水线/封面壁纸调研-20261218/鹿303-官方封面图册/图/30.jpg",
+     "width": 1500,
+     "height": 1500,
+     "sha256": "76904df30284b1951e5b1a92b5a3579da7591b5cb5533a1fd26e4efafde6b7ea",
+     "role": "官网发行主图",
+     "source": "https://yorushika.com/discography/detail/30/",
+     "seen": true
+    }
+   ],
+   "medium": "绘画表面留有竖向拖痕和短笔，灯罩用细线收边，光晕向背景渗开。",
+   "palette": "上部深靛与青绿，中下部大块奶黄，红发和暗粉花簇压在冷暖分界。",
+   "composition": "五盏吊灯横排成浅弧，左下侧身人物伸手，手指接住中间灯光，两侧花叶向内收拢。",
+   "transfer": "改画夜间修船厂，把一列窗灯错开高度，让地上一汪积水接住其中一束暖光，边角留粗笔暗面。",
+   "avoid": "不复排五灯、红发伸手者与两侧花丛。不要把这张总封面标成《第一夜》的单曲封面。",
+   "seen": true,
+   "note": "《第一夜》为第二章首曲，画集总序第 16 曲。MV 灯具、室内和车厢的不同画法见来源与复现说明。",
+   "related": {
+    "title": "第一夜",
+    "chapter": "第2章 踊る動物",
+    "track": 16,
+    "role": "画集收录曲，非独立发行封面。原帧与画集封面另列。",
+    "source": "https://yorushika.com/news/detail/11557",
+    "mv": "https://www.youtube.com/watch?v=-R8UiY_44Y0",
+    "frames": [
+     {
+      "seconds": 63.5,
+      "path": "output/五场Live与MV深挖-20261227/f1280/V27_63.5.jpg",
+      "sha256": "606b50594e3b005b33525566b081943ad0c3f4393dd83eda8cb7da9099b77b58",
+      "role": "本地 V27 视频静帧，仅作画法参照"
+     },
+     {
+      "seconds": 174.7,
+      "path": "output/五场Live与MV深挖-20261227/f1280/V27_174.7.jpg",
+      "sha256": "1b0967b11593cc5609d598ca2501dd7687781c06156e2682b7f673e2729bde34",
+      "role": "本地 V27 视频静帧，仅作画法参照"
+     },
+     {
+      "seconds": 206.5,
+      "path": "output/五场Live与MV深挖-20261227/f1280/V27_206.5.jpg",
+      "sha256": "0c69052e30b3df4f78ab81c03073161906b79825f92057d5346e84decbe9344d",
+      "role": "本地 V27 视频静帧，仅作画法参照"
+     }
+    ]
+   },
+   "family": "水色与室内",
+   "peers": [
+    "V27"
+   ],
+   "aliases": [
+    "幻灯",
+    "第一夜",
+    "音乐画集",
+    "日杂",
+    "加藤隆"
+   ]
+  },
+  {
+   "id": "A08",
+   "title": "二人称",
+   "year": 2026,
+   "date": "2026-03-04",
+   "kind": "数字专辑",
+   "detail": 70,
+   "source": "https://yorushika.com/discography/detail/70/",
+   "refs": [
+    {
+     "path": "output/mg-20261130/流水线/封面壁纸调研-20261218/鹿303-官方封面图册/图/70.jpg",
+     "width": 3000,
+     "height": 3000,
+     "sha256": "cc752f9e67477a04d2d391de9b0582ef85e20dac080275cdb551462eda92c540",
+     "role": "官网发行主图",
+     "source": "https://yorushika.com/discography/detail/70/",
+     "seen": true
+    }
+   ],
+   "medium": "实物俯拍，牛皮纸皱褶和棉线的细影可见，背景由亮到暗。",
+   "palette": "中间浅褐，灰白底，两个小深蓝扣是全图色差最大处。",
+   "composition": "方形纸封只有画宽约四成，靠中心悬在大片留白中。扣子沿竖轴排列，投影向右下。",
+   "transfer": "在浅色工作台正中放折好的帆布袋，用一枚偏心铜扣和短阴影表现实际厚度。",
+   "avoid": "不用蓝色双扣、八字绕线和原封比例。书简实物与数字版分列。",
+   "seen": true,
+   "note": "数字专辑与 S28 的主图构图几乎一致，文件哈希不同。A09 才是书简型小说的商品展示。",
+   "family": "纸张与微影",
+   "peers": [
+    "A09"
+   ],
+   "aliases": [
+    "包装",
+    "数字版"
+   ]
+  },
+  {
+   "id": "A09",
+   "title": "二人称",
+   "year": 2026,
+   "date": "2026-02-26",
+   "kind": "书简型小说",
+   "detail": 69,
+   "source": "https://yorushika.com/discography/detail/69/",
+   "refs": [
+    {
+     "path": "",
+     "role": "官网书简商品展示图，在线查看",
+     "source": "https://yorushika.com/discography/detail/69/",
+     "seen": true,
+     "local": false
+    }
+   ],
+   "medium": "书简实物俯拍，可见木纹、纸张厚薄、折痕和微弱叠影。",
+   "palette": "棕木桌与米白信封为底，邮格带细红，蓝扣落在左下牛皮纸袋上。",
+   "composition": "左上扇形铺开信封，右上平行叠放。前景打开的方格稿纸横跨两组，遮住部分纸袋。",
+   "transfer": "拍整理中的植物标本，左边依次旋开标签，右边齐放样本袋，前方用一张折起的叶脉图连接两边。",
+   "avoid": "不复刻文字、信件、蓝扣袋与排列。展开照不能替作数字版封面或包装正面。",
+   "seen": true,
+   "note": "官网标明书简型小说不含音源。仅在线实看，未留本地图。与 A08 一起查。",
+   "family": "纸张与微影",
+   "peers": [
+    "A08"
+   ],
+   "aliases": [
+    "信封",
+    "书信"
+   ]
+  },
+  {
+   "id": "S01",
+   "title": "心に穴が空いた",
+   "year": 2019,
+   "date": "2019-06-24",
+   "kind": "数字单曲",
+   "detail": 4,
+   "source": "https://yorushika.com/discography/detail/4/",
+   "refs": [
+    {
+     "path": "output/mg-20261130/流水线/封面壁纸调研-20261218/鹿303-官方封面图册/图/4.jpg",
+     "width": 500,
+     "height": 500,
+     "sha256": "4c43831a194962fdabe8d8e7d7bf1094d96f25d72fe21b6f51016bd94de7f396",
+     "role": "官网发行主图",
+     "source": "https://yorushika.com/discography/detail/4/",
+     "seen": true
+    }
+   ],
+   "medium": "厚涂黑色颜料般的起伏，表层有突出的刮痕和不齐的边缘。",
+   "palette": "浅灰底、近黑圆团，蓝色少量露在圆边与画幅右缘。",
+   "composition": "重色团偏中，右侧一条极细直线与团块内的蓝色互应。",
+   "transfer": "用焦褐色厚笔塑出一片扁舟轮廓，只让橘底从裂缝和地平线露出来。",
+   "avoid": "不照画黑圆和右侧直蓝边。材质以可见的起伏描述，实际颜料未知。",
+   "seen": true,
+   "family": "版画与黑白",
+   "peers": [
+    "V16"
+   ],
+   "aliases": [
+    "心里的缺口"
+   ]
+  },
+  {
+   "id": "S02",
+   "title": "夜行",
+   "year": 2020,
+   "date": "2020-03-04",
+   "kind": "数字单曲",
+   "detail": 1,
+   "source": "https://yorushika.com/discography/detail/1/",
+   "refs": [
+    {
+     "path": "output/mg-20261130/流水线/封面壁纸调研-20261218/鹿303-官方封面图册/图/1.jpg",
+     "width": 500,
+     "height": 500,
+     "sha256": "c608a9c6291db2787f2b4ff711ff98032e541feb474987ab350978eb03402b3c",
+     "role": "官网发行主图",
+     "source": "https://yorushika.com/discography/detail/1/",
+     "seen": true
+    }
+   ],
+   "medium": "纯黑平面图形与细笔字，背景几乎全白。",
+   "palette": "黑白两色，四周大面积高亮。",
+   "composition": "几何标志居中，底下是一行细字，没有具象场景可拆。",
+   "transfer": "只借主体与留白的比例，用一把自摄折椅的投影代替图形，保持背景干净。",
+   "avoid": "不使用或改写乐队标志及署名字形。去掉二者后图中无独立场景。",
+   "seen": true,
+   "note": "这是官网详情页的主图，无法据此断定其他渠道也只用同一图。",
+   "family": "版画与黑白",
+   "peers": [
+    "V11"
+   ],
+   "aliases": [
+    "夜行"
+   ]
+  },
+  {
+   "id": "S03",
+   "title": "花に亡霊",
+   "year": 2020,
+   "date": "2020-04-22",
+   "kind": "数字单曲",
+   "detail": 3,
+   "source": "https://yorushika.com/discography/detail/3/",
+   "refs": [
+    {
+     "path": "output/mg-20261130/流水线/封面壁纸调研-20261218/鹿303-官方封面图册/图/3.jpg",
+     "width": 500,
+     "height": 500,
+     "sha256": "a3972d3bac430ce43aab69df9578ac252ea72a7f4889a23ebb9417567842defb",
+     "role": "官网发行主图",
+     "source": "https://yorushika.com/discography/detail/3/",
+     "seen": true
+    }
+   ],
+   "medium": "云层照片质感的背景叠白色平面图形和手写字。",
+   "palette": "蓝天从青向靛蓝加深，左下亮白云顶过渡到冷灰。",
+   "composition": "云团从左下斜推到上方，右侧剩一块净蓝，白色标志跨在明暗交界。",
+   "transfer": "用浅色蒸汽从街角推入海蓝色墙面，让空出的暗区托住一只小风向标。",
+   "avoid": "去掉标志和手写字，不沿用原云形或把影像质感写成已证实的拍摄工艺。",
+   "seen": true,
+   "family": "薄雾与逆光",
+   "peers": []
+  },
+  {
+   "id": "S04",
+   "title": "春ひさぎ",
+   "year": 2020,
+   "date": "2020-06-03",
+   "kind": "数字单曲",
+   "detail": 12,
+   "source": "https://yorushika.com/discography/detail/12/",
+   "refs": [
+    {
+     "path": "output/mg-20261130/流水线/封面壁纸调研-20261218/鹿303-官方封面图册/图/12.jpg",
+     "width": 3000,
+     "height": 3000,
+     "sha256": "a52b8b00be57df9671cff31d35892281120d9b6810c74a36233dbcbda76364eb",
+     "role": "官网发行主图",
+     "source": "https://yorushika.com/discography/detail/12/",
+     "seen": true
+    }
+   ],
+   "medium": "图像拼贴，半透明人像片、图表、细线和边框互相覆盖。",
+   "palette": "深色外框内，上青蓝、下黄褐，彩色窄带从侧缘透出。",
+   "composition": "眼睛在上，手在中，零碎线图压向底部。叠图保留纵向矩形底板。",
+   "transfer": "把过站列车、旧车票色块和窗框投影分三层，只在交界处露出线路。",
+   "avoid": "不拼回原眼与手，不加仿版大字。",
+   "seen": true,
+   "note": "与 S06 和 A05 图像同源感强，这版没有两侧的大标题。",
+   "family": "叠印与拼贴",
+   "peers": []
+  },
+  {
+   "id": "S05",
+   "title": "思想犯",
+   "year": 2020,
+   "date": "2020-06-24",
+   "kind": "数字单曲",
+   "detail": 13,
+   "source": "https://yorushika.com/discography/detail/13/",
+   "refs": [
+    {
+     "path": "output/mg-20261130/流水线/封面壁纸调研-20261218/鹿303-官方封面图册/图/13.png",
+     "width": 437,
+     "height": 438,
+     "sha256": "d5d34dc5bfe9cbb274a9788747dc8500ead1e75bbe84cb30e1f8fd32d974e393",
+     "role": "官网发行主图",
+     "source": "https://yorushika.com/discography/detail/13/",
+     "seen": true
+    }
+   ],
+   "medium": "摄影和切片拼接，手指与眼部局部穿插颗粒和破碎色斑。",
+   "palette": "暗褐上半和浅白下半相接，钴蓝斜块对着下方的青绿团块。",
+   "composition": "手从中线指向右上散点，斜向碎片把上下两个水平区连起来。",
+   "transfer": "分开海岸和桌面两张自摄图，用一条织带跨过接缝，在一端散开几根纤维。",
+   "avoid": "不用眼睛局部、指尖碎裂和绿石堆的既有关系。",
+   "seen": true,
+   "family": "叠印与拼贴",
+   "peers": [
+    "V17"
+   ],
+   "aliases": [
+    "思想犯"
+   ]
+  },
+  {
+   "id": "S06",
+   "title": "盗作",
+   "year": 2020,
+   "date": "2020-07-22",
+   "kind": "数字单曲",
+   "detail": 14,
+   "source": "https://yorushika.com/discography/detail/14/",
+   "refs": [
+    {
+     "path": "output/mg-20261130/流水线/封面壁纸调研-20261218/鹿303-官方封面图册/图/14.png",
+     "width": 1074,
+     "height": 1074,
+     "sha256": "ebfcd4e075a9c82487c5b0019fcfb2c9d21269d6b7f841f612ff60ec21c4e9c0",
+     "role": "官网发行主图",
+     "source": "https://yorushika.com/discography/detail/14/",
+     "seen": true
+    }
+   ],
+   "medium": "人像、地图和刻度叠成高密度拼贴，粗白字另占边缘。",
+   "palette": "中央灰青、暖白互叠，两边黑底白字，侧边一条橙红。",
+   "composition": "眼和手在一条竖轴上，重复题字把画面挤进中间。",
+   "transfer": "用罐头厂的传送带和编号纸片做纵深，在两边重复裁掉一部分的色带。",
+   "avoid": "不以细微裁边变化冒充新画法，不照搬双侧大字或人像碎片。",
+   "seen": true,
+   "note": "官网 14 是数字单曲，15 是 A05 全长专辑，画面极近但尺寸有别。",
+   "family": "叠印与拼贴",
+   "peers": [
+    "A05"
+   ]
+  },
+  {
+   "id": "S07",
+   "title": "風を食む",
+   "year": 2020,
+   "date": "2020-10-07",
+   "kind": "数字单曲",
+   "detail": 16,
+   "source": "https://yorushika.com/discography/detail/16/",
+   "refs": [
+    {
+     "path": "output/mg-20261130/流水线/封面壁纸调研-20261218/鹿303-官方封面图册/图/16.png",
+     "width": 1747,
+     "height": 1745,
+     "sha256": "35de95791ef96a0443ec8b493648d2de55298bc6f7d1dba6417a03ae13478f08",
+     "role": "官网发行主图",
+     "source": "https://yorushika.com/discography/detail/16/",
+     "seen": true
+    }
+   ],
+   "medium": "拼接式景观，半透明多面体的折线与地景的细纹反差很小。",
+   "palette": "高亮银白中有淡青和薰衣草紫，下沿灰绿色较重。",
+   "composition": "低处道路从中央通往一处拱口，晶体悬在正上方，边界几乎融入白天。",
+   "transfer": "把场景改成雪地的温室，先用两条低矮田埂指向入口，再让薄雾遮掉半个屋顶。",
+   "avoid": "不复制悬晶与弧形入口。别把共用视觉的黑胶版记成 EP 白封。",
+   "seen": true,
+   "note": "同 A06.2 可见的道路与晶体相近。",
+   "family": "几何与视角",
+   "peers": []
+  },
+  {
+   "id": "S08",
+   "title": "春泥棒",
+   "year": 2021,
+   "date": "2021-01-09",
+   "kind": "数字单曲",
+   "detail": 17,
+   "source": "https://yorushika.com/discography/detail/17/",
+   "refs": [
+    {
+     "path": "output/mg-20261130/流水线/封面壁纸调研-20261218/鹿303-官方封面图册/图/17.jpg",
+     "width": 2480,
+     "height": 2480,
+     "sha256": "639146320550715df5c0b0c4386be1a6e4ef0d327501ca335c46dfd342e74b84",
+     "role": "官网发行主图",
+     "source": "https://yorushika.com/discography/detail/17/",
+     "seen": true
+    }
+   ],
+   "medium": "透亮折面叠在柔软天光上，近地的阶梯有颗粒和横纹。",
+   "palette": "浅粉、冷蓝、薄绿分层，近地平线留一条杏黄。",
+   "composition": "通往三角白门的宽阶在下方收窄，天空中一块棱面体占去大半画幅。",
+   "transfer": "让水渠和堤岸伸向远处小屋，空中只有半透明的风筝膜折住傍晚的光。",
+   "avoid": "不沿用中央晶体、白门和长阶。与 S07 区分天际暖色和地面几何。",
+   "seen": true,
+   "family": "几何与视角",
+   "peers": [
+    "V21"
+   ],
+   "aliases": [
+    "春泥棒"
+   ]
+  },
+  {
+   "id": "S09",
+   "title": "又三郎",
+   "year": 2021,
+   "date": "2021-06-07",
+   "kind": "数字单曲",
+   "detail": 20,
+   "source": "https://yorushika.com/discography/detail/20/",
+   "refs": [
+    {
+     "path": "output/mg-20261130/流水线/封面壁纸调研-20261218/鹿303-官方封面图册/图/20.jpg",
+     "width": 1969,
+     "height": 1969,
+     "sha256": "db1eb6257ef6bac6b031e868e29192ff480861ed0d8faab57e9392d3a570bb5f",
+     "role": "官网发行主图",
+     "source": "https://yorushika.com/discography/detail/20/",
+     "seen": true
+    }
+   ],
+   "medium": "笔触宽的天空与较硬的电线叠在一起，人物衣褶顺风拉长。",
+   "palette": "灰白云与高蓝间隙交错，黑杆和棕灰人物压在亮天前。",
+   "composition": "电杆从底部伸向正中，两侧线缆像扇骨展开。蹲姿人物和回旋云势共用一个转折点。",
+   "transfer": "改用港口起重机作支点，让风吹起吊网，斜向的云与网线朝相反方向弯。",
+   "avoid": "避开电杆顶蹲姿、飘带和相同城市天际线。",
+   "seen": true,
+   "family": "景深与动势",
+   "peers": [
+    "V07"
+   ],
+   "aliases": [
+    "又三郎"
+   ]
+  },
+  {
+   "id": "S10",
+   "title": "老人と海",
+   "year": 2021,
+   "date": "2021-08-18",
+   "kind": "数字单曲",
+   "detail": 21,
+   "source": "https://yorushika.com/discography/detail/21/",
+   "refs": [
+    {
+     "path": "output/mg-20261130/流水线/封面壁纸调研-20261218/鹿303-官方封面图册/图/21.jpg",
+     "width": 1476,
+     "height": 1476,
+     "sha256": "86215489c6b3c8200ca9804df65b7c2eed3f9e4106dd3f462fba3a24e26039c0",
+     "role": "官网发行主图",
+     "source": "https://yorushika.com/discography/detail/21/",
+     "seen": true
+    }
+   ],
+   "medium": "绘画感明显的岸边植被与水浪，枝叶顺着弯曲笔触成团。",
+   "palette": "上半深浅绿、浅黄，右下高蓝与白浪，水面点三处桃红。",
+   "composition": "小舟横放在浪和树林之间，人物躺平，船下的弧骨和水中红点引向近景。",
+   "transfer": "画一座涨潮的木栈桥，横向长椅与斜入的浪错开，近岸只点几片暖色落叶。",
+   "avoid": "不组合原草帽卧姿、小船和花朵，别把船下骨状细节当成写实结构。",
+   "seen": true,
+   "family": "景深与动势",
+   "peers": []
+  },
+  {
+   "id": "S11",
+   "title": "月に吠える",
+   "year": 2021,
+   "date": "2021-10-06",
+   "kind": "数字单曲",
+   "detail": 22,
+   "source": "https://yorushika.com/discography/detail/22/",
+   "refs": [
+    {
+     "path": "output/mg-20261130/流水线/封面壁纸调研-20261218/鹿303-官方封面图册/图/22.jpg",
+     "width": 1920,
+     "height": 1920,
+     "sha256": "ce6adbd58c3683fa5cc0e3c5eb78d251c75c75262edb2d9dfddd5e2f759a6dd4",
+     "role": "官网发行主图",
+     "source": "https://yorushika.com/discography/detail/22/",
+     "seen": true
+    }
+   ],
+   "medium": "有水洗层次的建筑绘画，人物和地影边缘更干净。",
+   "palette": "蓝紫高墙遮住两侧，窄缝中是一轮黄月，颈边少量红色。",
+   "composition": "左右立面向远处合拢，人物脚尖离地。长影从底边伸入画幅，与人的外形不完全一致。",
+   "transfer": "画仓库之间的晨光，让跑过的小孩和墙上被拉长的纸鸢影子形成两个方向。",
+   "avoid": "不复制红围巾、舞姿、满月与兽形影子的组合。",
+   "seen": true,
+   "family": "水色与室内",
+   "peers": [
+    "V09"
+   ],
+   "aliases": [
+    "吠月"
+   ]
+  },
+  {
+   "id": "S12",
+   "title": "ブレーメン",
+   "year": 2022,
+   "date": "2022-07-04",
+   "kind": "数字单曲",
+   "detail": 23,
+   "source": "https://yorushika.com/discography/detail/23/",
+   "refs": [
+    {
+     "path": "output/mg-20261130/流水线/封面壁纸调研-20261218/鹿303-官方封面图册/图/23.jpg",
+     "width": 440,
+     "height": 440,
+     "sha256": "21efd0356d16fc97dcb5b3552b69b581753702f47b17d9901beb830855132673",
+     "role": "官网发行主图",
+     "source": "https://yorushika.com/discography/detail/23/",
+     "seen": true
+    }
+   ],
+   "medium": "有海报感的绘画，人物轮廓和建筑竖线交织，衣服边缘留轻笔。",
+   "palette": "金黄天空占底，西装和楼窗是深靛蓝，红花、鸡冠和领饰作小块对照。",
+   "composition": "不同高度的动物乐手围绕尖顶楼群成三角，鼓在低处，花举到上缘。",
+   "transfer": "用形状各异的陶壶拼成一排屋顶，让把手、壶嘴接着街灯的竖线向上穿插。",
+   "avoid": "不照搬动物乐队、乐器分配和高楼剪影。",
+   "seen": true,
+   "family": "几何与视角",
+   "peers": [
+    "V01"
+   ],
+   "aliases": [
+    "不莱梅"
+   ]
+  },
+  {
+   "id": "S13",
+   "title": "左右盲",
+   "year": 2022,
+   "date": "2022-07-25",
+   "kind": "数字单曲",
+   "detail": 25,
+   "source": "https://yorushika.com/discography/detail/25/",
+   "refs": [
+    {
+     "path": "output/mg-20261130/流水线/封面壁纸调研-20261218/鹿303-官方封面图册/图/25.jpg",
+     "width": 1000,
+     "height": 1000,
+     "sha256": "09b3a885f3dc8e36c516744a389b3da271b3c6bf32dd2924e098eff764a86e04",
+     "role": "官网发行主图",
+     "source": "https://yorushika.com/discography/detail/25/",
+     "seen": true
+    }
+   ],
+   "medium": "室内透视以浅色晕染，局部线条界定门框、椅背和桌沿。",
+   "palette": "灰紫、米白中以蓝绿头发和桌面上方的小鸟连色，右侧日光偏暖。",
+   "composition": "空盘和杯在近处，人物背对画面坐在右边。两层敞门把视线引向左后方。",
+   "transfer": "换成修表铺，前景空表盒接住斜光，工作台旁只露半个坐姿，后门开向更亮的院子。",
+   "avoid": "不复刻蓝发人物与蓝鸟衔接桌面的配对。室内相似不足以判定与其他 MV 同地点。",
+   "seen": true,
+   "family": "水色与室内",
+   "peers": [
+    "V13"
+   ],
+   "aliases": [
+    "左右盲"
+   ]
+  },
+  {
+   "id": "S14",
+   "title": "チノカテ",
+   "year": 2022,
+   "date": "2022-08-29",
+   "kind": "数字单曲",
+   "detail": 26,
+   "source": "https://yorushika.com/discography/detail/26/",
+   "refs": [
+    {
+     "path": "output/mg-20261130/流水线/封面壁纸调研-20261218/鹿303-官方封面图册/图/26.jpg",
+     "width": 1000,
+     "height": 1000,
+     "sha256": "824e7347ee35dffe4426b1a30920f2c55aacd702f4befd501969c61b0fede3df",
+     "role": "官网发行主图",
+     "source": "https://yorushika.com/discography/detail/26/",
+     "seen": true
+    }
+   ],
+   "medium": "草叶由细碎定向短笔铺开，发丝和衣料纹样比远处草地更细。",
+   "palette": "大面积麦黄和赭色，头发落入深棕，衣料点冷灰和淡粉。",
+   "composition": "俯视下人物从上右沿折线向下伸展，长发散开接入草束，左边留一大块草色。",
+   "transfer": "把俯拍对象换成晾在沙滩上的长围巾，靠末端流苏与风吹沙纹渐渐衔接。",
+   "avoid": "不沿用倒置侧卧、花衣和散发入草的构图。",
+   "seen": true,
+   "family": "景深与动势",
+   "peers": [
+    "V03"
+   ],
+   "aliases": [
+    "人间食粮"
+   ]
+  },
+  {
+   "id": "S15",
+   "title": "テレパス",
+   "year": 2023,
+   "date": "2023-01-12",
+   "kind": "数字单曲",
+   "detail": 27,
+   "source": "https://yorushika.com/discography/detail/27/",
+   "refs": [
+    {
+     "path": "output/mg-20261130/流水线/封面壁纸调研-20261218/鹿303-官方封面图册/图/27.jpg",
+     "width": 4823,
+     "height": 4823,
+     "sha256": "f01cfef4718ac38b5ec050ac80f7844d5b04963ea5a95dcaa80108bd0fcc2096",
+     "role": "官网发行主图",
+     "source": "https://yorushika.com/discography/detail/27/",
+     "seen": true
+    }
+   ],
+   "medium": "杂志剪片、几何色纸、网点、照片和插图叠贴，切边清楚。",
+   "palette": "藏蓝基底上叠明黄、青绿和品红，中间一块蓝白比较安静。",
+   "composition": "中心有拱形开口和细长的人形拼层。蝴蝶、手、椅子等从外缘向内伸，留少量背景间隔。",
+   "transfer": "以一只旧行李箱为窗口，内放自摄远景，外围用车票背纹、线团和钥匙轮廓向内收。",
+   "avoid": "不复用标志性物件清单、原照片碎片和拱内人形。",
+   "seen": true,
+   "family": "叠印与拼贴",
+   "peers": [
+    "V15"
+   ],
+   "aliases": [
+    "心电感应"
+   ]
+  },
+  {
+   "id": "S16",
+   "title": "アルジャーノン",
+   "year": 2023,
+   "date": "2023-02-06",
+   "kind": "数字单曲",
+   "detail": 28,
+   "source": "https://yorushika.com/discography/detail/28/",
+   "refs": [
+    {
+     "path": "output/mg-20261130/流水线/封面壁纸调研-20261218/鹿303-官方封面图册/图/28.jpg",
+     "width": 1500,
+     "height": 1500,
+     "sha256": "08c5607ccfe94c5901882783d51a495993a038c40605f0aac7083ee84fdabb91",
+     "role": "官网发行主图",
+     "source": "https://yorushika.com/discography/detail/28/",
+     "seen": true
+    }
+   ],
+   "medium": "暗底半身绘画，面颊和衣领柔软，花叶、羽毛用细笔提亮。",
+   "palette": "炭灰背景与棕灰外套压暗，淡粉皮肤和帽檐一排红、蓝白花形成亮带。",
+   "composition": "左向侧脸下沉，横帽檐划开上方植物和下方人像，左侧留出视线距离。",
+   "transfer": "让船匠侧身低头，头顶用一排挂起的小帆布样本压住暗棚，侧光集中在耳朵和布边。",
+   "avoid": "避开原人物、花帽、领结和毛领组合。不能从笔触倒推绘制工具。",
+   "seen": true,
+   "family": "局部与质感",
+   "peers": [
+    "V34"
+   ],
+   "aliases": [
+    "阿尔吉侬"
+   ]
+  },
+  {
+   "id": "S17",
+   "title": "451",
+   "year": 2023,
+   "date": "2023-03-08",
+   "kind": "数字单曲",
+   "detail": 29,
+   "source": "https://yorushika.com/discography/detail/29/",
+   "refs": [
+    {
+     "path": "output/mg-20261130/流水线/封面壁纸调研-20261218/鹿303-官方封面图册/图/29.jpg",
+     "width": 1500,
+     "height": 1500,
+     "sha256": "c3157f5fcf1f94f947dd8e1b64e24bd0744dfd649a8a563f0f5cb9d95b001330",
+     "role": "官网发行主图",
+     "source": "https://yorushika.com/discography/detail/29/",
+     "seen": true
+    }
+   ],
+   "medium": "多个人形用宽色块和重复轮廓搭起，背景粗笔像烟雾。",
+   "palette": "橙红满底，绿色西装成群，暗红领带与中央的暖白书页呼应。",
+   "composition": "五个人影围着桌面形成内收的弧，前景手势、目光和白烟都把注意力带回书页。",
+   "transfer": "让几名修理工围着发亮的机芯，各自给出不同弯腰角度，以冷工作服衬暖灯。",
+   "avoid": "不复刻五个相似人物围书、面罩和火焰环境。",
+   "seen": true,
+   "family": "厚涂与色面",
+   "peers": []
+  },
+  {
+   "id": "S18",
+   "title": "斜陽",
+   "year": 2023,
+   "date": "2023-05-08",
+   "kind": "数字单曲",
+   "detail": 31,
+   "source": "https://yorushika.com/discography/detail/31/",
+   "refs": [
+    {
+     "path": "output/mg-20261130/流水线/封面壁纸调研-20261218/鹿303-官方封面图册/图/31.jpg",
+     "width": 3000,
+     "height": 3000,
+     "sha256": "c75a5436a36d4ba2eef5c1f2dfa2912368733527171c09f27a301d62d1efabc4",
+     "role": "官网发行主图",
+     "source": "https://yorushika.com/discography/detail/31/",
+     "seen": true
+    }
+   ],
+   "medium": "深色室内以细颗粒铺底，矩形光斑的边比墙面和影子更利落。",
+   "palette": "炭褐和灰绿占主体，右侧小窗与斜射光仅用暗金，桌上几笔白。",
+   "composition": "左墙亮斜块被窗格切开，桌椅和灯挤在下角。右窗留作另一小块光源。",
+   "transfer": "选空洗衣房，让傍晚的百叶窗投影切过白瓷盆，把唯一高亮留给盆沿。",
+   "avoid": "不复画吊灯、桌边身影和鸟形散片。避免把暗部全部提亮。",
+   "seen": true,
+   "family": "暗部与点光",
+   "peers": [
+    "V20"
+   ],
+   "aliases": [
+    "斜阳"
+   ]
+  },
+  {
+   "id": "S19",
+   "title": "月光浴",
+   "year": 2023,
+   "date": "2023-10-13",
+   "kind": "数字单曲",
+   "detail": 36,
+   "source": "https://yorushika.com/discography/detail/36/",
+   "refs": [
+    {
+     "path": "output/mg-20261130/流水线/封面壁纸调研-20261218/鹿303-官方封面图册/图/36.jpg",
+     "width": 3000,
+     "height": 3000,
+     "sha256": "8acc36e21958fe10ffdf5d8566b536bd2ee3fa78f28aff2d2b9b869ad92b0796",
+     "role": "官网发行主图",
+     "source": "https://yorushika.com/discography/detail/36/",
+     "seen": true
+    }
+   ],
+   "medium": "点状亮斑铺满暗面，远近颗粒尺度不同，室内框线与海天相接。",
+   "palette": "靛蓝和冷灰包住低饱和奶黄月面，银白碎点沿地面聚集。",
+   "composition": "背影面向中央月光，右下空椅留在框内，远海亮带和近地颗粒在人物身边相遇。",
+   "transfer": "改成天文台内景，把圆月换成半开穹顶的光缝，用尘埃从细到粗交代距离。",
+   "avoid": "不复用巨月、裙装背影、海面与空椅四件套。",
+   "seen": true,
+   "family": "暗部与点光",
+   "peers": [
+    "V22"
+   ],
+   "aliases": [
+    "月光浴"
+   ]
+  },
+  {
+   "id": "S20",
+   "title": "晴る",
+   "year": 2024,
+   "date": "2024-01-05",
+   "kind": "数字单曲",
+   "detail": 37,
+   "source": "https://yorushika.com/discography/detail/37/",
+   "refs": [
+    {
+     "path": "output/mg-20261130/流水线/封面壁纸调研-20261218/鹿303-官方封面图册/图/37.jpg",
+     "width": 3000,
+     "height": 3000,
+     "sha256": "cc9fb4b6ac90fb43f7c2ccd6cdfddb9963cc56d4fc59b1135246ff360f50d4d4",
+     "role": "官网发行主图",
+     "source": "https://yorushika.com/discography/detail/37/",
+     "seen": true
+    }
+   ],
+   "medium": "磨砂似的软颗粒插画，叶丛靠细碎深点收边，人物用成块颜色概括。",
+   "palette": "雾蓝绿和灰白几乎同明度，一块砖红裙摆集中视线。",
+   "composition": "小人立在浅水倒影上，细茎接着右上大白花，气泡和枝叶把视线带回中心。",
+   "transfer": "把场景设在浅雾的盐田，用褐红风筒和水中倒影作唯一暖色，边角只留几簇细草。",
+   "avoid": "不套用红裙、超大白花和气泡的比例与位置。",
+   "seen": true,
+   "family": "景深与动势",
+   "peers": [
+    "V19"
+   ],
+   "aliases": [
+    "放晴"
+   ]
+  },
+  {
+   "id": "S21",
+   "title": "ルバート",
+   "year": 2024,
+   "date": "2024-05-29",
+   "kind": "数字单曲",
+   "detail": 51,
+   "source": "https://yorushika.com/discography/detail/51/",
+   "refs": [
+    {
+     "path": "output/mg-20261130/流水线/封面壁纸调研-20261218/鹿303-官方封面图册/图/51.jpg",
+     "width": 3000,
+     "height": 3000,
+     "sha256": "5d0cf14b2250775b761392f91cdf0c157d9dcc87595260fa77af0f48e1f81bec",
+     "role": "官网发行主图",
+     "source": "https://yorushika.com/discography/detail/51/",
+     "seen": true
+    },
+    {
+     "path": "output/mg-20261130/流水线/封面壁纸调研-20261218/鹿303-官方封面图册/版本补证/11600-1.png",
+     "width": 5760,
+     "height": 3240,
+     "sha256": "6f5064854cf9b7a6d07cc9310bf22db5a7347ca5792aa7ea5750137a07ad571e",
+     "role": "2024-06-26 黑胶单曲套装商品展示，UPKH-1003",
+     "source": "https://yorushika.com/news/detail/11600",
+     "seen": true
+    }
+   ],
+   "medium": "有粉彩感的软边宽笔与深色剪影相接，挥动方向由成束色带表现。",
+   "palette": "明黄色衬底，深蓝黑躯干承托珊瑚红、浅紫和金黄。",
+   "composition": "手臂伸向两侧，头发从面部绕出一束弧线，花簇停在肩背附近。",
+   "transfer": "画风中晾开的长布，让几条布纹一道转弯，低处用深色衣架和一只夹子定住方向。",
+   "avoid": "不复制人物姿势、彩色长发和肩头花簇。",
+   "seen": true,
+   "note": "S21.2 是与《ブレーメン》同盘的商品展示。",
+   "family": "景深与动势",
+   "peers": []
+  },
+  {
+   "id": "S22",
+   "title": "忘れてください",
+   "year": 2024,
+   "date": "2024-07-13",
+   "kind": "数字单曲",
+   "detail": 53,
+   "source": "https://yorushika.com/discography/detail/53/",
+   "refs": [
+    {
+     "path": "output/mg-20261130/流水线/封面壁纸调研-20261218/鹿303-官方封面图册/图/53.jpg",
+     "width": 4000,
+     "height": 4000,
+     "sha256": "44a7297143b1edcca3a4103c211b429fb9eeabf7e0b0da5b2a3279cfe6c35637",
+     "role": "官网发行主图",
+     "source": "https://yorushika.com/discography/detail/53/",
+     "seen": true
+    }
+   ],
+   "medium": "前景手部有柔和渐层，背后的日用品用硬边色块近似剪贴。",
+   "palette": "深松绿、墨青与灰绿叠底，桃粉和暖白在中轴集中成光。",
+   "composition": "两只手从左右下角向中央合拢，密集的钟、乐器和桌椅等物件斜向堆满背景。",
+   "transfer": "从旧工具堆上方俯看，让两块浅木板拼成一条船脊，背景物件方向互错、色差收窄。",
+   "avoid": "不要沿用合掌、钟面位置或相同物品排列。",
+   "seen": true,
+   "family": "叠印与拼贴",
+   "peers": [
+    "V32"
+   ],
+   "aliases": [
+    "还请忘却"
+   ]
+  },
+  {
+   "id": "S23",
+   "title": "アポリア",
+   "year": 2024,
+   "date": "2024-10-07",
+   "kind": "数字单曲",
+   "detail": 55,
+   "source": "https://yorushika.com/discography/detail/55/",
+   "refs": [
+    {
+     "path": "output/mg-20261130/流水线/封面壁纸调研-20261218/鹿303-官方封面图册/图/55.jpg",
+     "width": 1000,
+     "height": 1000,
+     "sha256": "567e14b06a8810608f52b3d2409a16dd61d4ae95c7e40b858000b4d420824bd9",
+     "role": "官网发行主图",
+     "source": "https://yorushika.com/discography/detail/55/",
+     "seen": true
+    }
+   ],
+   "medium": "绘画式极广角透视，建筑细格沿圆形边缘连续缩放。",
+   "palette": "冷蓝天空面积最大，金色小圆盘与下方红翼在暗楼墙中显眼。",
+   "composition": "仰角下建筑围出近圆天井，下沿人物张开双翼，上方圆盘锁住中轴。",
+   "transfer": "改用水井向上看的视角，让石砖环住偏心树冠，一只偏斜水桶从侧上方垂下。",
+   "avoid": "不用翼装背影、圆庭楼墙和正中黄圆盘组合。",
+   "seen": true,
+   "family": "几何与视角",
+   "peers": [
+    "V10"
+   ],
+   "aliases": [
+    "困惑"
+   ]
+  },
+  {
+   "id": "S24",
+   "title": "太陽",
+   "year": 2024,
+   "date": "2024-11-22",
+   "kind": "数字单曲",
+   "detail": 58,
+   "source": "https://yorushika.com/discography/detail/58/",
+   "refs": [
+    {
+     "path": "output/mg-20261130/流水线/封面壁纸调研-20261218/鹿303-官方封面图册/图/58.jpg",
+     "width": 480,
+     "height": 480,
+     "sha256": "db367013ace208ddc21fca3ec2240535f877a717d567a2d5843ebeeccaf34d3d",
+     "role": "官网发行主图",
+     "source": "https://yorushika.com/discography/detail/58/",
+     "seen": true
+    }
+   ],
+   "medium": "展墙摄影，小幅图像按松散网格贴合，墙脚和地面交界清晰。",
+   "palette": "白墙、灰地占大部，褐黄、蓝色和红色散在狭长图片区。",
+   "composition": "图群中部高，两侧逐渐收短，一张较大的蓝天风景成为视觉中心。",
+   "transfer": "把自己的植物拓印按山脊走势排成一组，镜头退到能看到墙面与地板交界。",
+   "avoid": "不复制原墙上图片或照排每张位置，勿把小图里的内容当作已辨认的事实。",
+   "seen": true,
+   "family": "叠印与拼贴",
+   "peers": [
+    "V12"
+   ],
+   "aliases": [
+    "太阳"
+   ]
+  },
+  {
+   "id": "S25",
+   "title": "へび",
+   "year": 2025,
+   "date": "2025-01-17",
+   "kind": "数字单曲",
+   "detail": 60,
+   "source": "https://yorushika.com/discography/detail/60/",
+   "refs": [
+    {
+     "path": "output/mg-20261130/流水线/封面壁纸调研-20261218/鹿303-官方封面图册/图/60.jpg",
+     "width": 3000,
+     "height": 3000,
+     "sha256": "b91b0d41c6ba2e323b117a7d03fc9dfba149b9501d30ffc03e191c258c9b7608",
+     "role": "官网发行主图",
+     "source": "https://yorushika.com/discography/detail/60/",
+     "seen": true
+    }
+   ],
+   "medium": "高反差仰拍感，细枝边缘锐利，背景近乎平涂。",
+   "palette": "强烈青蓝色天空配朱红枝叶，一道焦黑竖形突出。",
+   "composition": "枝叶只密集在底边，中央一根弯曲暗枝伸进大块蓝色留白。",
+   "transfer": "从沙地仰拍一根折弯的锈管，原野植物压在下缘，大片天空里只留一条不直的轮廓。",
+   "avoid": "不把弯枝直指为蛇，不沿用红枝形状与蓝天占比。",
+   "seen": true,
+   "family": "暗部与点光",
+   "peers": [
+    "V30"
+   ],
+   "aliases": [
+    "蛇"
+   ]
+  },
+  {
+   "id": "S26",
+   "title": "火星人",
+   "year": 2025,
+   "date": "2025-05-09",
+   "kind": "数字单曲",
+   "detail": 64,
+   "source": "https://yorushika.com/discography/detail/64/",
+   "refs": [
+    {
+     "path": "output/mg-20261130/流水线/封面壁纸调研-20261218/鹿303-官方封面图册/图/64.jpg",
+     "width": 8504,
+     "height": 8504,
+     "sha256": "0c11a6a12a8c432edbe69bf9f98478cea5186251cd3849c4a42963eaf5adc250",
+     "role": "官网发行主图",
+     "source": "https://yorushika.com/discography/detail/64/",
+     "seen": true
+    }
+   ],
+   "medium": "灰黑洗染、铅笔般的断线和少量干擦红痕叠在一起。",
+   "palette": "骨白、烟灰和紫黑为主，少数锈红点落在边缘与面中。",
+   "composition": "近正面的大轮廓塞满画幅，顶部直接出画。两道细眼形在中段，下缘分成数块向下垂的形状。",
+   "transfer": "把画面换成近距离的废旧陶面具，先定不规则外轮廓，再用纸白和两三处红氧化斑表现风化。",
+   "avoid": "不照描眼形或下缘分叉，勿依据单图推定物种和故事身份。",
+   "seen": true,
+   "family": "版画与黑白",
+   "peers": [
+    "V25"
+   ],
+   "aliases": [
+    "火星人"
+   ]
+  },
+  {
+   "id": "S27",
+   "title": "修羅",
+   "year": 2025,
+   "date": "2025-08-08",
+   "kind": "数字单曲",
+   "detail": 66,
+   "source": "https://yorushika.com/discography/detail/66/",
+   "refs": [
+    {
+     "path": "output/mg-20261130/流水线/封面壁纸调研-20261218/鹿303-官方封面图册/图/66.jpg",
+     "width": 3000,
+     "height": 3000,
+     "sha256": "8a871d167f6dd6822bd6af0bed9aacdbe3a9cde59a4d49c5c2c60f62b88822ce",
+     "role": "官网发行主图",
+     "source": "https://yorushika.com/discography/detail/66/",
+     "seen": true
+    }
+   ],
+   "medium": "带布面颗粒的肖像绘画，立体明暗外接平整的黑金斑块。",
+   "palette": "象牙白留底，土黄和哑金集中头部，煤黑从肩部延到画外。",
+   "composition": "低头的人物朝正前，面部形成窄三角，几块不规则图形从边缘向发顶聚合。",
+   "transfer": "让一顶旧铜盔从暗部转到浅背景，边缘氧化斑在背后放大成几块平面形。",
+   "avoid": "不用低头人像与黑金斑纹连接的原轮廓，面部细节不临摹。",
+   "seen": true,
+   "family": "厚涂与色面",
+   "peers": []
+  },
+  {
+   "id": "S28",
+   "title": "プレイシック",
+   "year": 2025,
+   "date": "2025-12-22",
+   "kind": "数字单曲",
+   "detail": 67,
+   "source": "https://yorushika.com/discography/detail/67/",
+   "refs": [
+    {
+     "path": "output/mg-20261130/流水线/封面壁纸调研-20261218/鹿303-官方封面图册/图/67.jpg",
+     "width": 3000,
+     "height": 3000,
+     "sha256": "1cc1da4dda29d8da03147132bb9c23f4eddf57cbe623078039bff2ce10e3bb9a",
+     "role": "官网发行主图",
+     "source": "https://yorushika.com/discography/detail/67/",
+     "seen": true
+    }
+   ],
+   "medium": "白台面实物摄影，纸面轻皱和扣线投影形成层次。",
+   "palette": "暖褐纸面与冷灰留白相邻，局部深蓝。",
+   "composition": "单个方形纸封居中，左上受光，右下有软阴影，视线落到靠近封口的蓝扣。",
+   "transfer": "用折叠的票夹承接一束侧光，将局部色差放到包角，保留大面积台面。",
+   "avoid": "不沿用原纸封、蓝扣和绕线。不要再把它计作一套新画风。",
+   "seen": true,
+   "note": "与 A08 共享近乎相同的主图，两条分别对应单曲和专辑。",
+   "family": "纸张与微影",
+   "peers": []
+  },
+  {
+   "id": "S29",
+   "title": "茜",
+   "year": 2026,
+   "date": "2026-02-04",
+   "kind": "数字单曲",
+   "detail": 71,
+   "source": "https://yorushika.com/discography/detail/71/",
+   "refs": [
+    {
+     "path": "output/mg-20261130/流水线/封面壁纸调研-20261218/鹿303-官方封面图册/图/71.jpg",
+     "width": 3000,
+     "height": 3000,
+     "sha256": "9ebed8969d3cb3bb0606901f03eb5505a5fddca1bc46b9d5c8631403a329690e",
+     "role": "官网发行主图",
+     "source": "https://yorushika.com/discography/detail/71/",
+     "seen": true
+    }
+   ],
+   "medium": "大块摩擦和扫涂，颜色断续露底，轮廓边缘没有封口。",
+   "palette": "土褐和灰绿压住底色，上半一片橘红与土黄最亮。",
+   "composition": "斜向色块在右侧收尖，内部还有一个相反方向的暗线折角，下半部把笔触压得很轻。",
+   "transfer": "画雨后屋顶的一道反光，限制在画面上三分之一，暖色沿砖缝拖断，余处只留暗底。",
+   "avoid": "不描回橙色尖角，也别把未辨明的抽象形状说成人物或某件物品。",
+   "seen": true,
+   "family": "厚涂与色面",
+   "peers": [
+    "V28"
+   ],
+   "aliases": [
+    "茜"
+   ]
+  },
+  {
+   "id": "S30",
+   "title": "あぶく",
+   "year": 2026,
+   "date": "2026-04-22",
+   "kind": "数字单曲",
+   "detail": 77,
+   "source": "https://yorushika.com/discography/detail/77/",
+   "refs": [
+    {
+     "path": "output/mg-20261130/流水线/封面壁纸调研-20261218/鹿303-官方封面图册/图/77.jpg",
+     "width": 3000,
+     "height": 3000,
+     "sha256": "88dca27f1e9409b6004d3ecc58fcaf7a55ecd1d1b9c6aa49675452b0938ae71f",
+     "role": "官网发行主图",
+     "source": "https://yorushika.com/discography/detail/77/",
+     "seen": true
+    }
+   ],
+   "medium": "黑色纵向刷痕与白纸切边并置，局部有擦过的彩色薄层。",
+   "palette": "白底和墨黑发丝反差极大，紫蓝、红、绿只落在右侧小片区域。",
+   "composition": "弧形头部从下方进入，垂直白条将其分开。左侧明部几乎消失在纸白里，右侧留少量侧脸。",
+   "transfer": "用黑色伞面经过白色门框，左边保留动作的拖痕，右侧积水只反一抹彩光。",
+   "avoid": "不复制原角色头部、发丝走向和白条位置，留白处不补造五官。",
+   "seen": true,
+   "family": "版画与黑白",
+   "peers": [
+    "V24"
+   ],
+   "aliases": [
+    "泡沫"
+   ]
+  },
+  {
+   "id": "S31",
+   "title": "雲を抜け風下へ私だけ",
+   "year": 2026,
+   "date": "2026-10-14",
+   "kind": "数字单曲",
+   "detail": 81,
+   "source": "https://yorushika.com/discography/detail/81/",
+   "refs": [
+    {
+     "path": "output/mg-20261130/流水线/封面壁纸调研-20261218/鹿303-官方封面图册/图/81.jpg",
+     "width": 3000,
+     "height": 3000,
+     "sha256": "97b254941f0efb03970310ba671cbb0c9d3e5627a8082e654f62203898c56490",
+     "role": "官网发行主图",
+     "source": "https://yorushika.com/discography/detail/81/",
+     "seen": true
+    }
+   ],
+   "medium": "云与皮肤以有棱角的宽笔分面，边缘在深蓝处转软。",
+   "palette": "上深蓝下浅金，云影带灰紫，手臂有一侧暖亮和一侧冷影。",
+   "composition": "手臂从右下斜伸到云峰，角上一只白鸟与手背深色鸟影相应，地平线很低。",
+   "transfer": "从码头近处画一根斜向的桅杆，用旗尾碰到远处的积云边缘，在帆上留一道形状相应的光影。",
+   "avoid": "不用巨手接云、白鸟和手背影子的组合，别把透视错位解读成真实比例。",
+   "seen": true,
+   "family": "景深与动势",
+   "peers": []
+  },
+  {
+   "id": "V01",
+   "title": "ブレーメン",
+   "local_title": "不莱梅",
+   "refs": [
+    {
+     "path": "output/五场Live与MV深挖-20261227/f1280/V01_32.9.jpg",
+     "seconds": 32.9,
+     "timecode": "00:00:32.9",
+     "width": 1280,
+     "height": 720,
+     "source": "12 月深挖研究截图",
+     "sha256": "6722c319034dd5d996f22a08375775f35d5ee6c6a844d31ef3250e8f31904ab7",
+     "caption": "黄鞋一前一后踩在堤沿，鞋跟下方是墙缝和藤蔓。"
+    },
+    {
+     "path": "output/五场Live与MV深挖-20261227/f1280/V01_82.2.jpg",
+     "seconds": 82.2,
+     "timecode": "00:01:22.2",
+     "width": 1280,
+     "height": 720,
+     "source": "12 月深挖研究截图",
+     "sha256": "e57d2b8e9ea8fd470cb30b6a447bb14dd529a575b6f98e036b826e48cb471c8a",
+     "caption": "黑色脚影掠过蓝灰天际线，落脚处溅起水花。"
+    }
+   ],
+   "medium": "平涂局部人物与有纹理的景物叠合",
+   "palette": "晴天用钴蓝衬柠黄，雨景把鞋压成近黑，只留几颗白亮水滴。",
+   "composition": "截去上身，沿同一条接触线比较脚底、地面和远景。",
+   "strokes": "鞋沿细而干净，墙面竖向擦痕与细雨各自有方向。",
+   "transfer": "画一辆自行车先过木桥再过浅滩，只露前轮，用轮胎下的触点接起两个场景。",
+   "avoid": "别让鞋底或车轮离开接触面，也别把背景纹理铺到主体上。",
+   "family": "景深与动势",
+   "kind": "MV",
+   "peers": [
+    "S12"
+   ]
+  },
+  {
+   "id": "V02",
+   "title": "雲と幽霊",
+   "local_title": "云与幽灵",
+   "refs": [
+    {
+     "path": "output/五场Live与MV深挖-20261227/f1280/V02_225.0.jpg",
+     "seconds": 225.0,
+     "timecode": "00:03:45.0",
+     "width": 1280,
+     "height": 720,
+     "source": "12 月深挖研究截图",
+     "sha256": "1c1c5851341d6076c01cb7ffa23b0514bb18eac7567bdc4a32e8510954a784d7",
+     "caption": "斜切的两块坡城照片大小不同，细白线从天空跨过屋顶。"
+    },
+    {
+     "path": "output/五场Live与MV深挖-20261227/f1280/V02_262.5.jpg",
+     "seconds": 262.5,
+     "timecode": "00:04:22.5",
+     "width": 1280,
+     "height": 720,
+     "source": "12 月深挖研究截图",
+     "sha256": "200f64d8bebcedde40e086e8b6bbe117097797082af15a568916ab4ee5fe6caf",
+     "caption": "画着粉花树的白色纸面插在水景和城景之间，右边站着小人。"
+    }
+   ],
+   "medium": "摄影风景、图形分栏与插画拼贴",
+   "palette": "高亮白底托住湖蓝天空和橙色屋面，深色近景只压住一侧。",
+   "composition": "同向斜边错开尺度，白线越过接缝，纸上树冠是第二帧的视觉中心。",
+   "strokes": "照片细部密集，纸面树叶是断续色点，人物轮廓很简。",
+   "transfer": "把港口近景和远岸拆成斜幅，用同一根缆绳跨越两块画面，中间只画一只浮标。",
+   "avoid": "斜切处需保住地标轮廓，别用相同的模糊和曝光抹掉不同材质。",
+   "family": "叠印与拼贴",
+   "kind": "MV",
+   "peers": []
+  },
+  {
+   "id": "V03",
+   "title": "チノカテ",
+   "local_title": "人间食粮",
+   "refs": [
+    {
+     "path": "output/五场Live与MV深挖-20261227/f1280/V03_45.0.jpg",
+     "seconds": 45.0,
+     "timecode": "00:00:45.0",
+     "width": 1280,
+     "height": 720,
+     "source": "12 月深挖研究截图",
+     "sha256": "b8b9a26ae6f8b5cf19ca82969e37728bfca0530e78c54e3e436a518978ac4ad4",
+     "caption": "逆光的窗前，左边的人看书，右边的人伸手向画板。"
+    },
+    {
+     "path": "output/五场Live与MV深挖-20261227/native/V03_104.9/original.png",
+     "seconds": 104.9,
+     "timecode": "00:01:44.9",
+     "width": 3840,
+     "height": 2160,
+     "source": "12 月深挖原尺寸解码帧",
+     "sha256": "cdf3d4bf0dc57b46f1d33cd049ea010202b792a26dbf7a2aebfaa9079df492f6",
+     "caption": "画具虚在前面，两名白衣人物分列两侧，后墙可见地图。"
+    }
+   ],
+   "medium": "写实室内与大块白色人物合成",
+   "palette": "琥珀色逆光切换到冷灰日光，白衣边沿跟着变成橙色或浅褐。",
+   "composition": "把实景物件放到人物前方，留出两人视线之间的工作区。",
+   "strokes": "人物衣褶极少，发缘留一条受光色，画板与瓶罐保留不同清晰度。",
+   "transfer": "画修表铺时让两双简化的手隔着工作台相对，前景的放大镜挡住其中一只手腕。",
+   "avoid": "只贴白色人形会显得悬浮，要对齐座面、手和工具的遮挡。",
+   "family": "实景与线描",
+   "kind": "MV",
+   "peers": [
+    "S14"
+   ]
+  },
+  {
+   "id": "V04",
+   "title": "八月、某、月明かり",
+   "local_title": "八月、某日、月光皎洁",
+   "refs": [
+    {
+     "path": "output/五场Live与MV深挖-20261227/f1280/V04_132.8.jpg",
+     "seconds": 132.8,
+     "timecode": "00:02:12.8",
+     "width": 1280,
+     "height": 720,
+     "source": "12 月深挖研究截图",
+     "sha256": "99ab575e2b59a216fb4a21b2175f49f37a8ecb000f0c28ddd775d261db4b76c7",
+     "caption": "白衫人物坐在窗前低头，桌上和近处地面都排着玻璃瓶。"
+    },
+    {
+     "path": "output/五场Live与MV深挖-20261227/f1280/V04_215.8.jpg",
+     "seconds": 215.8,
+     "timecode": "00:03:35.8",
+     "width": 1280,
+     "height": 720,
+     "source": "12 月深挖研究截图",
+     "sha256": "bb75ebea05df25c955a130eab2bdac41927ca39fdbb3e4bfccaa48d3527d0f54",
+     "caption": "后退到房间全景，人物伏在桌前，亮窗成了唯一的大块浅色。"
+    }
+   ],
+   "medium": "有细轮廓的室内叙事插画",
+   "palette": "浅青背光把瓶沿提亮，远景收成暗青黑，近景边角透出暖粉。",
+   "composition": "窗框与桌面固定在中间，凭人物占比和两侧空墙改变压迫感。",
+   "strokes": "桌椅用细直线，玻璃只勾几道亮边，前排瓶身有明显虚化。",
+   "transfer": "画夜班裁缝店的近远两景，以灯箱为锚点，用线轴大小区分人物和观者的距离。",
+   "avoid": "暗部需保留姿势与桌沿，避免一整块泛白的光遮掉关键动作。",
+   "family": "水色与室内",
+   "kind": "MV",
+   "peers": [
+    "V29",
+    "A03"
+   ],
+   "aliases": [
+    "方瓶",
+    "墨瓶",
+    "蚂蚁",
+    "眼睛",
+    "首专"
+   ]
+  },
+  {
+   "id": "V05",
+   "title": "準透明少年",
+   "local_title": "准透明少年",
+   "refs": [
+    {
+     "path": "output/五场Live与MV深挖-20261227/f1280/V05_170.3.jpg",
+     "seconds": 170.3,
+     "timecode": "00:02:50.3",
+     "width": 1280,
+     "height": 720,
+     "source": "12 月深挖研究截图",
+     "sha256": "28ed7036edfc3804822d417a014b1a306301d55f28cc65bc83e4f01708ca36e4",
+     "caption": "两排高楼夹着一条水面，青色反光一直通向远处的人影。"
+    },
+    {
+     "path": "output/五场Live与MV深挖-20261227/f1280/V05_185.7.jpg",
+     "seconds": 185.7,
+     "timecode": "00:03:05.7",
+     "width": 1280,
+     "height": 720,
+     "source": "12 月深挖研究截图",
+     "sha256": "5016d08138d59f1a56f2e7688c44d1f7ce77e20e26dee4f9ac4483cb1224bd44",
+     "caption": "城市上空横跨几层透明圆环，天际线被压在画面下部。"
+    }
+   ],
+   "medium": "写实建筑叠加平面水纹和几何图形",
+   "palette": "楼体接近黑色，水面用蓝绿高光，空中的圆环有少量紫红反射。",
+   "composition": "巷子向深处收窄，也可反过来用超出画框的横椭圆压低楼群。",
+   "strokes": "楼面细碎而规整，水纹边缘像剪开的大块纸，环面干净透明。",
+   "transfer": "给普通巴士总站加一层倒悬的透明顶棚，让下方站牌和人影在棚上变形。",
+   "avoid": "透视要共用同一视点，勿把水纹、圆环和倒影同时堆在视觉中心。",
+   "family": "几何与视角",
+   "kind": "MV",
+   "peers": []
+  },
+  {
+   "id": "V06",
+   "title": "千鳥",
+   "local_title": "千鸟",
+   "refs": [
+    {
+     "path": "output/mv-refresh-20261003-work/native/V06-C011/original.png",
+     "seconds": 161.98,
+     "timecode": "00:02:41.980",
+     "width": 3840,
+     "height": 2160,
+     "source": "10 月原尺寸解码帧",
+     "sha256": "b32e7723dd0194c1ebf44522694b5d9e1f790450c0597e8d9342dfb3f33eaa1f",
+     "caption": "金色草穗遮住人物下半身，白月悬在手势上方。"
+    },
+    {
+     "path": "output/五场Live与MV深挖-20261227/f1280/V06_191.4.jpg",
+     "seconds": 191.4,
+     "timecode": "00:03:11.4",
+     "width": 1280,
+     "height": 720,
+     "source": "12 月深挖研究截图",
+     "sha256": "69c0c4497cd4664175732cebd5e0fbd49755405d0370e5d007e2a2e590b2821c",
+     "caption": "车厢里三扇窗分出傍晚的屋顶，座椅上留着一块人形暗影。"
+    }
+   ],
+   "medium": "细线动画人物与有景深的风景",
+   "palette": "草地以青绿天空配麦金，车内大块深色围着窄窄的夕照。",
+   "composition": "低机位把草穗送到眼前，车窗则把远处横向分段，两帧都留有暗色人形。",
+   "strokes": "草叶成束、有虚实，远云边缘松，车厢轮廓和窗柱更硬。",
+   "transfer": "从渡轮舷窗看冬港，靠玻璃上的围巾倒影连接暗船舱和浅色远山。",
+   "avoid": "近景遮挡别压没手势，窗外也要能看出自己的地点特征。",
+   "family": "薄雾与逆光",
+   "kind": "MV",
+   "peers": []
+  },
+  {
+   "id": "V07",
+   "title": "又三郎",
+   "local_title": "又三郎",
+   "refs": [
+    {
+     "path": "output/五场Live与MV深挖-20261227/f1280/V07_122.0.jpg",
+     "seconds": 122.0,
+     "timecode": "00:02:02.0",
+     "width": 1280,
+     "height": 720,
+     "source": "12 月深挖研究截图",
+     "sha256": "5d5a9da362dd758ecd796013a3a6eabccbfc95726da25923bb908d7b09365b7b",
+     "caption": "一列列黑树缩向坡顶的小人，路边线从深色地面里刻出来。"
+    },
+    {
+     "path": "output/五场Live与MV深挖-20261227/f1280/V07_162.6.jpg",
+     "seconds": 162.6,
+     "timecode": "00:02:42.6",
+     "width": 1280,
+     "height": 720,
+     "source": "12 月深挖研究截图",
+     "sha256": "3f7dcce49e133b4914e66f8945b78ca2e278680e66dfb1f36b4af3e201c22503",
+     "caption": "灰白人物悬在深色斜纹中，四颗星排在头顶。"
+    }
+   ],
+   "medium": "双色综合版画感插画",
+   "palette": "纸白和炭黑互换前后关系，灰阶主要来自颗粒疏密。",
+   "composition": "用山坡顶点收拢纵深，也用一团留空的暗底托起孤立姿态。",
+   "strokes": "树干实黑，树冠和夜空有斜向擦痕，分枝用反白细线。",
+   "transfer": "画码头上一列渐远的系船柱，改用浅底剪影和暗底反白两种照明。",
+   "avoid": "不要误把左右黑带当色块，纹理也别盖住最远的小轮廓。",
+   "family": "版画与黑白",
+   "kind": "MV",
+   "peers": [
+    "S09"
+   ]
+  },
+  {
+   "id": "V08",
+   "title": "ただ君に晴れ",
+   "local_title": "只为你放晴",
+   "refs": [
+    {
+     "path": "output/五场Live与MV深挖-20261227/f1280/V08_94.0.jpg",
+     "seconds": 94.0,
+     "timecode": "00:01:34.0",
+     "width": 1280,
+     "height": 720,
+     "source": "12 月深挖研究截图",
+     "sha256": "fcc63b3ae63043edbc5e0bf597b4cb184d6b4e0533a1d54c3345106e1a75380d",
+     "caption": "低机位拍到沙滩上的鞋袜，阴影中浮着蓝白星点。"
+    },
+    {
+     "path": "output/五场Live与MV深挖-20261227/f1280/V08_176.2.jpg",
+     "seconds": 176.2,
+     "timecode": "00:02:56.2",
+     "width": 1280,
+     "height": 720,
+     "source": "12 月深挖研究截图",
+     "sha256": "015efed853143d5611ae73b9d063ca49dad1be7f7618a1e4c74ac23cd5a1dddc",
+     "caption": "单车棚的柱子围住一个背影，深色衣料里同样有星点。"
+    }
+   ],
+   "medium": "实拍感街景与局部星点纹理合成",
+   "palette": "浅灰沙土和白墙保留日光，暗蓝布面才显出细亮点。",
+   "composition": "一幅捕捉脚尖离地，另一幅用车棚的门柱和轮子框出人物。",
+   "strokes": "砂粒、袜褶和车轮仍有摄影细节，星点沿人物轮廓收束。",
+   "transfer": "在雨后的车站拍一把深色伞，只在伞面叠夜空，保留伞骨形变。",
+   "avoid": "星点只在选定材质内出现，别让高光和地面悬浮在另一层。",
+   "family": "暗部与点光",
+   "kind": "MV",
+   "peers": [
+    "A02"
+   ],
+   "aliases": [
+    "富山",
+    "雨晴海岸",
+    "女岩",
+    "巡礼",
+    "海上岩石",
+    "道口",
+    "镰仓",
+    "取景"
+   ]
+  },
+  {
+   "id": "V09",
+   "title": "月に吠える",
+   "local_title": "吠月",
+   "refs": [
+    {
+     "path": "output/五场Live与MV深挖-20261227/f1280/V09_31.4.jpg",
+     "seconds": 31.4,
+     "timecode": "00:00:31.4",
+     "width": 1280,
+     "height": 720,
+     "source": "12 月深挖研究截图",
+     "sha256": "cebd4e898e6e1d4915c3938b559fca1cf11fd4fff8d3e33185253b459059b6f8",
+     "caption": "沙滩上一头低头的牛与执布人相对，月亮在两者之间。"
+    },
+    {
+     "path": "output/五场Live与MV深挖-20261227/f1280/V09_188.5.jpg",
+     "seconds": 188.5,
+     "timecode": "00:03:08.5",
+     "width": 1280,
+     "height": 720,
+     "source": "12 月深挖研究截图",
+     "sha256": "a316534fa7e0651db0e4cef8a570212903a8b46b608832189aa681fd0fe56091",
+     "caption": "骨架横穿挂画的房间，几只红蝶落在肋骨附近。"
+    }
+   ],
+   "medium": "水彩感的变形人物和动物插画",
+   "palette": "蓝灰月夜衬紫红形体，室内暗紫底托起冷白骨架。",
+   "composition": "横向对峙靠空隙蓄势，第二幅把两套骨架的高低轮廓错开。",
+   "strokes": "云和海面层层晕染，关节及布褶用带棱角的深色面转折。",
+   "transfer": "画空剧场里两把朝向相反的乐器，把它们投在幕布上的影子当第二层轮廓。",
+   "avoid": "只借冷暖层次与站位，避免把动物、骨架和红蝶原样搭配。",
+   "family": "水色与室内",
+   "kind": "MV",
+   "peers": [
+    "S11"
+   ]
+  },
+  {
+   "id": "V10",
+   "title": "アポリア",
+   "local_title": "困惑",
+   "refs": [
+    {
+     "path": "output/五场Live与MV深挖-20261227/f1280/V10_42.6.jpg",
+     "seconds": 42.6,
+     "timecode": "00:00:42.6",
+     "width": 1280,
+     "height": 720,
+     "source": "12 月深挖研究截图",
+     "sha256": "93c09defcdabb99070a9d366043a9ded79cdb1dfdcf62259892c3ddfe67445a7",
+     "caption": "披着不同颜色罩衣的人在沙地上散开，身后高地竖着一排风车。"
+    },
+    {
+     "path": "output/五场Live与MV深挖-20261227/f1280/V10_199.0.jpg",
+     "seconds": 199.0,
+     "timecode": "00:03:19.0",
+     "width": 1280,
+     "height": 720,
+     "source": "12 月深挖研究截图",
+     "sha256": "554ac6adf27d867f8dab5292af6c8d4e8e0cf0b4db4495ae487532936fdb3aaa",
+     "caption": "橙边飞翼竖着切过云层，下方挂着穿黄衣的人。"
+    }
+   ],
+   "medium": "带水色晕染的幻想风景插画",
+   "palette": "浅赭和青绿分出地面与天空，粉紫衣摆或橙边成为小面积重色。",
+   "composition": "地面场景按前后层次重复细高风车，空中场景只留一条大弧线。",
+   "strokes": "建筑用铅笔般的细骨架，云团堆成有水痕的宽色面。",
+   "transfer": "先用许多细杆交代气象站的距离，再换高处视角，让一只测风袋斜穿云面。",
+   "avoid": "细杆需要近远尺度变化，过密会与前景人物的头部粘连。",
+   "family": "水色与室内",
+   "kind": "MV",
+   "peers": [
+    "S23"
+   ]
+  },
+  {
+   "id": "V11",
+   "title": "夜行",
+   "local_title": "夜行",
+   "refs": [
+    {
+     "path": "output/五场Live与MV深挖-20261227/f1280/V11_51.3.jpg",
+     "seconds": 51.3,
+     "timecode": "00:00:51.3",
+     "width": 1280,
+     "height": 720,
+     "source": "12 月深挖研究截图",
+     "sha256": "77777964fbfe4d657f4ef297fdbed31065abaf2e35263f73e904935e5ae35fce",
+     "caption": "巷口阴影里并排站着一白一灰的两个人形，脚下是斜过路面的日光。"
+    },
+    {
+     "path": "output/mv-refresh-20261003-work/native/V11-C011/original.png",
+     "seconds": 141.085,
+     "timecode": "00:02:21.085",
+     "width": 3840,
+     "height": 2160,
+     "source": "10 月原尺寸解码帧",
+     "sha256": "39d04972d64d13a2af3af64e177b0075187fcca0174aae3762bbf97203a778a7",
+     "caption": "夕照下两道白色身影一近一远，右边木屋前摆着气瓶。"
+    }
+   ],
+   "medium": "铅笔线人物叠在细绘街巷上",
+   "palette": "背景有深绿阴影和杏黄逆光，人物只取纸白与淡灰。",
+   "composition": "院墙、路沿和柱脚引向远方，两人的大小与间隔交代空间。",
+   "strokes": "发丝有细密斜排线，衣服大片留白，背景保留木纹和草叶。",
+   "transfer": "在旧船厂的坡道上安排一近一远两位素描工人，用船坞的亮暗边界分隔站位。",
+   "avoid": "别把人物都做成发光白块，脚底要接地，轮廓也要避开最亮的天光。",
+   "family": "实景与线描",
+   "kind": "MV",
+   "peers": [
+    "S02"
+   ]
+  },
+  {
+   "id": "V12",
+   "title": "太陽",
+   "local_title": "太阳",
+   "refs": [
+    {
+     "path": "output/五场Live与MV深挖-20261227/f1280/V12_93.6.jpg",
+     "seconds": 93.6,
+     "timecode": "00:01:33.6",
+     "width": 1280,
+     "height": 720,
+     "source": "12 月深挖研究截图",
+     "sha256": "0c546ba297691da925e3e1383095814f3e6604e8f25247bdf401913db2c6a921",
+     "caption": "两只深色瓶子夹住散纸，手和前瓶在浅景深里虚化。"
+    },
+    {
+     "path": "output/五场Live与MV深挖-20261227/f1280/V12_249.7.jpg",
+     "seconds": 249.7,
+     "timecode": "00:04:09.7",
+     "width": 1280,
+     "height": 720,
+     "source": "12 月深挖研究截图",
+     "sha256": "6bba2300632e9cc277dffc3187e6b07b09af60dc1a07a3a29e20f0e000be7895",
+     "caption": "白墙中间是一幅山景，周围小图与细长物件向两端铺开。"
+    }
+   ],
+   "medium": "工作过程实拍与实体拼贴陈列",
+   "palette": "暖褐桌面和黑瓶形成小范围反差，全景以冷灰白底隔开彩色碎片。",
+   "composition": "一张从手边看材料重叠，另一张以大图为中心向外逐步减小。",
+   "strokes": "剪纸边缘能看出厚薄与压叠，照片、图画和细小实物各保留材质。",
+   "transfer": "整理一次海边采集，把大幅潮线图放中间，让小样按长度向两侧递减。",
+   "avoid": "避免均匀铺满整面墙，最小物件要有留白与可辨的边缘。",
+   "family": "叠印与拼贴",
+   "kind": "MV",
+   "peers": [
+    "S24"
+   ]
+  },
+  {
+   "id": "V13",
+   "title": "左右盲",
+   "local_title": "左右盲",
+   "refs": [
+    {
+     "path": "output/五场Live与MV深挖-20261227/native/V13_16.0/original.png",
+     "seconds": 16.0,
+     "timecode": "00:00:16.0",
+     "width": 3840,
+     "height": 2160,
+     "source": "12 月深挖原尺寸解码帧",
+     "sha256": "9d610daf275eb573722f1482c23f9b399e6c88ba0b0ddb4d2f01a9225120cb7b",
+     "caption": "桌前的人低头托腮，右窗照亮瓶子、红花和一盘青果。"
+    },
+    {
+     "path": "output/五场Live与MV深挖-20261227/f1280/V13_175.8.jpg",
+     "seconds": 175.8,
+     "timecode": "00:02:55.8",
+     "width": 1280,
+     "height": 720,
+     "source": "12 月深挖研究截图",
+     "sha256": "99ad29c3ef109ba20f8658c04af7e69e1b82dfca6594c4b8074823bb966f3e1b",
+     "caption": "桌前只剩空椅，远处画架、地图与前景玻璃瓶仍在原位。"
+    }
+   ],
+   "medium": "细线平涂的固定视角室内画",
+   "palette": "粉褐墙面配蓝灰窗帘，光从右侧切入，第二幅压低亮度并收去日照。",
+   "composition": "画架在左，瓶子在右，地图悬在人物上方，桌前的空位始终能被找到。",
+   "strokes": "小物靠细轮廓区分，地面与手臂上的亮部用同向硬边。",
+   "transfer": "画一家钟表店开门前后，固定左右两件大物，只更换工作台上的手、零件与投影。",
+   "avoid": "保留可比的机位，别把与另一支片子的相似陈设解释成已证实的剧情关系。",
+   "family": "水色与室内",
+   "kind": "MV",
+   "peers": [
+    "S13",
+    "V25"
+   ],
+   "aliases": [
+    "画室",
+    "火星人",
+    "果盘"
+   ]
+  },
+  {
+   "id": "V14",
+   "title": "ヒッチコック",
+   "local_title": "希区柯克",
+   "refs": [
+    {
+     "path": "output/五场Live与MV深挖-20261227/f1280/V14_40.3.jpg",
+     "seconds": 40.3,
+     "timecode": "00:00:40.3",
+     "width": 1280,
+     "height": 720,
+     "source": "12 月深挖研究截图",
+     "sha256": "f0ea7263439f8f19d8d1bf7cc33d0ff758b34174fcd114387376b46f1b1160dc",
+     "caption": "暗室两端各立一个白色线描形象，四扇亮窗排在它们之间。"
+    },
+    {
+     "path": "output/mv-refresh-20261003-work/native/V14-C015/original.png",
+     "seconds": 201.706,
+     "timecode": "00:03:21.706",
+     "width": 3840,
+     "height": 2160,
+     "source": "10 月原尺寸解码帧",
+     "sha256": "3e238564e620ade12efd8c9c893b66d2e61bb7d8263895dd8b29a3eb6e8d3cf6",
+     "caption": "蓝天前两个轮廓互相遮挡，高低差仍很清楚。"
+    }
+   ],
+   "medium": "简笔人物与旧影像质感背景合成",
+   "palette": "蓝灰暗场和鲜蓝晴空都用白形提亮，画面边角较暗。",
+   "composition": "先让两个形体远远相对，再把一高一低的轮廓叠到同一侧。",
+   "strokes": "黑线略有抖动，白色内部很少阴影，背景有晕光与颗粒。",
+   "transfer": "设计错落的折纸船和灯塔，先分居两边，再以近景重叠表现观察距离。",
+   "avoid": "要另起轮廓，不沿用原角色的长耳和五官，旧片颗粒也不应糊掉细线。",
+   "family": "实景与线描",
+   "kind": "MV",
+   "peers": []
+  },
+  {
+   "id": "V15",
+   "title": "テレパス",
+   "local_title": "心电感应",
+   "refs": [
+    {
+     "path": "output/五场Live与MV深挖-20261227/f1280/V15_178.5.jpg",
+     "seconds": 178.5,
+     "timecode": "00:02:58.5",
+     "width": 1280,
+     "height": 720,
+     "source": "12 月深挖研究截图",
+     "sha256": "b1ba1a7dc91d8812c0431b3952051ec3a01fbc991c6a817644f6fe35ad59216c",
+     "caption": "一列带关节的指形从上方垂下，水滴与斜影落在间隔里。"
+    },
+    {
+     "path": "output/五场Live与MV深挖-20261227/f1280/V15_232.1.jpg",
+     "seconds": 232.1,
+     "timecode": "00:03:52.1",
+     "width": 1280,
+     "height": 720,
+     "source": "12 月深挖研究截图",
+     "sha256": "4476baa3502d82aff44e6c8343c910bacd2a595a31dde3780427dd3d2b2686b1",
+     "caption": "巨大眼睛几乎铺满画幅，深色圆面下缘垂着墨滴状痕迹。"
+    }
+   ],
+   "medium": "带铅笔排线的低饱和超现实插画",
+   "palette": "冷灰与青绿只差几级明度，大面积灰白包围一块浓墨色。",
+   "composition": "重复的小关节横向铺陈，换到极近景时只留下一个偏心的大圆。",
+   "strokes": "形体转折处有细碎短线，边缘偶见双线，暗色下沿有流淌感。",
+   "transfer": "把一排摆锤与单枚放大的钟面并置，通过重复和骤变的尺度表现时间。",
+   "avoid": "小排线别等宽铺满，注意源片宽幅黑边，避免把物体的连接点裁掉。",
+   "family": "版画与黑白",
+   "kind": "MV",
+   "peers": [
+    "S15"
+   ]
+  },
+  {
+   "id": "V16",
+   "title": "心に穴が空いた",
+   "local_title": "心里的缺口",
+   "refs": [
+    {
+     "path": "output/五场Live与MV深挖-20261227/f1280/V16_110.2.jpg",
+     "seconds": 110.2,
+     "timecode": "00:01:50.2",
+     "width": 1280,
+     "height": 720,
+     "source": "12 月深挖研究截图",
+     "sha256": "c505b19c3ab87b4ca3ac1035ed272ae647f2efee74cc0ca8d476dca170a2091c",
+     "caption": "树干前的白衣偶人胸口有圆洞，面部是一块边缘不整的冷色影像。"
+    },
+    {
+     "path": "output/五场Live与MV深挖-20261227/f1280/V16_173.1.jpg",
+     "seconds": 173.1,
+     "timecode": "00:02:53.1",
+     "width": 1280,
+     "height": 720,
+     "source": "12 月深挖研究截图",
+     "sha256": "bdc110a90f41db80c82446e8ec477dab79e04f9e16aae542497948deb5605d3d",
+     "caption": "近看能见头部上方的细线，蓝灰色块跨过眼鼻。"
+    }
+   ],
+   "medium": "实物偶人、自然背景与遮罩影像",
+   "palette": "树皮褐绿和米白衣料偏暖，蓝灰影像只占主体一小块。",
+   "composition": "胸口的圆和面部的不规则形互相呼应，近景用斜横梁衬出垂线。",
+   "strokes": "实物的纤维、针脚和木纹都可见，叠加画面的边界像撕纸。",
+   "transfer": "用纸做一盏带缺口的灯罩，让局部缺口透出不同时间的天空，保留接缝。",
+   "avoid": "材质和遮挡比滤镜重要，勿补画已遮住的五官或擅断逐帧工艺。",
+   "family": "局部与质感",
+   "kind": "MV",
+   "peers": [
+    "S01",
+    "A04"
+   ],
+   "aliases": [
+    "长椅",
+    "墙",
+    "维斯比",
+    "木偶",
+    "人偶",
+    "空位",
+    "桌面照片",
+    "哥特兰岛",
+    "エルマ"
+   ]
+  },
+  {
+   "id": "V17",
+   "title": "思想犯",
+   "local_title": "思想犯",
+   "refs": [
+    {
+     "path": "output/五场Live与MV深挖-20261227/f1280/V17_119.7.jpg",
+     "seconds": 119.7,
+     "timecode": "00:01:59.7",
+     "width": 1280,
+     "height": 720,
+     "source": "12 月深挖研究截图",
+     "sha256": "ea46ae321ffd025ab35801ce250da1064271563c659bb6c32ec79007c49f9133",
+     "caption": "画面中间的细长横带只露出侧面头发与一张青绿色面具的眼部。"
+    },
+    {
+     "path": "output/五场Live与MV深挖-20261227/f1280/V17_179.6.jpg",
+     "seconds": 179.6,
+     "timecode": "00:02:59.6",
+     "width": 1280,
+     "height": 720,
+     "source": "12 月深挖研究截图",
+     "sha256": "b5b37a5f67a10a3f5425cbb7c879aef2e46d346e7265a308fa861e99eafe98fa",
+     "caption": "人物在横带里俯身，前方是一排黑白相间的小方块。"
+    }
+   ],
+   "medium": "极宽横幅内的分色动画",
+   "palette": "深绿、孔雀蓝和黄绿分隔层次，眼部的白色形成最强反差。",
+   "composition": "有效画面只有中间窄条，用一排重复形体或相向视线把两端连在一起。",
+   "strokes": "轮廓收得硬，阴影按色面切分，远处道具合并为几级绿块。",
+   "transfer": "在长卷里画深夜洗衣店，让一排圆窗串起两只处在不同位置的手。",
+   "avoid": "上下黑带属片源，不能当成深色画面取样，竖裁会截断视线关系。",
+   "family": "版画与黑白",
+   "kind": "MV",
+   "peers": [
+    "S05"
+   ]
+  },
+  {
+   "id": "V18",
+   "title": "だから僕は音楽を辞めた",
+   "local_title": "所以我放弃了音乐",
+   "refs": [
+    {
+     "path": "output/五场Live与MV深挖-20261227/f1280/V18_72.4.jpg",
+     "seconds": 72.4,
+     "timecode": "00:01:12.4",
+     "width": 1280,
+     "height": 720,
+     "source": "12 月深挖研究截图",
+     "sha256": "d485de1a0f5c57127c1c5c7f65d0170aa4425e7b517ed9dac5bcba8dd3ccc267",
+     "caption": "斜看浅色外墙，窗棂将人影和投在地面的长影分成几格。"
+    },
+    {
+     "path": "output/五场Live与MV深挖-20261227/f1280/V18_115.8.jpg",
+     "seconds": 115.8,
+     "timecode": "00:01:55.8",
+     "width": 1280,
+     "height": 720,
+     "source": "12 月深挖研究截图",
+     "sha256": "00c20eec459c2583590852ebe28b416ff551c24bb8739644bf1854703d891654",
+     "caption": "道口标志、矮小人物与高处的喇叭形构件形成清楚的尺度差。"
+    }
+   ],
+   "medium": "高亮低对比的建筑与人物插画",
+   "palette": "乳白墙、浅粉背光和雾蓝构件为主，只给路标一小圈鲜红。",
+   "composition": "窗格与楼梯重复分割空间，借人的大小突出一件不合常规的设施。",
+   "strokes": "墙体留出干净大面，细栏杆用直线搭出透视，远云边缘几乎融进底色。",
+   "transfer": "从高处看玻璃温室，再从地面仰看放大的集雨器，用同一排立柱联系两个视角。",
+   "avoid": "避免照抄喇叭塔与道口的组合，亮部里仍要看得出窗框和人物边界。",
+   "family": "薄雾与逆光",
+   "kind": "MV",
+   "peers": [
+    "A03"
+   ],
+   "aliases": [
+    "首专同名曲",
+    "所以我放弃了音乐"
+   ]
+  },
+  {
+   "id": "V19",
+   "title": "晴る",
+   "local_title": "放晴",
+   "refs": [
+    {
+     "path": "output/五场Live与MV深挖-20261227/f1280/V19_16.3.jpg",
+     "seconds": 16.3,
+     "timecode": "00:00:16.3",
+     "width": 1280,
+     "height": 720,
+     "source": "12 月深挖研究截图",
+     "sha256": "a1ef56a935392cc68ba98280c69d9d4e958637e9274d3f6f9eadbd3f1fcce19a",
+     "caption": "木长椅上一人坐着、一人侧卧，斜射的橙光只照到右半边。"
+    },
+    {
+     "path": "output/五场Live与MV深挖-20261227/f1280/V19_211.5.jpg",
+     "seconds": 211.5,
+     "timecode": "00:03:31.5",
+     "width": 1280,
+     "height": 720,
+     "source": "12 月深挖研究截图",
+     "sha256": "287808817d508de22656b7d982db79aba27e2a01f0700028314c364e5e3bd04e",
+     "caption": "晴空占据大半幅，草地上很小的人影正对远山的低处。"
+    }
+   ],
+   "medium": "细绘光影与开阔风景动画",
+   "palette": "室内近黑木色被一束橙光切开，户外换成深蓝渐浅的天空和黄绿草地。",
+   "composition": "第一帧的光斜切横向木椅，第二帧压低地平线，让人的尺度突然缩小。",
+   "strokes": "木板与衣褶有细密暗线，云边柔软，近草和小花由短促亮点组成。",
+   "transfer": "先画山屋门缝的暖光落在一双雪靴上，再拉远到雪坡上的一个小色点。",
+   "avoid": "不要把暗处提到与日光一样亮，远处人物也应留一块干净的邻接色。",
+   "family": "薄雾与逆光",
+   "kind": "MV",
+   "peers": [
+    "S20"
+   ]
+  },
+  {
+   "id": "V20",
+   "title": "斜陽",
+   "local_title": "斜阳",
+   "refs": [
+    {
+     "path": "output/五场Live与MV深挖-20261227/f1280/V20_48.7.jpg",
+     "seconds": 48.7,
+     "timecode": "00:00:48.7",
+     "width": 1280,
+     "height": 720,
+     "source": "12 月深挖研究截图",
+     "sha256": "d1e607e6cf0a788ee537579c91c7360442fc39d5109d75bf946f8a0958e583cb",
+     "caption": "浅色裤脚和鞋尖落在草丛旁，鞋头窄窄一块橘色。"
+    },
+    {
+     "path": "output/五场Live与MV深挖-20261227/f1280/V20_97.4.jpg",
+     "seconds": 97.4,
+     "timecode": "00:01:37.4",
+     "width": 1280,
+     "height": 720,
+     "source": "12 月深挖研究截图",
+     "sha256": "425ce777b4b8b2a15c308d7659eeec5c632a76b9f7e182c9ffe0919d03e887d2",
+     "caption": "俯视下白衣人站在串旗旁，左侧浓荫和右侧一小束黄花遥相对应。"
+    }
+   ],
+   "medium": "带粉彩颗粒的简线人物插画",
+   "palette": "草地由浅黄绿过渡到藏蓝树影，衣服边缘只用一点橘色与薄紫。",
+   "composition": "近景鞋尖指向左侧空隙，俯视远景则让大树影自左上探向人。",
+   "strokes": "人物轮廓时断时续，草叶用成束的宽笔扫出，暗处也有纸粒。",
+   "transfer": "画树下的修车摊，把地面叶影做成大形，只在打气筒把手留一点暖色。",
+   "avoid": "别把每片叶子都画清楚，旗尖与人物轮廓要留距离。",
+   "family": "景深与动势",
+   "kind": "MV",
+   "peers": [
+    "S18"
+   ]
+  },
+  {
+   "id": "V21",
+   "title": "春泥棒",
+   "local_title": "春泥棒",
+   "refs": [
+    {
+     "path": "output/mv-refresh-20261003-work/native/V21-C001/original.png",
+     "seconds": 17.598,
+     "timecode": "00:00:17.598",
+     "width": 3840,
+     "height": 2160,
+     "source": "10 月原尺寸解码帧",
+     "sha256": "b2e27c3a0d200e36c8817ddad9fa870ab4e5cdaa0fc680b9d11cc1706a91023b",
+     "caption": "仰拍般的樱枝从两侧伸入，中间透出一块淡紫蓝天。"
+    },
+    {
+     "path": "output/五场Live与MV深挖-20261227/f1280/V21_88.0.jpg",
+     "seconds": 88.0,
+     "timecode": "00:01:28.0",
+     "width": 1280,
+     "height": 720,
+     "source": "12 月深挖研究截图",
+     "sha256": "53e49092ec0a4382fad4b6bd80736f062fd1e6455c50a378f7ed5b626052a1e4",
+     "caption": "深色窗框斜过左侧，近处几片模糊花瓣挡住远处密集的小花瓣。"
+    }
+   ],
+   "medium": "宽银幕感的花景动画",
+   "palette": "日景粉白花团映浅蓝，暗景以紫色高光照亮少数近瓣。",
+   "composition": "外围枝条围出天空缺口，换到室内则用斜窗和三层花瓣拉开距离。",
+   "strokes": "枝线很细，花团由密集小形聚合，最近一层花瓣放大并失焦。",
+   "transfer": "把前中后三层换成码头的飞雪，先画风向和近处的几片，再补远处密度。",
+   "avoid": "别铺等大等亮的粒子，白天与夜晚还应分别处理受光色。",
+   "family": "薄雾与逆光",
+   "kind": "MV",
+   "peers": [
+    "S08"
+   ]
+  },
+  {
+   "id": "V22",
+   "title": "月光浴",
+   "local_title": "月光浴",
+   "refs": [
+    {
+     "path": "output/五场Live与MV深挖-20261227/f1280/V22_44.6.jpg",
+     "seconds": 44.6,
+     "timecode": "00:00:44.6",
+     "width": 1280,
+     "height": 720,
+     "source": "12 月深挖研究截图",
+     "sha256": "86bdaeff08cae5229fcc1b3c09ffc2a47725f14d614b7bef03ae0a96505c3fbe",
+     "caption": "裤脚浸在浅水里，白色水纹在脚踝处弯折，暗影向右下延伸。"
+    },
+    {
+     "path": "output/五场Live与MV深挖-20261227/f1280/V22_148.6.jpg",
+     "seconds": 148.6,
+     "timecode": "00:02:28.6",
+     "width": 1280,
+     "height": 720,
+     "source": "12 月深挖研究截图",
+     "sha256": "ad652f770bb95562837fd022dfb3276a2d4593077bde3ee949d4611b24adaeb8",
+     "caption": "黑场里一名穿浅色长衣的人张开手臂，脚下是淡黄椭圆光区。"
+    }
+   ],
+   "medium": "柔光颗粒与舞台式人物动画",
+   "palette": "青白水光中留深蓝反射，另一帧只保留偏黄的聚光和黑底。",
+   "composition": "先看水与脚的接触线，再远看光区内整个人的重心和投影。",
+   "strokes": "亮边有柔和扩散，水纹成团，衣褶只留少量线条。",
+   "transfer": "画夜市摊主收伞，先看湿地上的伞尖和圆形波纹，再俯看独立的灯下摊位。",
+   "avoid": "水纹要绕过物体，投影方向要服从光源，别靠整张模糊制造柔光。",
+   "family": "暗部与点光",
+   "kind": "MV",
+   "peers": [
+    "S19"
+   ]
+  },
+  {
+   "id": "V23",
+   "title": "櫂",
+   "local_title": "櫂",
+   "refs": [
+    {
+     "path": "output/mv-refresh-20261003-work/native/V23-C008/original.png",
+     "seconds": 112.156,
+     "timecode": "00:01:52.156",
+     "width": 3840,
+     "height": 2160,
+     "source": "10 月原尺寸解码帧",
+     "sha256": "c293442ff615c90dbf4162a613ae0dd02322d06985229c7f37271a212677ea19",
+     "caption": "一只鸟背向观者展开双翼，浅色逆光吞掉了躯干边沿。"
+    },
+    {
+     "path": "output/五场Live与MV深挖-20261227/f1280/V23_182.3.jpg",
+     "seconds": 182.3,
+     "timecode": "00:03:02.3",
+     "width": 1280,
+     "height": 720,
+     "source": "12 月深挖研究截图",
+     "sha256": "ac6b930072108a2f475a5c694b2df3d608fa0a0c63f614494069fb100916a6d8",
+     "caption": "两道人形在左侧靠近，蓝紫色长形向右边放射。"
+    }
+   ],
+   "medium": "干粉彩感的高亮绘画",
+   "palette": "奶油白与杏粉作底，羽尖和长影用蓝紫叠深，画面几乎没有纯黑。",
+   "composition": "第一幅从中轴向双翼打开，第二幅把汇合点移到左侧，空出放射方向。",
+   "strokes": "宽笔擦出柔软色带，羽毛末端才分出几根较实的短线。",
+   "transfer": "用浅色风帆做主形，把船尾两道水迹拉向画外，船体只画几笔。",
+   "avoid": "不要沿全部边缘勾黑线，也别让最浅处失去主体与背景的明度差。",
+   "family": "薄雾与逆光",
+   "kind": "MV",
+   "peers": []
+  },
+  {
+   "id": "V24",
+   "title": "あぶく",
+   "local_title": "泡沫",
+   "refs": [
+    {
+     "path": "output/五场Live与MV深挖-20261227/f1280/V24_13.8.jpg",
+     "seconds": 13.8,
+     "timecode": "00:00:13.8",
+     "width": 1280,
+     "height": 720,
+     "source": "12 月深挖研究截图",
+     "sha256": "4e11dcae9d82d264f059fd6fc02a7fe51f5af95146e5292bcfbd08df3c7f8ebe",
+     "caption": "花墙纸、酒红椅、床和壁钟同框，棕色西装人物张开双臂。"
+    },
+    {
+     "path": "output/五场Live与MV深挖-20261227/f1280/V24_124.2.jpg",
+     "seconds": 124.2,
+     "timecode": "00:02:04.2",
+     "width": 1280,
+     "height": 720,
+     "source": "12 月深挖研究截图",
+     "sha256": "226a8ccb41a96fcc54c86ee814d56a30423b08339f498a6b6d8dcf0d9be94ed1",
+     "caption": "同一面墙变成灰阶，门已打开，低处只有一小点强光。"
+    }
+   ],
+   "medium": "舞台布景感实景与图形面部合成",
+   "palette": "彩色画面以暖黄顶灯配绿地毯和红椅，灰阶场景靠局部尖亮点定位。",
+   "composition": "固定正面全景，左重右轻，椅背、床沿和门口各占一个动作位置。",
+   "strokes": "布料压痕与墙纸纹样细密，眼镜和脸部轮廓像平面图形。",
+   "transfer": "设计一间理发店，固定转椅和镜子的位置，用停电前后的光源交代人物换位。",
+   "avoid": "在固定布景里避免让道具无缘由跳位，暗场仍要分辨门的开合。",
+   "family": "版画与黑白",
+   "kind": "MV",
+   "peers": [
+    "S30"
+   ],
+   "aliases": [
+    "分屏",
+    "卧室",
+    "四格",
+    "十六格"
+   ]
+  },
+  {
+   "id": "V25",
+   "title": "火星人",
+   "local_title": "火星人",
+   "refs": [
+    {
+     "path": "output/五场Live与MV深挖-20261227/native/V25_126.5/original.png",
+     "seconds": 126.5,
+     "timecode": "00:02:06.5",
+     "width": 3840,
+     "height": 2160,
+     "source": "12 月深挖原尺寸解码帧",
+     "sha256": "1a5a68d60cab9a6670c9b5d9bf50723704ba6a07ae675dde1c481d52cecdbdde",
+     "caption": "暗红色头部的人物托腮看书，梯后有火箭海报，右侧斜光里有大字。"
+    },
+    {
+     "path": "output/五场Live与MV深挖-20261227/f1280/V25_224.9.jpg",
+     "seconds": 224.9,
+     "timecode": "00:03:44.9",
+     "width": 1280,
+     "height": 720,
+     "source": "12 月深挖研究截图",
+     "sha256": "f4be13b902c0df6449ea609f797272568b9bcd00e3513874da766ef471e4974a",
+     "caption": "半身人物挡住一段绿色字形，红花和深绿叶子围着字母生长。"
+    }
+   ],
+   "medium": "室内动画与图文平面设计并置",
+   "palette": "第一幅用茶褐阴影和奶黄光烘托暗红，第二幅把同一类红绿提纯到浅黄纸面上。",
+   "composition": "文字先占住室内一整面墙，换到平面上又被手和花叶遮挡。",
+   "strokes": "室内有细小物件与投影，平面花瓣则由黑色细边和少量白色短线塑形。",
+   "transfer": "把旧店铺的透光字样移到包装图案里，先画字的投影，再让原创枝叶压住一小段笔画。",
+   "avoid": "只借字与物的遮挡关系，别复制原字样、人物造型或把两支画室 MV 接成官方故事。",
+   "family": "叠印与拼贴",
+   "kind": "MV",
+   "peers": [
+    "S26",
+    "V13"
+   ],
+   "aliases": [
+    "画室",
+    "左右盲",
+    "火箭"
+   ]
+  },
+  {
+   "id": "V26",
+   "title": "パレード",
+   "local_title": "盛装游行",
+   "refs": [
+    {
+     "path": "output/五场Live与MV深挖-20261227/f1280/V26_17.7.jpg",
+     "seconds": 17.7,
+     "timecode": "00:00:17.7",
+     "width": 1280,
+     "height": 720,
+     "source": "12 月深挖研究截图",
+     "sha256": "c773cc89be6ab60195cd6f8c1547f4b6b07c095204a07790f331afe1cb558bc5",
+     "caption": "白色线描人物坐在右边椅子上，脸部是向下滴落的墨色。"
+    },
+    {
+     "path": "output/五场Live与MV深挖-20261227/f1280/V26_266.1.jpg",
+     "seconds": 266.1,
+     "timecode": "00:04:26.1",
+     "width": 1280,
+     "height": 720,
+     "source": "12 月深挖研究截图",
+     "sha256": "3caa857bfc0dc933097d40613478a69c7ffbb744ad90067c697d7476d4573ae1",
+     "caption": "两面落地窗交在房间角落，一个缩起双膝的人坐在空地上。"
+    }
+   ],
+   "medium": "实景空间与黑白线描人物合成",
+   "palette": "浅灰纱帘过滤日光，椅面偏灰紫，人物以白底和深蓝黑轮廓突出。",
+   "composition": "前景门框套住两把椅子，换到空房后用墙角和人物占比表现空旷。",
+   "strokes": "背景边缘有虚焦和轻微色边，人物线条不匀，深色墨块集中在一处。",
+   "transfer": "画搬空前后的旧报摊，让简线人物先被货架切去一角，最后坐在整块亮地面上。",
+   "avoid": "空场也需要墙角和落脚点，避免直接套用滴墨脸这一特定符号。",
+   "family": "实景与线描",
+   "kind": "MV",
+   "peers": [],
+   "aliases": [
+    "游行",
+    "幻灯片"
+   ]
+  },
+  {
+   "id": "V27",
+   "title": "第一夜",
+   "local_title": "第一夜",
+   "refs": [
+    {
+     "path": "output/五场Live与MV深挖-20261227/f1280/V27_63.5.jpg",
+     "seconds": 63.5,
+     "timecode": "00:01:03.5",
+     "width": 1280,
+     "height": 720,
+     "source": "12 月深挖研究截图",
+     "sha256": "606b50594e3b005b33525566b081943ad0c3f4393dd83eda8cb7da9099b77b58",
+     "caption": "窗前、桌边和后方书柜前都有粉发绿衣的人形，手上动作不同。"
+    },
+    {
+     "path": "output/mv-refresh-20261003-work/native/V27-C011/original.png",
+     "seconds": 174.732,
+     "timecode": "00:02:54.732",
+     "width": 3840,
+     "height": 2160,
+     "source": "10 月原尺寸解码帧",
+     "sha256": "2ecad39c6d0a6240f28e97b08d8f444a05a490f9599dfe8990e961ec85e442fe",
+     "caption": "两个人隔着车厢中间的空隙相向而坐，前后都留有空红椅。"
+    }
+   ],
+   "medium": "带透明水色的室内人物插画",
+   "palette": "粉发与薄荷绿相互衬托，车厢深化为蓝绿色，红椅压住两边。",
+   "composition": "靠桌椅重复与远近人物分层，第二幅让两人的视线穿过正中的空位。",
+   "strokes": "墙角有叠色痕迹，衣褶用窄深色线，窗外的亮点像溅开的水色。",
+   "transfer": "同一间排练室里重复几张谱架，用坐姿与站姿标明不同距离，给视线留出过道。",
+   "avoid": "重复人形只是画面事实，不推断身份。家具透视与坐姿接触要一致。",
+   "family": "水色与室内",
+   "kind": "MV",
+   "peers": [
+    "A07"
+   ],
+   "aliases": [
+    "日杂",
+    "红椅",
+    "画集",
+    "幻灯",
+    "幻燈",
+    "加藤隆"
+   ]
+  },
+  {
+   "id": "V28",
+   "title": "茜",
+   "local_title": "茜",
+   "refs": [
+    {
+     "path": "output/五场Live与MV深挖-20261227/f1280/V28_13.3.jpg",
+     "seconds": 13.3,
+     "timecode": "00:00:13.3",
+     "width": 1280,
+     "height": 720,
+     "source": "12 月深挖研究截图",
+     "sha256": "fbd42561e5384397493b3650d44f5546f37c432de5fc6d61a5e48d3fbba376ac",
+     "caption": "高窗漏下数道斜光，桌椅和坐着的人都沉入灰褐阴影。"
+    },
+    {
+     "path": "output/五场Live与MV深挖-20261227/f1280/V28_186.1.jpg",
+     "seconds": 186.1,
+     "timecode": "00:03:06.1",
+     "width": 1280,
+     "height": 720,
+     "source": "12 月深挖研究截图",
+     "sha256": "5a9c8c007547bf4b7027ed49e217188349d4d14d998874064885471871981299",
+     "caption": "俯看两张木桌，左下人物面前有杯子和打字机，右侧大片地面空着。"
+    }
+   ],
+   "medium": "厚涂色块感的室内绘画",
+   "palette": "灰绿褐色压住整体，光线只挑亮桌边、窗棂和一小块黄。",
+   "composition": "斜光穿过重复窗格，俯视时用两张错位桌面夹出空地。",
+   "strokes": "人物面孔和家具轮廓都由短方笔搭成，亮暗交界保留参差的笔头。",
+   "transfer": "用有限的灰绿褐色画旧印刷铺，把一块亮纸作为定位点，远处只画机器大形。",
+   "avoid": "少用均匀描边和全图磨砂，笔触要跟着桌面与窗框的方向走。",
+   "family": "厚涂与色面",
+   "kind": "MV",
+   "peers": [
+    "S29"
+   ]
+  },
+  {
+   "id": "V29",
+   "title": "藍二乗",
+   "local_title": "蓝二乘",
+   "refs": [
+    {
+     "path": "output/五场Live与MV深挖-20261227/f1280/V29_29.3.jpg",
+     "seconds": 29.3,
+     "timecode": "00:00:29.3",
+     "width": 1280,
+     "height": 720,
+     "source": "12 月深挖研究截图",
+     "sha256": "fcd9acd0ed79b20c950f974af378e80c6861cf4d0c05a347f344079d835ec714",
+     "caption": "白衣背影站在亮窗前，左侧台灯与窗棂形成折线。"
+    },
+    {
+     "path": "output/五场Live与MV深挖-20261227/f1280/V29_132.0.jpg",
+     "seconds": 132.0,
+     "timecode": "00:02:12.0",
+     "width": 1280,
+     "height": 720,
+     "source": "12 月深挖研究截图",
+     "sha256": "8307b7c596906a5860ac3fd65686446c0828a5b702a71d876ac49c8f07b851f5",
+     "caption": "暖灯下双手交握，笔和散开的白纸铺在深色桌面上。"
+    }
+   ],
+   "medium": "实拍室内与手部近景",
+   "palette": "冷白窗光把衣服压成浅蓝灰，暖灯在手背和纸上留下金色亮面。",
+   "composition": "一幅从背后看整个人，另一幅用手臂、纸和笔尖构成窄三角。",
+   "strokes": "衬衫褶皱、木纹和笔杆高光都来自物体表面，边缘随焦距有虚实。",
+   "transfer": "同一件白衬衫分别在清晨窗下与夜间工作灯下取景，用袖口连接两次手工操作。",
+   "avoid": "别把白色全部推到过曝，也不要照录纸上字句来代替画面信息。",
+   "family": "局部与质感",
+   "kind": "MV",
+   "peers": [
+    "V04",
+    "A03"
+   ],
+   "aliases": [
+    "蓝二乘",
+    "方瓶",
+    "蓝墨水",
+    "墨瓶",
+    "tsuki-yo",
+    "木盒",
+    "首专",
+    "信纸"
+   ]
+  },
+  {
+   "id": "V30",
+   "title": "へび",
+   "local_title": "蛇",
+   "refs": [
+    {
+     "path": "output/五场Live与MV深挖-20261227/f1280/V30_60.4.jpg",
+     "seconds": 60.4,
+     "timecode": "00:01:00.4",
+     "width": 1280,
+     "height": 720,
+     "source": "12 月深挖研究截图",
+     "sha256": "7751ffd18fc31f8389b164aee69786dee89beb39826b059e3b4fd91a4e7c37b4",
+     "caption": "白色双人剪影围出一团浅蓝色，四肢沿着画面旋转。"
+    },
+    {
+     "path": "output/五场Live与MV深挖-20261227/f1280/V30_211.5.jpg",
+     "seconds": 211.5,
+     "timecode": "00:03:31.5",
+     "width": 1280,
+     "height": 720,
+     "source": "12 月深挖研究截图",
+     "sha256": "16a5c2462c0c9aab468ebcb67e131865a29f3681f66d44df6a66b038de5735a6",
+     "caption": "深蓝底上，密集白点勾出眼睑、脸颊和手指。"
+    }
+   ],
+   "medium": "蓝色擦绘与发光点线动画",
+   "palette": "前者白底浅蓝、暗部稀少，后者深靛底上只让部分轮廓发白。",
+   "composition": "两个人的斜线相扣成环，特写改用局部轮廓间的缺口补出面部。",
+   "strokes": "近看浅蓝线有多次擦过的痕迹，白点在转折处聚密，周围另有零星散点。",
+   "transfer": "画水面上两片交错的帆，白天用擦笔留白，入夜用断续灯点交代同一轮廓。",
+   "avoid": "光点不能均匀铺成背景噪声，先用稀疏轮廓检查小尺寸辨识度。",
+   "family": "暗部与点光",
+   "kind": "MV",
+   "peers": [
+    "S25"
+   ]
+  },
+  {
+   "id": "V31",
+   "title": "言って。",
+   "local_title": "说吧。",
+   "refs": [
+    {
+     "path": "output/五场Live与MV深挖-20261227/f1280/V31_14.3.jpg",
+     "seconds": 14.3,
+     "timecode": "00:00:14.3",
+     "width": 1280,
+     "height": 720,
+     "source": "12 月深挖研究截图",
+     "sha256": "a05d6f14a748b3ce7eb7813c956628eee537ae5cf9d4713938f9374d45aa54f3",
+     "caption": "白色小人站在暗楼梯口，手臂向窗边伸出，一道阴影穿过衣服。"
+    },
+    {
+     "path": "output/五场Live与MV深挖-20261227/f1280/V31_143.1.jpg",
+     "seconds": 143.1,
+     "timecode": "00:02:23.1",
+     "width": 1280,
+     "height": 720,
+     "source": "12 月深挖研究截图",
+     "sha256": "2dc2f4722974bede598bcb22e2db79210c86643c9bbedf514a5708566ca7a71a",
+     "caption": "小人躺在水泥地上，身后巨大的白形与弯曲肢体挤满右侧。"
+    }
+   ],
+   "medium": "实景感背景与简笔白色角色合成",
+   "palette": "低明度蓝灰空间里保留强烈的白形，边缘能见很细的青红色偏移。",
+   "composition": "利用狭长走廊的透视线定方向，靠遮挡和尺寸反差放入夸张形体。",
+   "strokes": "背景粗糙且局部虚化，人物只用少量深色断线和单块灰影。",
+   "transfer": "先拍空旷的楼顶，再画一只自创的折纸风筝，把地面接缝当作影子的定位线。",
+   "avoid": "别照搬白色小人和巨大生物，边缘色偏要轻，不能让轮廓看成重影。",
+   "family": "实景与线描",
+   "kind": "MV",
+   "peers": []
+  },
+  {
+   "id": "V32",
+   "title": "忘れてください",
+   "local_title": "还请忘却",
+   "refs": [
+    {
+     "path": "output/五场Live与MV深挖-20261227/f1280/V32_40.1.jpg",
+     "seconds": 40.1,
+     "timecode": "00:00:40.1",
+     "width": 1280,
+     "height": 720,
+     "source": "12 月深挖研究截图",
+     "sha256": "a460814359d0458e2a44580d6c924a77aa26d0d198c1567b1f186dac3261af9b",
+     "caption": "高处俯看有衣架、床和桌子的房间，两个人物挤在桌后。"
+    },
+    {
+     "path": "output/五场Live与MV深挖-20261227/f1280/V32_66.8.jpg",
+     "seconds": 66.8,
+     "timecode": "00:01:06.8",
+     "width": 1280,
+     "height": 720,
+     "source": "12 月深挖研究截图",
+     "sha256": "0010b323d2c9d197c58a8b68479ccf74067699e80da43da8cbb66e72db92ea58",
+     "caption": "两只手从左右围住一瓶按压瓶，背景只剩灰绿色。"
+    }
+   ],
+   "medium": "实景房间、平涂人物与物件特写混合",
+   "palette": "暖白阳光斜过木桌和床单，独立物件用灰绿底配浅粉色手。",
+   "composition": "先用高角度记下道具的位置，再把单件东西放大到两手之间。",
+   "strokes": "室内保留真实细节，人物阴影分块，特写里手缘较软而瓶身清楚。",
+   "transfer": "把工具房里的一枚卷尺单独取出，在纯色底上用双手示范长度，保持原有朝向。",
+   "avoid": "别把第二帧的灰底误作缺失背景，物件与手的比例应经得起对照。",
+   "family": "实景与线描",
+   "kind": "MV",
+   "peers": [
+    "S22"
+   ]
+  },
+  {
+   "id": "V33",
+   "title": "都落ち",
+   "local_title": "都落",
+   "refs": [
+    {
+     "path": "output/五场Live与MV深挖-20261227/f1280/V33_124.3.jpg",
+     "seconds": 124.3,
+     "timecode": "00:02:04.3",
+     "width": 1280,
+     "height": 720,
+     "source": "12 月深挖研究截图",
+     "sha256": "a48853abe7e5cfe7fd9b5d5d3ad09eea0ed1d2a7014458c28ae8dd78624891a5",
+     "caption": "粉色长衣背影立在浓绿树丛前，瀑布从肩侧露出。"
+    },
+    {
+     "path": "output/五场Live与MV深挖-20261227/f1280/V33_170.9.jpg",
+     "seconds": 170.9,
+     "timecode": "00:02:50.9",
+     "width": 1280,
+     "height": 720,
+     "source": "12 月深挖研究截图",
+     "sha256": "843ecb658cb453b97d181818a022d1b9fcabdbea6f67c5cc4ca96a74c19254d0",
+     "caption": "低角度夕阳下，手臂和宽袖在暖色天空前展开。"
+    }
+   ],
+   "medium": "实景舞动人物摄影",
+   "palette": "深绿环境衬暖粉衣料，逆光时压暗人物，让袖口透出橙红。",
+   "composition": "一幅用竖直水流呼应衣褶，另一幅用手臂的横向延伸撑开轮廓。",
+   "strokes": "林叶密而斑驳，织物有成片垂褶，逆光边缘比内部的花纹更清楚。",
+   "transfer": "在芦苇荡里拍展开渔网的动作，用一小片暖色布带标出受力方向。",
+   "avoid": "不要把摄影细节说成画笔笔触，保留手与布边的分界，避免凭衣装认人。",
+   "family": "景深与动势",
+   "kind": "MV",
+   "peers": []
+  },
+  {
+   "id": "V34",
+   "title": "アルジャーノン",
+   "local_title": "阿尔吉侬",
+   "refs": [
+    {
+     "path": "output/五场Live与MV深挖-20261227/f1280/V34_61.3.jpg",
+     "seconds": 61.3,
+     "timecode": "00:01:01.3",
+     "width": 1280,
+     "height": 720,
+     "source": "12 月深挖研究截图",
+     "sha256": "7980a3a671279e5e7c811decff645f113080122248c0e8598a74cd5048dd7a29",
+     "caption": "长茎从左下弯到右上，一串浅紫白花向下垂，头顶留有大片深蓝绿。"
+    },
+    {
+     "path": "output/五场Live与MV深挖-20261227/f1280/V34_153.3.jpg",
+     "seconds": 153.3,
+     "timecode": "00:02:33.3",
+     "width": 1280,
+     "height": 720,
+     "source": "12 月深挖研究截图",
+     "sha256": "7d74a8447cafffe3bc1ae677e950d78a783b543b56f0389e163248d8338dc962",
+     "caption": "两排大花挤出一条白色走廊，中央小形体双手撑地。"
+    }
+   ],
+   "medium": "花卉微距与实体造景感画面",
+   "palette": "第一幅冷暗底上一串绿茎受光，第二幅让玫红、粉、黄团聚在白底两侧。",
+   "composition": "单枝用弧线串起间距，花墙则靠近大远小把视线压向消失点。",
+   "strokes": "花瓣的折痕和透光边缘清楚，中央小形体保留粗糙的手作表面。",
+   "transfer": "用不同尺寸的贝壳先排成一条弧线，再从低处拍成两侧高墙，中间留一枚小石。",
+   "avoid": "不要仅靠放大花朵做尺度错觉，须保留小参照物和接地影。静帧无法确认制作工艺。",
+   "family": "局部与质感",
+   "kind": "MV",
+   "peers": [
+    "S16"
+   ]
+  },
+  {
+   "id": "V35",
+   "title": "雨とカプチーノ",
+   "local_title": "雨和卡布奇诺",
+   "refs": [
+    {
+     "path": "output/mv-refresh-20261003-work/native/V35-C007/original.png",
+     "seconds": 111.004,
+     "timecode": "00:01:51.004",
+     "width": 3840,
+     "height": 2160,
+     "source": "10 月原尺寸解码帧",
+     "sha256": "18dafeb8d8f198dff5a69cb5d3175f4ad7d9774c57e298d15d2b7f000d08733e",
+     "caption": "浅发人物位于右半边，左侧杯子和细长餐具悬在青色几何背景前。"
+    },
+    {
+     "path": "output/五场Live与MV深挖-20261227/f1280/V35_126.9.jpg",
+     "seconds": 126.9,
+     "timecode": "00:02:06.9",
+     "width": 1280,
+     "height": 720,
+     "source": "12 月深挖研究截图",
+     "sha256": "6fc3e8791ea5ced7827376df01062228c035812650fce5e60609ce54a3585ee9",
+     "caption": "键盘沿左边竖排，手臂横穿亮黄底，几道投影向上延伸。"
+    }
+   ],
+   "medium": "无重描边的几何平涂插画",
+   "palette": "青绿、米灰与深蓝构成冷底，第二幅突然扩大明黄，肤色保持稳定。",
+   "composition": "用大斜面分割图底，单件小物平衡人物重量，琴键与手臂近乎垂直。",
+   "strokes": "外缘靠色差分开，头发只留几根细线，阴影压成一两块平面。",
+   "transfer": "画版画工作台，把滚筒斜放在色纸上，另一帧只留横向手臂和竖排试色条。",
+   "avoid": "不必照搬杯子与键盘，先看负形和节奏是否成立，再加少量细线。",
+   "family": "几何与视角",
+   "kind": "MV",
+   "peers": []
+  },
+  {
+   "id": "V36",
+   "title": "ノーチラス",
+   "local_title": "鹦鹉螺",
+   "refs": [
+    {
+     "path": "output/五场Live与MV深挖-20261227/f1280/V36_92.5.jpg",
+     "seconds": 92.5,
+     "timecode": "00:01:32.5",
+     "width": 1280,
+     "height": 720,
+     "source": "12 月深挖研究截图",
+     "sha256": "e660b7de5c13aa79b125c182dc8a5f9154e6102ebbd6a973fde66a98dcd3e204",
+     "caption": "玻璃瓶靠在左下，细小水珠铺在深蓝窗面上，浅色窗框横穿瓶身。"
+    },
+    {
+     "path": "output/五场Live与MV深挖-20261227/f1280/V36_184.9.jpg",
+     "seconds": 184.9,
+     "timecode": "00:03:04.9",
+     "width": 1280,
+     "height": 720,
+     "source": "12 月深挖研究截图",
+     "sha256": "0f227bc4176de4fb0cc0cf7016562ca8cca7318247611cc18248c30f6f1348b7",
+     "caption": "从下方向上看一艘船，深色船腹、舷窗和铆钉斜穿蓝天。"
+    }
+   ],
+   "medium": "有体积光影的物件与机械插画",
+   "palette": "靛蓝暗室靠玻璃边和瓶底的绿光定位，户外船身反光偏浅黄绿。",
+   "composition": "用直角窗框衬小瓶的弧线，再把视点移到大物下方，让长边越出画外。",
+   "strokes": "透明处靠细高光和密集小点，金属靠重复铆钉、亮面与深色底面区分。",
+   "transfer": "从车库窗边一枚反光螺帽切到仰视的天桥钢梁，以重复的小圆形连接两个尺度。",
+   "avoid": "同一种高光不能同时代表玻璃和金属，机件排列需服从透视。",
+   "family": "局部与质感",
+   "kind": "MV",
+   "peers": [
+    "A03",
+    "A04"
+   ],
+   "aliases": [
+    "鹦鹉螺",
+    "诺蒂勒斯",
+    "老城",
+    "斯德哥尔摩",
+    "巡礼",
+    "街角",
+    "琴盒",
+    "连廊",
+    "首专",
+    "艾尔玛",
+    "エルマ",
+    "瑞典"
+   ]
+  }
+ ],
+ "cases": [
+  {
+   "id": "street",
+   "nav": "老城街口",
+   "title": "首专封面与《ノーチラス》",
+   "kind": "跨专辑对照",
+   "related": [
+    "A03",
+    "A04",
+    "V36"
+   ],
+   "layout": "cover",
+   "photos": [
+    {
+     "path": "output/mg-20261130/流水线/封面壁纸调研-20261218/鹿303-官方封面图册/图/6.jpg",
+     "label": "首专封面 · だから僕は音楽を辞めた",
+     "width": 1500,
+     "height": 1500,
+     "sha256": "22b94282c58780d1957b56c4ec3eed97466390143ad94916693b9f0b39111836"
+    },
+    {
+     "path": "output/七方向试样-20261228/巡礼/鹿471/取景/V36-154.5.png",
+     "label": "ノーチラス　02:34.500",
+     "width": 3840,
+     "height": 2160,
+     "sha256": "a1bb1b84d71f9c820d6062781fe25aa89f8d1bb011e4f885a4340f2cdc8ab91c"
+    },
+    {
+     "path": "output/七方向试样-20261228/巡礼/鹿471/取景/V36-157.5.png",
+     "label": "ノーチラス　02:37.500",
+     "width": 3840,
+     "height": 2160,
+     "sha256": "ad432ebd42cae41ce9615836d4a77cefb0d1fcbfba6c9d7511447eef68366fdf"
+    }
+   ],
+   "notes": [
+    [
+     "看街道",
+     "先找左侧的铁艺悬灯和巷尾连廊，再看右边突出的墙角、小路牌和靠墙的单车。转角外沿的弧线也能对上。"
+    ],
+    [
+     "看变化",
+     "上一镜左墙亮，提琴盒的人朝右。中间切过一张文字画面。再回来时，亮处换到右墙和前景路面，人物朝左。"
+    ],
+    [
+     "判断到哪一步",
+     "街口由封面和原片相互印证。《ノーチラス》收在后作《エルマ》。路口名称据巡礼实拍交叉核对。第二次手中物看不清，无法确认是信。"
+    ]
+   ],
+   "extraTitle": "新稿 · 同一机位的两次到访",
+   "extraIntro": "非官方像素巡礼。AI 绘制街景，使用项目人物母版。访客、衣装和第二张的小照片属于二创。试着盖住标题，看街景与明暗变化是否还认得出来。",
+   "extra": [
+    {
+     "path": "output/七方向试样-20261228/巡礼/鹿471/送审/01-琴盒.png",
+     "label": "鹿471 · 01　琴盒",
+     "width": 1086,
+     "height": 1448,
+     "sha256": "88af15a713b40deb529de731ae237a62f38add1884df80a2fd262842750a5578"
+    },
+    {
+     "path": "output/七方向试样-20261228/巡礼/鹿471/送审/02-旧照片.png",
+     "label": "鹿471 · 02　旧照片",
+     "width": 1086,
+     "height": 1448,
+     "sha256": "fad5552788f94e8785b4938e3402db604f46511ef126ddde47cb3c30a7ca1faf"
+    }
+   ],
+   "further": [
+    {
+     "path": "output/七方向试样-20261228/巡礼/鹿471/取景/V36-154.092.png",
+     "label": "上轮抽样　02:34.092",
+     "width": 3840,
+     "height": 2160,
+     "sha256": "6b0465c61b15368d8e241ef117cee76720d3a2f13ad57645a48a311756f8f507"
+    },
+    {
+     "path": "output/七方向试样-20261228/巡礼/鹿471/取景/V36-156.125.png",
+     "label": "转场　02:36.125",
+     "width": 3840,
+     "height": 2160,
+     "sha256": "6bd589f2bf9e261f60e4b641cfdef6d80a4509ec8f55e8f23da53f8dc2f0dc91"
+    },
+    {
+     "path": "output/七方向试样-20261228/巡礼/鹿471/取景/V36-158.750.png",
+     "label": "抬手　02:38.750",
+     "width": 3840,
+     "height": 2160,
+     "sha256": "30b89dd297e5744918c96a8f52d744b5e5c7d4f0122bb083641d96ce7aed3259"
+    }
+   ],
+   "links": [
+    [
+     "首专发行页",
+     "https://yorushika.com/discography/detail/6/"
+    ],
+    [
+     "《エルマ》专页",
+     "https://sp.universal-music.co.jp/yorushika/elma/"
+    ],
+    [
+     "路口实拍",
+     "https://molly-2kki.hatenablog.com/entry/2025/05/18/233133"
+    ],
+    [
+     "另一份现场记录",
+     "https://note.com/bluegoat_tweet/n/n24ee50f832ed"
+    ],
+    [
+     "制作与验证",
+     "output/七方向试样-20261228/巡礼/鹿471/制作说明.md"
+    ]
+   ]
+  },
+  {
+   "id": "studio",
+   "nav": "画室陈设",
+   "title": "《左右盲》与《火星人》",
+   "kind": "跨作品对照",
+   "related": [
+    "V13",
+    "V25",
+    "S13",
+    "S26"
+   ],
+   "layout": "pair",
+   "photos": [
+    {
+     "path": "output/五场Live与MV深挖-20261227/native/V13_16.0/original.png",
+     "label": "左右盲　00:16.000",
+     "width": 3840,
+     "height": 2160,
+     "sha256": "9d610daf275eb573722f1482c23f9b399e6c88ba0b0ddb4d2f01a9225120cb7b"
+    },
+    {
+     "path": "output/五场Live与MV深挖-20261227/native/V25_126.5/original.png",
+     "label": "火星人　02:06.500",
+     "width": 3840,
+     "height": 2160,
+     "sha256": "1a5a68d60cab9a6670c9b5d9bf50723704ba6a07ae675dde1c481d52cecdbdde"
+    }
+   ],
+   "notes": [
+    [
+     "定位",
+     "从左向右看梯子和画架、双半球地图、后墙窄柜、右前景的花与玻璃瓶。"
+    ],
+    [
+     "三处差异",
+     "梯后蓝色线画与火箭海报、右下盘中果实的青绿与暗红、明窗与右墙斜向大字都可以对照。"
+    ],
+    [
+     "不能据此推断",
+     "相近布局与色差不能证明水果成熟、场景资产共用、两支 MV 有前后传关系。"
+    ]
+   ],
+   "extraTitle": "鹿470 · 两页试稿",
+   "extraIntro": "第一张先看整体，第二张核对局部。旁边保留六个时点的对照和转场检查。",
+   "extra": [
+    {
+     "path": "output/七方向试样-20261228/03画室/待验收/鹿470-01-左右盲与火星人-画室全景.png",
+     "label": "画室全景",
+     "width": 2040,
+     "height": 2720,
+     "sha256": "876d7e538be5ebfe5e15bf4701643c5a3ddd674e696836c63907ce7822ed47e5"
+    },
+    {
+     "path": "output/七方向试样-20261228/03画室/待验收/鹿470-02-左右盲与火星人-三处局部.png",
+     "label": "三处局部",
+     "width": 2040,
+     "height": 2720,
+     "sha256": "aabe6882f7058e6b5cb61b4adb4f929a1ae1635f1e3345339d1eb6174dc68f3b"
+    }
+   ],
+   "further": [
+    {
+     "path": "output/七方向试样-20261228/核查/画室/三处前后对照.jpg",
+     "label": "两镜各三处时点",
+     "width": 1164,
+     "height": 1014,
+     "sha256": "872ac48e456bc213b309abcef02a3794001a3a8936f77bfc0229b1502a3167cc"
+    },
+    {
+     "path": "output/七方向试样-20261228/核查/画室/B-转场.jpg",
+     "label": "火星人 · 逐帧转场",
+     "width": 1176,
+     "height": 753,
+     "sha256": "d3c8bb47dd3dbacffee90b39182e53750434570ecdf1526cddd8a7bc27fe1a8f"
+    }
+   ],
+   "links": [
+    [
+     "核验表",
+     "output/七方向试样-20261228/核查/画室/核查.md"
+    ],
+    [
+     "《左右盲》制作资料",
+     "https://morie-inc.com/works/lrconfusion/"
+    ],
+    [
+     "《火星人》制作资料",
+     "https://www.pics.tokyo/works/yorushika_martian/"
+    ]
+   ]
+  },
+  {
+   "id": "night",
+   "nav": "第一夜",
+   "title": "《幻燈》封面与《第一夜》",
+   "kind": "画集、影像与日杂",
+   "related": [
+    "A07",
+    "V27"
+   ],
+   "layout": "cover",
+   "photos": [
+    {
+     "path": "output/mg-20261130/流水线/封面壁纸调研-20261218/鹿303-官方封面图册/图/30.jpg",
+     "label": "幻燈 · 音乐画集封面",
+     "width": 1500,
+     "height": 1500,
+     "sha256": "76904df30284b1951e5b1a92b5a3579da7591b5cb5533a1fd26e4efafde6b7ea"
+    },
+    {
+     "path": "output/五场Live与MV深挖-20261227/f1280/V27_63.5.jpg",
+     "label": "第一夜　01:03.500",
+     "width": 1280,
+     "height": 720,
+     "sha256": "606b50594e3b005b33525566b081943ad0c3f4393dd83eda8cb7da9099b77b58"
+    },
+    {
+     "path": "output/mv-refresh-20261003-work/native/V27-C011/original.png",
+     "label": "第一夜　02:54.732",
+     "width": 3840,
+     "height": 2160,
+     "sha256": "2ecad39c6d0a6240f28e97b08d8f444a05a490f9599dfe8990e961ec85e442fe"
+    }
+   ],
+   "notes": [
+    [
+     "区分出处",
+     "《第一夜》在《幻燈》第二章，曲序 16。五盏灯来自画集封面，绿衣人影、列车和并排红椅取自 MV。"
+    ],
+    [
+     "看画法",
+     "封面用深蓝灰托住暖光，灯下垂直拖痕散进花叶。室内画用透明叠色和窄线，红椅沿窗下重复，以空位拉开人物。"
+    ],
+    [
+     "迁移到新图",
+     "可换成夜间候船厅，移动光源和座椅朝向，保留冷窗、暖光和空位的比例。保留色光关系时，也要能说清新场景发生了什么。"
+    ]
+   ],
+   "extraTitle": "鹿474 · 日杂试排与工艺校样",
+   "extraIntro": "试稿另取本机 03:05.920 的原帧。保留红椅和车窗，用画面颜色定刊头。MV 原作加藤隆。另测竖排的标点和长音符，原试稿保持不动。",
+   "extra": [
+    {
+     "path": "output/七方向试样-20261228/07工艺日杂/工程/frame.png",
+     "label": "第一夜 · 原帧 03:05.920",
+     "width": 3840,
+     "height": 2160,
+     "sha256": "54e1f6340ce2e183d1da5a4215b6afe46e6db35bafbf152d6fdf6952f3da227d"
+    },
+    {
+     "path": "output/七方向试样-20261228/07工艺日杂/送审/04-第一夜-夜鹿画報.png",
+     "label": "试稿 · 第一夜",
+     "width": 1620,
+     "height": 2160,
+     "sha256": "891e42cc79f06bdab28d293c84886f2f8c6db0f7257624d588b83ed6cf4cef17"
+    },
+    {
+     "path": "output/画风索引-20261228/工具/实测/竖排对照.png",
+     "label": "竖排 · Pango 与 HarfBuzz",
+     "width": 1120,
+     "height": 896,
+     "sha256": "5223a1d190eea35b10c3b7790c7e6391445341b9a7f794615db99d08ca57fd61"
+    }
+   ],
+   "links": [
+    [
+     "七层 SVG 源稿",
+     "output/七方向试样-20261228/07工艺日杂/工程/第一夜.svg"
+    ],
+    [
+     "画集曲序",
+     "https://yorushika.com/discography/detail/30/"
+    ],
+    [
+     "乐队官网的 MV 记录",
+     "https://yorushika.com/news/detail/11557"
+    ],
+    [
+     "画法对读",
+     "output/画风索引-20261228/专辑/来源与复现.md"
+    ],
+    [
+     "免费工具与测试",
+     "output/画风索引-20261228/工具/免费美术工具.md"
+    ]
+   ]
+  },
+  {
+   "id": "room",
+   "nav": "房间与分屏",
+   "title": "《あぶく》与《第一夜》",
+   "kind": "旧研究第 27 组订正",
+   "related": [
+    "V24",
+    "V27"
+   ],
+   "layout": "series",
+   "photos": [
+    {
+     "path": "output/五场Live与MV深挖-20261227/补证-20261228/V24_154.5.jpg",
+     "label": "あぶく　02:34.500",
+     "width": 1280,
+     "height": 720,
+     "sha256": "fc816f3b08d280dd722a38de0ff552f79a11bdd44e796df1c4c1d7d4b73324b8"
+    },
+    {
+     "path": "output/五场Live与MV深挖-20261227/补证-20261228/V24_156.5.jpg",
+     "label": "四格　02:36.500",
+     "width": 1280,
+     "height": 720,
+     "sha256": "060948f77f53c76effd9ce93dd1f0e442dac684ad336f5c595c7fdff64f3d203"
+    },
+    {
+     "path": "output/五场Live与MV深挖-20261227/补证-20261228/V24_159.0.jpg",
+     "label": "十六格　02:39.000",
+     "width": 1280,
+     "height": 720,
+     "sha256": "cab640cd4e61033516a6589cccb316e8a68cc5f9af8a3b06bf76de98b066066d"
+    },
+    {
+     "path": "output/五场Live与MV深挖-20261227/补证-20261228/V24_161.5.jpg",
+     "label": "单幅　02:41.500",
+     "width": 1280,
+     "height": 720,
+     "sha256": "3673c067de868c7100b77f70056ce8ce2166ed37a436590a514f93c7cb16f78e"
+    }
+   ],
+   "further": [
+    {
+     "path": "output/五场Live与MV深挖-20261227/补证-20261228/V27_203.0.jpg",
+     "label": "第一夜　03:23.000",
+     "width": 1280,
+     "height": 720,
+     "sha256": "44740b5b524021ae2b1f57803bdaaa78d47f22d9413462f1d61168b677fcbd52"
+    },
+    {
+     "path": "output/五场Live与MV深挖-20261227/f1280/V27_206.5.jpg",
+     "label": "四个人形　03:26.500",
+     "width": 1280,
+     "height": 720,
+     "sha256": "0c69052e30b3df4f78ab81c03073161906b79825f92057d5346e84decbe9344d"
+    },
+    {
+     "path": "output/五场Live与MV深挖-20261227/补证-20261228/V27_208.1.jpg",
+     "label": "五个人形　03:28.100",
+     "width": 1280,
+     "height": 720,
+     "sha256": "c2f96a63ae379fa75e7ae4da79c6c960c3d3be6c7c3468fc963cc36e24a14c48"
+    }
+   ],
+   "notes": [
+    [
+     "前一支",
+     "书架、碎花墙和床提供位置参照。四格、十六格里的动作各不相同。最后回到单幅。"
+    ],
+    [
+     "后一支",
+     "看下排左边的红沙发、中央的门和右侧窗帘。布置稳定，三个时点画面里依次有一、四、五个绿裙人形。"
+    ],
+    [
+     "撤回旧解读",
+     "旧图无法证明“手举起椅子”或“房间缩小”。现在比的是切分画面与重复人形。不能据此判断角色人数、拍摄比例或制作软件。"
+    ]
+   ],
+   "extraTitle": "被误读的画面",
+   "extraIntro": "第一张只见前景双手伸入。第二张可见桌椅、书架与人物，单帧无法推出房间的尺度发生了变化。",
+   "extra": [
+    {
+     "path": "output/五场Live与MV深挖-20261227/f1280/V24_207.1.jpg",
+     "label": "あぶく　03:27.100",
+     "width": 1280,
+     "height": 720,
+     "sha256": "5d5a5d399862e40672d3e0a24aa6c2f041fed73e3cf6f249273f9ac5c2d25ab8"
+    },
+    {
+     "path": "output/五场Live与MV深挖-20261227/f1280/V27_63.5.jpg",
+     "label": "第一夜　01:03.500",
+     "width": 1280,
+     "height": 720,
+     "sha256": "606b50594e3b005b33525566b081943ad0c3f4393dd83eda8cb7da9099b77b58"
+    }
+   ],
+   "links": [
+    [
+     "订正后的调研",
+     "output/五场Live与MV深挖-20261227/index.html#s27"
+    ],
+    [
+     "旧引图重查",
+     "output/七方向试样-20261228/核查/覆盖/研究图25-29.jpg"
+    ]
+   ]
+  },
+  {
+   "id": "platform",
+   "nav": "站台重现",
+   "title": "《盗作》两次出现的站台",
+   "kind": "2025 现场影像",
+   "related": [
+    "A05"
+   ],
+   "layout": "pair",
+   "photos": [
+    {
+     "path": "output/五场Live与MV深挖-20261227/native/D25_932.7/original.png",
+     "label": "バスを降りて　15:32.700",
+     "width": 4090,
+     "height": 1890,
+     "sha256": "f361157fefe347f7b4ee017c4f37babb687192f5800f86aadff9120694cf1a06"
+    },
+    {
+     "path": "output/五场Live与MV深挖-20261227/native/D25_4947.9/original.png",
+     "label": "前世　01:22:27.900",
+     "width": 4090,
+     "height": 1890,
+     "sha256": "e50db5099d5f996263c06d69614eed91bc49e54db11612a167c5b5ccabd7cdae"
+    }
+   ],
+   "notes": [
+    [
+     "看位置",
+     "两次相隔 1 小时 6 分 55.2 秒。对照白管栏杆的转折、台面下石墙的缺口、后方露绿的小方口以及前景铁轨。"
+    ],
+    [
+     "看差异",
+     "竖字有变化。下图另取同一片源的车头与空座，它们和上面两次站台出现属于四个时点。"
+    ],
+    [
+     "边界",
+     "同一段演出中的画面呼应成立。未核站名、路线和车辆身份。与《盗作》专辑共用名称，封面单独查看。"
+    ]
+   ],
+   "further": [
+    {
+     "path": "output/五场Live与MV深挖-20261227/f1280/D25_907.6.jpg",
+     "label": "车头　15:07.600",
+     "width": 1280,
+     "height": 592,
+     "sha256": "e46e9473c20bdb26f47de265c2521f777ea513fbbfc7dab0b4b868f2b64a9647"
+    },
+    {
+     "path": "output/五场Live与MV深挖-20261227/f1280/D25_4818.8.jpg",
+     "label": "空座　01:20:18.800",
+     "width": 1280,
+     "height": 592,
+     "sha256": "8d66fb3d6a8beff59823cfc4cc59e1def01812c22303ebb995860244e484099c"
+    }
+   ],
+   "links": [
+    [
+     "第 8 组镜头",
+     "output/五场Live与MV深挖-20261227/index.html#s8"
+    ]
+   ]
+  },
+  {
+   "id": "bench",
+   "nav": "长椅反例",
+   "title": "《エルマ》与《心に穴が空いた》",
+   "kind": "从椅背看两处的差异",
+   "related": [
+    "A04",
+    "V16"
+   ],
+   "layout": "cover",
+   "photos": [
+    {
+     "path": "output/mg-20261130/流水线/封面壁纸调研-20261218/鹿303-官方封面图册/图/2.jpg",
+     "label": "エルマ · 专辑封面",
+     "width": 500,
+     "height": 494,
+     "sha256": "a314359679aa1267e1f3ef35e68a8debeab3649f2c582657bf92d1374c6c66b2"
+    },
+    {
+     "path": "output/七方向试样-20261228/巡礼/鹿471/取景/V16-166.5.png",
+     "label": "心に穴が空いた　02:46.500",
+     "width": 3840,
+     "height": 2160,
+     "sha256": "ec9893fcb16b6393ca95145f993b61caa5768d66cd6043f72a84e505f58ed34a"
+    },
+    {
+     "path": "output/七方向试样-20261228/巡礼/鹿471/取景/V16-169.png",
+     "label": "同片　02:49.000",
+     "width": 3840,
+     "height": 2160,
+     "sha256": "2209bacc46870f38094e23598e0b079aeb84e812df83a70a62b08977a71e7e3a"
+    }
+   ],
+   "notes": [
+    [
+     "相似的地方",
+     "树荫、墙、长椅和坐姿让人联想到同一类记忆。"
+    ],
+    [
+     "对不上的地方",
+     "封面椅背像有两座小塔，坐面厚而起伏。MV 中木板和支架的形状不同。石墙和草地的纹理不能代替椅子的结构。"
+    ],
+    [
+     "保留用途",
+     "适合比较空位、阴影和人物材料。报道将这支 MV 定位到哥特兰岛。实地记录把封面长椅放在维斯比城墙西北端内侧。仍不能据此认定同一张长椅。"
+    ]
+   ],
+   "extraTitle": "同一支 MV 里再看一次长椅",
+   "extraIntro": "坐着人偶的近景之后，注意桌面左侧照片里的石墙、空木椅和亮色小路。可以比较人偶在座与照片里空着的位置。照片太小，无法核清是否同一件实物。",
+   "extra": [
+    {
+     "path": "output/七方向试样-20261228/核查/覆盖/V16_171.0.jpg",
+     "label": "人偶与木椅　02:51.000",
+     "width": 1280,
+     "height": 720,
+     "sha256": "0f536febd50e32301020753bbb3c6fb19b4bec70b1dd3ead6e41c0422d4e2ae6"
+    },
+    {
+     "path": "output/七方向试样-20261228/核查/覆盖/V16_178.167.jpg",
+     "label": "桌面左侧　02:58.167",
+     "width": 1280,
+     "height": 720,
+     "sha256": "2c3cc433197e4e918baba51b98e1eaa81e224497f3e20c446ff24087a5e51549"
+    },
+    {
+     "path": "output/七方向试样-20261228/核查/覆盖/V16_189.833.jpg",
+     "label": "不同时点的俯视　03:09.833",
+     "width": 1280,
+     "height": 720,
+     "sha256": "6c2548714e6318774818c06db948c10ef004d07145860fe34f92c9ac74784168"
+    }
+   ],
+   "links": [
+    [
+     "发行页",
+     "https://yorushika.com/discography/detail/2/"
+    ],
+    [
+     "维斯比现场记录",
+     "https://polaris-outdoor-blog.com/%E3%80%90%E7%B7%8F%E9%9B%86%E7%B7%A8%E3%80%91%E6%AC%A7%E5%B7%9E%E9%81%A0%E5%BE%812024%E3%82%92%E3%83%80%E3%82%A4%E3%82%B8%E3%82%A7%E3%82%B9%E3%83%88%E3%81%A7%E6%8C%AF%E3%82%8A%E8%BF%94%E3%82%8B-4/"
+    ],
+    [
+     "拍摄地报道",
+     "https://realsound.jp/2019/06/post-380155.html"
+    ],
+    [
+     "取帧说明",
+     "output/七方向试样-20261228/核查/两处补查.md"
+    ]
+   ]
+  },
+  {
+   "id": "ink",
+   "nav": "方瓶与木盒",
+   "title": "《藍二乗》和《八月、某、月明かり》",
+   "kind": "首专第 2、3 轨",
+   "related": [
+    "A03",
+    "V29",
+    "V04"
+   ],
+   "layout": "cover",
+   "photos": [
+    {
+     "path": "output/mg-20261130/流水线/封面壁纸调研-20261218/鹿303-官方封面图册/版本补证/11678-1.jpg",
+     "label": "书信木盒 · 2025 年再售商品图",
+     "width": 1023,
+     "height": 677,
+     "sha256": "2c3dcdd8aed723bd5a41d167a02557372bc82e96fcdc4d6f18102c5d1257f2b6"
+    },
+    {
+     "path": "output/七方向试样-20261228/核查/覆盖/V29_16.833.jpg",
+     "label": "藍二乗　00:16.833",
+     "width": 1280,
+     "height": 720,
+     "sha256": "256de2fca0ab53c934edd23434a44551c038ee57c08de64b4e3ff120d7fd6b7c"
+    },
+    {
+     "path": "output/七方向试样-20261228/核查/覆盖/V04_0.833.jpg",
+     "label": "八月、某、月明かり　00:00.833",
+     "width": 1280,
+     "height": 720,
+     "sha256": "1773e728a8f8b727e5fee0047d435ff062c0a286dfbb231d92a656a5bcd545f0"
+    }
+   ],
+   "notes": [
+    [
+     "看包装",
+     "首专初回木盒再现青年写给エルマ的信、歌词和沿途照片。曲序与包装由首发公告核对。左边另列的是后来再售的同名专辑套装。"
+    ],
+    [
+     "看瓶肩和标签",
+     "实拍的蓝墨水瓶标着 tsuki-yo，底部有向下的蓝色尖角。另一支画的是眼睛，三只蚂蚁分别在瓶肩和桌面两侧。"
+    ],
+    [
+     "能下的判断",
+     "适合对照同形器物在实拍和绘画中的变化。瓶子标签不同，也看不出蓝墨水被放进了木盒。"
+    ]
+   ],
+   "further": [
+    {
+     "path": "output/七方向试样-20261228/核查/覆盖/V04_60.0.jpg",
+     "label": "瓶身出现横向液面　01:00.000",
+     "width": 1280,
+     "height": 720,
+     "sha256": "d4223c75fd8675bba81b3f98da656ca9792cc0ae145e850b37afc21fd27e6aed"
+    },
+    {
+     "path": "output/七方向试样-20261228/核查/覆盖/V29_213.5.jpg",
+     "label": "手中的纸　03:33.500",
+     "width": 1280,
+     "height": 720,
+     "sha256": "ed067e1de76287ea4008677a2525db6e501ae3a39d68d16e7bd3903b9f584c39"
+    }
+   ],
+   "extraTitle": "《藍二乗》结尾的三个时点",
+   "extraIntro": "看白纸的下缘、盒盖的角度和桌面右边的蓝色瓶子，中间还穿插了树叶和云。白纸上的内容没有核清。",
+   "extra": [
+    {
+     "path": "output/七方向试样-20261228/核查/覆盖/V29_214.8.jpg",
+     "label": "纸边入盒　03:34.800",
+     "width": 1280,
+     "height": 720,
+     "sha256": "ce3e988907c942ee906f56512f00a3aa1209ef1e0ba5ad116333e65eaba62ff8"
+    },
+    {
+     "path": "output/七方向试样-20261228/核查/覆盖/V29_218.833.jpg",
+     "label": "倾斜的盒盖　03:38.833",
+     "width": 1280,
+     "height": 720,
+     "sha256": "3492d33bbf7076aeb7b777ac397dafe7256e089de9cfb95ca83ceafcb7bf614c"
+    },
+    {
+     "path": "output/七方向试样-20261228/核查/覆盖/V29_221.0.jpg",
+     "label": "白纸仍可见　03:41.000",
+     "width": 1280,
+     "height": 720,
+     "sha256": "02787662c11aaaf49e0b04f701b26fce3556bf7fabe0485142736109ce3dfe91"
+    }
+   ],
+   "links": [
+    [
+     "初回规格与曲序",
+     "https://yorushika.com/news/detail/10450"
+    ],
+    [
+     "首专发行页",
+     "https://yorushika.com/discography/detail/6/"
+    ],
+    [
+     "盖合前后",
+     "output/七方向试样-20261228/核查/两处补查.md"
+    ]
+   ]
+  },
+  {
+   "id": "shore",
+   "nav": "雨晴海岸",
+   "title": "《ただ君に晴れ》与旅行第一期",
+   "kind": "旧作回看",
+   "related": [
+    "V08",
+    "A02"
+   ],
+   "layout": "pair",
+   "photos": [
+    {
+     "path": "output/七方向试样-20261228/核查/覆盖/V08_160.333.jpg",
+     "label": "ただ君に晴れ　02:40.333",
+     "width": 1280,
+     "height": 720,
+     "sha256": "f9c96e35cb119d234768f41ce282a88f64f71117ad217602b85cb4a2d02e9928"
+    },
+    {
+     "path": "output/pixel-spots-20261124/发帖原图/03-夏-雨晴海岸.png",
+     "label": "鹿79 · 雨晴海岸　原创像素稿",
+     "width": 3840,
+     "height": 1920,
+     "sha256": "2825540be91d4b570ed58f19795ad354a30a7140e634b2e38d7165cadb312267"
+    }
+   ],
+   "notes": [
+    [
+     "地点的依据",
+     "富山县观光官网写明 MV 曾在雨晴海岸取景。女岩的辨认另有现场照片可对照。"
+    ],
+    [
+     "画面上的共同点",
+     "看主岩顶上的树、左侧的小岩群和山线。MV 的窄亮光落在海面。像素稿换成夏日蓝天、雪山和像素人物。"
+    ],
+    [
+     "过去与现在",
+     "这次补查能确认地点关联。11 月的像素稿是原创风景，不能倒推出当时按这一帧制作。"
+    ]
+   ],
+   "extraTitle": "另一张也有道口，能认成同一处吗",
+   "extraIntro": "MV 的道口两侧紧贴民房，白牌在左，红栏杆在右。旧镰仓稿画了侧向列车和大片海面。现有材料不足以把镰仓高校前标作这一镜的取景地。",
+   "extra": [
+    {
+     "path": "output/七方向试样-20261228/核查/覆盖/V08_48.167.jpg",
+     "label": "同片道口　00:48.167",
+     "width": 1280,
+     "height": 720,
+     "sha256": "7ee98d45b1d0ab3ff2de88d6c888ef6f1c6c4749f4a30d380f0ee6a9e49fb8ec"
+    },
+    {
+     "path": "output/pixel-spots-20261124/发帖原图/02-夏-镰仓高校前.png",
+     "label": "鹿79 · 镰仓高校前　原创像素稿",
+     "width": 3840,
+     "height": 1920,
+     "sha256": "ea40d88a570b9c2edd1d09e68693cad4ad66d36835ecbe3bc093222d3038767a"
+    }
+   ],
+   "links": [
+    [
+     "专辑第 7 轨",
+     "https://yorushika.com/discography/detail/7/"
+    ],
+    [
+     "富山县观光官网",
+     "https://www.info-toyama.com/articles/amaharashi-yuhei"
+    ],
+    [
+     "女岩实地记录",
+     "https://note.com/momokabeni/n/n4591487c7d24"
+    ],
+    [
+     "本机查证",
+     "output/七方向试样-20261228/核查/两处补查.md"
+    ]
+   ]
+  }
+ ]
+}
