@@ -3043,6 +3043,8 @@
     },
     {
       "id": "concert-lp-466-03",
+      "ledger_match": "concert-lp-466-03",
+      "post_folder": "output/live-photo-real-20261227/实况发布验证/HDR实况/待验收/",
       "direction": "concert-live-photos",
       "batch": "原 Live 实况第一期",
       "title": "01 前世2024 · 詩書きとコーヒー · 转身张臂",
@@ -3060,6 +3062,8 @@
     },
     {
       "id": "concert-lp-466-01",
+      "ledger_match": "concert-lp-466-01",
+      "post_folder": "output/live-photo-real-20261227/实况发布验证/HDR实况/待验收/",
       "direction": "concert-live-photos",
       "batch": "原 Live 实况第一期",
       "title": "02 月猫2024 · 月に吠える · 狼影与主唱",
@@ -3077,6 +3081,8 @@
     },
     {
       "id": "concert-lp-466-12",
+      "ledger_match": "concert-lp-466-12",
+      "post_folder": "output/live-photo-real-20261227/实况发布验证/HDR实况/待验收/",
       "direction": "concert-live-photos",
       "batch": "原 Live 实况第一期",
       "title": "03 前世2021 · 雨とカプチーノ · 鱼影穿过光束",
@@ -3094,6 +3100,8 @@
     },
     {
       "id": "concert-lp-464-05",
+      "ledger_match": "concert-lp-464-05",
+      "post_folder": "output/live-photo-real-20261227/实况发布验证/HDR实况/已入库/",
       "direction": "concert-live-photos",
       "batch": "原 Live 实况第一期",
       "title": "04 月光2022 · 歩く · 海边与剪影",
@@ -3111,6 +3119,8 @@
     },
     {
       "id": "concert-lp-462-03",
+      "ledger_match": "concert-lp-462-03",
+      "post_folder": "output/live-photo-real-20261227/实况发布验证/HDR实况/已入库/",
       "direction": "concert-live-photos",
       "batch": "原 Live 实况第一期",
       "title": "05 盗作2025 · 嘘月 · 红灯与月面",
