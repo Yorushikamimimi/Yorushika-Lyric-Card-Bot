@@ -1,6 +1,14 @@
 # Live / MV 选片与导出
 
-从仓库根目录执行。依赖 Python / Pillow、ffmpeg 和 ffprobe。所有命令只读源视频，输出目录必须是新目录；错误时保留现场并换新版本名，不清空已有成果。
+从仓库根目录执行。依赖 Python / Pillow、ffmpeg 和 ffprobe。只读源视频，新建批次，保留旧成果。先按当次要求决定交付类型，只有扩图库才走首次建库、精选和网页验证。
+
+## 原片研究和选段
+
+1. 先核实本地文件、实测时长、章节、尺寸、色彩和剪辑版本。看 [章节与旧实况索引](../../../../docs/五场Live章节与旧实况索引.tsv) 时重查源片，首章前、幕间、歌词空档、片尾都可能有信息。纯享版看不到的内容保持未知。
+2. 用等距抽样覆盖每一段，再用变化明显的镜头、低变化的长镜头和首尾补看。闪灯会制造假切点，慢动作和暗场容易漏掉。旧缓存用于寻址，重点回到当前片源复核，标清请求时间、是否看了连续画面。
+3. 先看画面发生了什么，再对照同曲异场、前后段、关联 MV 和旧稿。对照具体位置、物件、动作或布景变化。相似不证明同一地点、身份或创作意图。查衣装时按当段参照 [人物总设定](../../../../docs/人物总设定/人物总设定.md)，不靠灯色定衣色。
+4. 实况要看候选头尾外的余量，核动作是否完整、有没有突切或频闪、封面和动态各能否成立。旧入选、评分和字幕只作线索。研究和壁纸对画面的要求不同，分别记结论。未做连续回放或声音核对时不写成已定剪点。
+5. 对照 [已有调研](../../../../publish/调研/README.md)、本人留退和已用素材。保留能推翻原判断的例子。记录片源版本、时间码、证据图、创作建议及未核项。图库之外的调研输出避开一级 `manifest.json`，不触发入库。
 
 ## 首次建库
 
@@ -35,7 +43,7 @@ python3 live_wallpaper.py sample --input "/path/to/selected [Chapters].mp4" \
   --timestamps "00:08:53,00:08:55,00:08:57" --thumb-width 1280 --output output/detail-v1
 ```
 
-清晰度分数可能来自密集文字或噪点，不能代替看图。人物演唱姿态、主体位置、歌词可读性和现场感分别判断。抽样不是完整浏览四场演唱会。
+清晰度分数可能来自密集文字或噪点，不能代替看图。人物演唱姿态、主体位置、歌词可读性和现场感分别判断。交付注明抽样覆盖和漏看风险。
 
 ## 导出
 
@@ -77,7 +85,7 @@ python3 live_wallpaper.py render \
 
 ## HDR 处理
 
-当前四场均为 HLG / BT.2020。此环境 ffmpeg 无 zscale，因此使用 YCbCr→RGB、BT.2100 HLG / ST2084 PQ 解码、BT.2020→BT.709 矩阵、Hable 亮度映射和 sRGB 编码构成的 3D LUT；缩略图 33³，成品 65³。输出 PNG 明确标记 sRGB / BT.709 / full range。
+逐源检查色彩标签。按 [live_wallpaper.py](../../../../live_wallpaper.py) 的 `color_plan` 处理。HLG / PQ 的转换使用 YCbCr→RGB、BT.2100 HLG / ST2084 PQ 解码、BT.2020→BT.709 矩阵、Hable 亮度映射和 sRGB 编码构成的 3D LUT，缩略图 33³，成品 65³。SDR 不套 HDR 转换。输出以实际参数记录为准。
 
 参考：[ITU-R BT.2100-2](https://www.itu.int/dms_pubrec/itu-r/rec/bt/R-REC-BT.2100-2-201807-S!!PDF-E.pdf)、[FFmpeg tonemap 源码](https://github.com/FFmpeg/FFmpeg/blob/master/libavfilter/vf_tonemap.c)。这是可查看的 SDR 转换，不应用 Dolby Vision 动态元数据，超出 sRGB 色域会裁切。不能承诺与任意 HDR 显示器观感完全相同。
 
@@ -96,7 +104,7 @@ python3 live_wallpaper.py render \
 以下整理由Agent完成，不让用户手动执行：
 
 1. 候选清单放在 `output/<批次>/manifest.json`（一级子目录），网页不会任意递归发现深层manifest。复用已有未选候选则不用创建重复manifest。
-2. CLI默认不区分Live/MV。新MV批次需给manifest顶层写入 `"source_kind": "mv"`，并将各video的label设为真实本地曲目名；否则网页默认归为Live。按当前进度先遵守MV暂缓决定。
+2. CLI默认不区分Live/MV。获准入库的新MV批次需给manifest顶层写入 `"source_kind": "mv"`，并将各video的label设为真实本地曲目名，否则网页默认归为Live。范围看本人当次要求与[当前进度](../../../../CURRENT_PROGRESS.md)。旧 1080p MV 不批量放大，新源需重新实测选帧。
 3. 对看过原帧的候选追加 `output/selection.json`，保持旧顺序；`manifest + candidate_id`为长期定位，网页内部opaque ID不要写入长期记录。手机推荐在note写清焦点与取舍，`recommended_for`只是推荐标签，不会自动应用裁切参数。
 4. 成品用新的 `output/wallpapers-<批次>/<作品-设备>/`（MV同理）保存，检查原帧、PNG与provenance。预先导出的PNG不会自动变成网页历史成品列表；用户刷新后看到新增精选，可在现有页面选设备并导出下载。这是当前日常工作流，不需要另做App。
 5. 若需要附带全部已导出PNG的离线总览，单独维护当前总览；旧 `output/build_round2_gallery.py` 是固定目录/数字的本地批次脚本，不是通用自动索引。新增目录后要明确纳入并检查，不能盲重跑当作已更新。
