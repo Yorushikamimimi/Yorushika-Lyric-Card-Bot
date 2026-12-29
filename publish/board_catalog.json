@@ -139,7 +139,7 @@
       "name": "原 Live 实况照片",
       "tagline": "本地演出选段，手机端使用配对照片和动态文件。",
       "cover": "live-photo-real-20261227/实况首期-20261228/台历预览/鹿466-03-前世2024-詩書きとコーヒー-转身张臂.jpg",
-      "cards_hint": "五场 Live · 首期选段"
+      "cards_hint": "五场 Live · 首期五张及抖音单发《春泥棒》"
     },
     {
       "id": "shelved-live-photo",
@@ -3158,6 +3158,25 @@
       "versions": 1,
       "disposition": "待排发",
       "note": "【原Live实况01】鹿462-03，手机实况图帖。台历放小红书顺序，抖音互换前两张。发前复看。"
+    },
+    {
+      "id": "concert-lp-463-08",
+      "ledger_match": "concert-lp-463-08",
+      "post_folder": "output/live-photo-real-20261227/实况发布验证/HDR实况/已入库/",
+      "direction": "concert-live-photos",
+      "batch": "原 Live 实况 · 抖音单发",
+      "title": "前世2024 · 春泥棒 · 花树与掌声",
+      "live": "前世2024",
+      "song": "春泥棒",
+      "tc": 4736.236,
+      "card": "鹿463",
+      "media": "live-photo-real-20261227/实况发布验证/原声视频/已入库/鹿463-08-前世2024-春泥棒-花树与掌声.mp4",
+      "alt_media": [
+        "live-photo-real-20261227/实况发布验证/HDR实况/已入库/鹿463-08-前世2024-春泥棒-花树与掌声.JPG"
+      ],
+      "versions": 1,
+      "disposition": "已发布",
+      "note": "【原Live春泥棒单发】鹿463-08，12-29 仅抖音。实况原件为同名 HDR 配对照片和 MOV，日历用原声 MP4 预览。第 15 组第 4 张，后续抖音排期查重。"
     },
     {
       "id": "livephoto-01",
