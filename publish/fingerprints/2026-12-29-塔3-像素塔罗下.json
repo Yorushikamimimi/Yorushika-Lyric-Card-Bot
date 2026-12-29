@@ -1,0 +1,231 @@
+{
+  "date": "2026-12-29",
+  "post": "塔3-像素塔罗下",
+  "output_dir": "~/Pictures/发布/20261229-夜鹿",
+  "items": [
+    {
+      "platform": "小红书",
+      "work_id": "tarot-19-sun",
+      "file": "01-XIX太阳-晴る.png",
+      "source": "output/pixel-tarot-20261124/发帖原图-塔3/05-XIX太阳-晴る.png",
+      "code": 1311,
+      "k": 6,
+      "lossless_acc": 1.0,
+      "jpeg75_acc": 1.0,
+      "sha256": "5ae6c6896d4ae80aa85234a2bda65438e560888e061ef752d6ebb055d9af08d3",
+      "source_sha256": "8179556680982130d3e7d02250b883b70f52a69d2d429207ea7fe80f7f34f931",
+      "size": [
+        1080,
+        1440
+      ]
+    },
+    {
+      "platform": "小红书",
+      "work_id": "tarot-15-devil",
+      "file": "02-XV恶魔-昼鳶.png",
+      "source": "output/pixel-tarot-20261124/发帖原图-塔3/01-XV恶魔-昼鳶.png",
+      "code": 1311,
+      "k": 6,
+      "lossless_acc": 1.0,
+      "jpeg75_acc": 1.0,
+      "sha256": "a66fcad3d7e4fcb43b1333eb9bbf54dfb520f717cfc1660b43521ff3dc494c01",
+      "source_sha256": "417ecd8433192d51b7db5f71e51bd433664d0ed023c5e5ca62260b7e1dc7f44c",
+      "size": [
+        1080,
+        1440
+      ]
+    },
+    {
+      "platform": "小红书",
+      "work_id": "tarot-16-tower",
+      "file": "03-XVI高塔-盗作.png",
+      "source": "output/pixel-tarot-20261124/发帖原图-塔3/02-XVI高塔-盗作.png",
+      "code": 1311,
+      "k": 6,
+      "lossless_acc": 1.0,
+      "jpeg75_acc": 1.0,
+      "sha256": "7c5cfdc2ec6e04f1002bf91514690d26b3f511e5046f88d732326ce86dba7c4d",
+      "source_sha256": "f8fb06d8c9e102c670cc07e40aa50f56adaf030e4b4f7073bc1e86a7844d6caa",
+      "size": [
+        1080,
+        1440
+      ]
+    },
+    {
+      "platform": "小红书",
+      "work_id": "tarot-17-star",
+      "file": "04-XVII星星-アポリア.png",
+      "source": "output/pixel-tarot-20261124/发帖原图-塔3/03-XVII星星-アポリア.png",
+      "code": 1311,
+      "k": 6,
+      "lossless_acc": 1.0,
+      "jpeg75_acc": 1.0,
+      "sha256": "434812653306d2e9dcc1d07b5ba5d1c9d077dddbe49578a0c740577669729c24",
+      "source_sha256": "00559212af403fe8e9459ac10286b981c0a004dd107cd0a8f7c3e59cc6073199",
+      "size": [
+        1080,
+        1440
+      ]
+    },
+    {
+      "platform": "小红书",
+      "work_id": "tarot-18-moon",
+      "file": "05-XVIII月亮-月に吠える.png",
+      "source": "output/pixel-tarot-20261124/发帖原图-塔3/04-XVIII月亮-月に吠える.png",
+      "code": 1311,
+      "k": 6,
+      "lossless_acc": 1.0,
+      "jpeg75_acc": 1.0,
+      "sha256": "5ce24b180fc6f19afeb026181614142cf5080d38a4352520c78950736dcc2b78",
+      "source_sha256": "10727fc3f121286fedf4e16b0d0f84891d5ccffcd611bdf728fbd1fde6d2acf4",
+      "size": [
+        1080,
+        1440
+      ]
+    },
+    {
+      "platform": "小红书",
+      "work_id": "tarot-20-judgement",
+      "file": "06-XX审判-ノーチラス.png",
+      "source": "output/pixel-tarot-20261124/发帖原图-塔3/06-XX审判-ノーチラス.png",
+      "code": 1311,
+      "k": 6,
+      "lossless_acc": 1.0,
+      "jpeg75_acc": 1.0,
+      "sha256": "0fe5a9f761c93a19030342f5ae8225936cbf9ce370e755e64b90502f6ee187ab",
+      "source_sha256": "97607a0081280c7996a8abcd8655a52ad9b885a4e5cc6bcf2c1e9fe9363e2919",
+      "size": [
+        1080,
+        1440
+      ]
+    },
+    {
+      "platform": "小红书",
+      "work_id": "tarot-21-world",
+      "file": "07-XXI世界-エイミー.png",
+      "source": "output/pixel-tarot-20261124/发帖原图-塔3/07-XXI世界-エイミー.png",
+      "code": 1311,
+      "k": 6,
+      "lossless_acc": 1.0,
+      "jpeg75_acc": 1.0,
+      "sha256": "a1f6542029b50cca190849bb1540969e16a2208a71896191710f15df517dad4f",
+      "source_sha256": "60375a88aa4d4a91659a18f1ab97bde327b83980b2330b4be39f0d5663a43bb5",
+      "size": [
+        1080,
+        1440
+      ]
+    },
+    {
+      "platform": "抖音",
+      "work_id": "tarot-18-moon",
+      "file": "01-XVIII月亮-月に吠える.png",
+      "source": "output/pixel-tarot-20261124/发帖原图-塔3/04-XVIII月亮-月に吠える.png",
+      "code": 1312,
+      "k": 6,
+      "lossless_acc": 1.0,
+      "jpeg75_acc": 1.0,
+      "sha256": "db197bc5e349ba56dac0f8735167db9a9381ef48d194a7285e74939b1051a8d9",
+      "source_sha256": "10727fc3f121286fedf4e16b0d0f84891d5ccffcd611bdf728fbd1fde6d2acf4",
+      "size": [
+        1080,
+        1440
+      ]
+    },
+    {
+      "platform": "抖音",
+      "work_id": "tarot-15-devil",
+      "file": "02-XV恶魔-昼鳶.png",
+      "source": "output/pixel-tarot-20261124/发帖原图-塔3/01-XV恶魔-昼鳶.png",
+      "code": 1312,
+      "k": 6,
+      "lossless_acc": 1.0,
+      "jpeg75_acc": 1.0,
+      "sha256": "a05ba1cf3a8bbd05937836f05d0956f6de5296f4eb94f522ee087f82b4b39c8c",
+      "source_sha256": "417ecd8433192d51b7db5f71e51bd433664d0ed023c5e5ca62260b7e1dc7f44c",
+      "size": [
+        1080,
+        1440
+      ]
+    },
+    {
+      "platform": "抖音",
+      "work_id": "tarot-16-tower",
+      "file": "03-XVI高塔-盗作.png",
+      "source": "output/pixel-tarot-20261124/发帖原图-塔3/02-XVI高塔-盗作.png",
+      "code": 1312,
+      "k": 6,
+      "lossless_acc": 1.0,
+      "jpeg75_acc": 1.0,
+      "sha256": "bcd3031a6f85f792008135b147a0d48101bea8c33181a12af7147795ec179dc5",
+      "source_sha256": "f8fb06d8c9e102c670cc07e40aa50f56adaf030e4b4f7073bc1e86a7844d6caa",
+      "size": [
+        1080,
+        1440
+      ]
+    },
+    {
+      "platform": "抖音",
+      "work_id": "tarot-17-star",
+      "file": "04-XVII星星-アポリア.png",
+      "source": "output/pixel-tarot-20261124/发帖原图-塔3/03-XVII星星-アポリア.png",
+      "code": 1312,
+      "k": 6,
+      "lossless_acc": 1.0,
+      "jpeg75_acc": 1.0,
+      "sha256": "e5183bdfc9ee4c30a6ecc1ca00d960a8a50e6dccd8229a1eace55864e9031e22",
+      "source_sha256": "00559212af403fe8e9459ac10286b981c0a004dd107cd0a8f7c3e59cc6073199",
+      "size": [
+        1080,
+        1440
+      ]
+    },
+    {
+      "platform": "抖音",
+      "work_id": "tarot-19-sun",
+      "file": "05-XIX太阳-晴る.png",
+      "source": "output/pixel-tarot-20261124/发帖原图-塔3/05-XIX太阳-晴る.png",
+      "code": 1312,
+      "k": 6,
+      "lossless_acc": 1.0,
+      "jpeg75_acc": 1.0,
+      "sha256": "4cccda04caa6376f07edf5c19fcef4aa905ea38502f69779e11017609b98e759",
+      "source_sha256": "8179556680982130d3e7d02250b883b70f52a69d2d429207ea7fe80f7f34f931",
+      "size": [
+        1080,
+        1440
+      ]
+    },
+    {
+      "platform": "抖音",
+      "work_id": "tarot-20-judgement",
+      "file": "06-XX审判-ノーチラス.png",
+      "source": "output/pixel-tarot-20261124/发帖原图-塔3/06-XX审判-ノーチラス.png",
+      "code": 1312,
+      "k": 6,
+      "lossless_acc": 1.0,
+      "jpeg75_acc": 1.0,
+      "sha256": "4de9a32ed2c8beec3b44055c9c22e8e07fc465fcf63651768e8ba3260d6eb377",
+      "source_sha256": "97607a0081280c7996a8abcd8655a52ad9b885a4e5cc6bcf2c1e9fe9363e2919",
+      "size": [
+        1080,
+        1440
+      ]
+    },
+    {
+      "platform": "抖音",
+      "work_id": "tarot-21-world",
+      "file": "07-XXI世界-エイミー.png",
+      "source": "output/pixel-tarot-20261124/发帖原图-塔3/07-XXI世界-エイミー.png",
+      "code": 1312,
+      "k": 6,
+      "lossless_acc": 1.0,
+      "jpeg75_acc": 1.0,
+      "sha256": "98d758d9b92fab04712953b51c939393b4bf411caabd73f84d96da8e04cb616d",
+      "source_sha256": "60375a88aa4d4a91659a18f1ab97bde327b83980b2330b4be39f0d5663a43bb5",
+      "size": [
+        1080,
+        1440
+      ]
+    }
+  ]
+}

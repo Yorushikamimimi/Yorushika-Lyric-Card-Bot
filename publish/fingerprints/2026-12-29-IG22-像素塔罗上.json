@@ -1,0 +1,135 @@
+{
+  "date": "2026-12-29",
+  "post": "IG22-像素塔罗上",
+  "output_dir": "~/Pictures/发布/20261229-夜鹿",
+  "items": [
+    {
+      "platform": "Instagram",
+      "work_id": "tarot-00-back",
+      "file": "01-牌背-月与鹿角星盘.png",
+      "source": "output/pixel-tarot-20261124/发帖原图-塔1/01-牌背-月与鹿角星盘.png",
+      "code": 1293,
+      "k": 6,
+      "lossless_acc": 1.0,
+      "jpeg75_acc": 1.0,
+      "sha256": "53ce1cee74df96d52be94fe2fa8a5d61f353cacaa3749445d4500d8e010d547d",
+      "source_sha256": "a805fa33cae9d04d2cf685be43290cf44db7a40c16ec3fa7e4b49d7d0bb8d710",
+      "size": [
+        1080,
+        1440
+      ]
+    },
+    {
+      "platform": "Instagram",
+      "work_id": "tarot-00-fool",
+      "file": "02-0愚者-ブレーメン.png",
+      "source": "output/pixel-tarot-20261124/发帖原图-塔1/02-0愚者-ブレーメン.png",
+      "code": 1293,
+      "k": 6,
+      "lossless_acc": 1.0,
+      "jpeg75_acc": 1.0,
+      "sha256": "287d720cf81a10a2c34979dcbe5a2b8860efa56a42459feadbd67dff1e457932",
+      "source_sha256": "d747f6eae767e789b03afb819e5ff6d99d150372707f6c1f4588a0a1045ec07e",
+      "size": [
+        1080,
+        1440
+      ]
+    },
+    {
+      "platform": "Instagram",
+      "work_id": "tarot-01-magician",
+      "file": "03-I魔术师-テレパス.png",
+      "source": "output/pixel-tarot-20261124/发帖原图-塔1/03-I魔术师-テレパス.png",
+      "code": 1293,
+      "k": 6,
+      "lossless_acc": 1.0,
+      "jpeg75_acc": 1.0,
+      "sha256": "76d50a73b359984429eaf78e8dfedee385d0f373a841fb8147b06ed3c1b7e732",
+      "source_sha256": "e0a7f4f46d91ca71417cc27d066957aa12b6722801b5855500d100d770d63888",
+      "size": [
+        1080,
+        1440
+      ]
+    },
+    {
+      "platform": "Instagram",
+      "work_id": "tarot-02-priestess",
+      "file": "04-II女祭司-嘘月.png",
+      "source": "output/pixel-tarot-20261124/发帖原图-塔1/04-II女祭司-嘘月.png",
+      "code": 1293,
+      "k": 6,
+      "lossless_acc": 1.0,
+      "jpeg75_acc": 1.0,
+      "sha256": "e5a864aeeac9d297d2471921ae1b6d79e2c40fd40f8a44e18191e2d0e5800037",
+      "source_sha256": "eff1435ecc164b2931f994595880c95e83b7b051e837caf85d8b3d80b6c3baa3",
+      "size": [
+        1080,
+        1440
+      ]
+    },
+    {
+      "platform": "Instagram",
+      "work_id": "tarot-03-empress",
+      "file": "05-III女帝-忘れてください.png",
+      "source": "output/pixel-tarot-20261124/发帖原图-塔1/05-III女帝-忘れてください.png",
+      "code": 1293,
+      "k": 6,
+      "lossless_acc": 1.0,
+      "jpeg75_acc": 1.0,
+      "sha256": "dd8989a7b5939373d0919c92e9b06c0ff9fae11f9baecfcffa42f96bdf6f8449",
+      "source_sha256": "805597a321bbf61c47ef9d04bce56630c73371905d6878a88d862318f427bba7",
+      "size": [
+        1080,
+        1440
+      ]
+    },
+    {
+      "platform": "Instagram",
+      "work_id": "tarot-04-emperor",
+      "file": "06-IV皇帝-神様のダンス.png",
+      "source": "output/pixel-tarot-20261124/发帖原图-塔1/06-IV皇帝-神様のダンス.png",
+      "code": 1293,
+      "k": 6,
+      "lossless_acc": 1.0,
+      "jpeg75_acc": 1.0,
+      "sha256": "ef04acce31ca68ad5bf3704a0a628613881aab854e17e6009f10c615aa85a28e",
+      "source_sha256": "0760784feb8c2b7f4e548318c01b2a71f55c2114303a161ce7702735cf8e7787",
+      "size": [
+        1080,
+        1440
+      ]
+    },
+    {
+      "platform": "Instagram",
+      "work_id": "tarot-05-hierophant",
+      "file": "07-V教皇-ヒッチコック.png",
+      "source": "output/pixel-tarot-20261124/发帖原图-塔1/07-V教皇-ヒッチコック.png",
+      "code": 1293,
+      "k": 6,
+      "lossless_acc": 1.0,
+      "jpeg75_acc": 1.0,
+      "sha256": "109fa6851606e22ce63a3f10d1dac855384092ac3223701ca464aedbde0ab099",
+      "source_sha256": "d632ac1647014f8744bdb317c6abfae18c078c2dc9b3f952e77013417f767855",
+      "size": [
+        1080,
+        1440
+      ]
+    },
+    {
+      "platform": "Instagram",
+      "work_id": "tarot-06-lovers",
+      "file": "08-VI恋人-雨とカプチーノ.png",
+      "source": "output/pixel-tarot-20261124/发帖原图-塔1/08-VI恋人-雨とカプチーノ.png",
+      "code": 1293,
+      "k": 6,
+      "lossless_acc": 1.0,
+      "jpeg75_acc": 1.0,
+      "sha256": "f6d368ac87fb16ef17b2fc36c9698ed16aea417ae95069d2eef2e0bb901960e7",
+      "source_sha256": "6b8967f584eeabf89605c13cb4739de9756d6ce58f2c6f610e2087a9def94685",
+      "size": [
+        1080,
+        1440
+      ]
+    }
+  ]
+}

@@ -933,7 +933,8 @@
       "disposition": "待排发",
       "versions": 3,
       "note": "【前世最终章】本人确认收尾帖，发完停更。",
-      "ledger_match": "rpg-l325-01"
+      "ledger_match": "rpg-l325-01",
+      "post_folder": "~/Pictures/发布/20261229-夜鹿/X/"
     },
     {
       "id": "rpg-l325-02",
@@ -945,7 +946,8 @@
       "disposition": "待排发",
       "versions": 3,
       "note": "【前世最终章】本人确认收尾帖，发完停更。",
-      "ledger_match": "rpg-l325-02"
+      "ledger_match": "rpg-l325-02",
+      "post_folder": "~/Pictures/发布/20261229-夜鹿/X/"
     },
     {
       "id": "rpg-l325-03",
@@ -957,7 +959,8 @@
       "disposition": "待排发",
       "versions": 3,
       "note": "【前世最终章】本人确认收尾帖，发完停更。",
-      "ledger_match": "rpg-l325-03"
+      "ledger_match": "rpg-l325-03",
+      "post_folder": "~/Pictures/发布/20261229-夜鹿/X/"
     },
     {
       "id": "rpg-l325-04",
@@ -969,7 +972,8 @@
       "disposition": "待排发",
       "versions": 3,
       "note": "【前世最终章】本人确认收尾帖，发完停更。",
-      "ledger_match": "rpg-l325-04"
+      "ledger_match": "rpg-l325-04",
+      "post_folder": "~/Pictures/发布/20261229-夜鹿/X/"
     },
     {
       "id": "rpg-l325-05",
@@ -981,7 +985,8 @@
       "disposition": "待排发",
       "versions": 3,
       "note": "【前世最终章】本人确认收尾帖，发完停更。",
-      "ledger_match": "rpg-l325-05"
+      "ledger_match": "rpg-l325-05",
+      "post_folder": "~/Pictures/发布/20261229-夜鹿/X/"
     },
     {
       "id": "rpg-l325-06",
@@ -993,7 +998,8 @@
       "disposition": "待排发",
       "versions": 3,
       "note": "【前世最终章】本人确认收尾帖，发完停更。",
-      "ledger_match": "rpg-l325-06"
+      "ledger_match": "rpg-l325-06",
+      "post_folder": "~/Pictures/发布/20261229-夜鹿/X/"
     },
     {
       "id": "rpg-l325-07",
@@ -1005,7 +1011,8 @@
       "disposition": "待排发",
       "versions": 3,
       "note": "【前世最终章】本人确认收尾帖，发完停更。",
-      "ledger_match": "rpg-l325-07"
+      "ledger_match": "rpg-l325-07",
+      "post_folder": "~/Pictures/发布/20261229-夜鹿/X/"
     },
     {
       "id": "rpg-l325-08",
@@ -1017,7 +1024,8 @@
       "disposition": "待排发",
       "versions": 3,
       "note": "【前世最终章】本人确认收尾帖，发完停更。",
-      "ledger_match": "rpg-l325-08"
+      "ledger_match": "rpg-l325-08",
+      "post_folder": "~/Pictures/发布/20261229-夜鹿/X/"
     },
     {
       "id": "rpg-l80-1",
@@ -1672,7 +1680,8 @@
       "versions": 1,
       "disposition": "待排发",
       "note": "【塔-1】 144×216 B尺寸；旧11张已出帖夹，待按23张整套决定分上/下或全发并重导出",
-      "ledger_match": "tarot-00-back"
+      "ledger_match": "tarot-00-back",
+      "post_folder": "~/Pictures/发布/20261229-夜鹿/Instagram/"
     },
     {
       "id": "tarot-00-fool",
@@ -1926,7 +1935,9 @@
       "media": "pixel-tarot-20261124/待验收-鹿86/鹿86-20_devil-恶魔.png",
       "versions": 1,
       "disposition": "待排发",
-      "note": "【塔-3】 强配曲；34色"
+      "note": "【塔-3】 强配曲；34色",
+      "post_folder": "~/Pictures/发布/20261229-夜鹿/",
+      "ledger_match": "tarot-15-devil"
     },
     {
       "id": "tarot-16-tower",
@@ -1940,7 +1951,9 @@
       "media": "pixel-tarot-20261124/待验收-鹿77/鹿77-01-高塔-单张.png",
       "versions": 1,
       "disposition": "待排发",
-      "note": "【塔-3】 中配曲；两侧掉落乐谱纸与磁带，无人构图"
+      "note": "【塔-3】 中配曲；两侧掉落乐谱纸与磁带，无人构图",
+      "post_folder": "~/Pictures/发布/20261229-夜鹿/",
+      "ledger_match": "tarot-16-tower"
     },
     {
       "id": "tarot-17-star",
@@ -1954,7 +1967,9 @@
       "media": "pixel-tarot-20261124/待验收-鹿78/鹿78-10_star-星星.png",
       "versions": 1,
       "disposition": "待排发",
-      "note": "【塔-3】 鹿81已改强配曲《アポリア》，星空水面符号高度相通"
+      "note": "【塔-3】 鹿81已改强配曲《アポリア》，星空水面符号高度相通",
+      "post_folder": "~/Pictures/发布/20261229-夜鹿/",
+      "ledger_match": "tarot-17-star"
     },
     {
       "id": "tarot-18-moon",
@@ -1968,7 +1983,9 @@
       "media": "pixel-tarot-20261124/发帖原图/10-XVIII月亮.png",
       "versions": 9,
       "disposition": "待排发",
-      "note": "【塔-3】 强配曲；狼参考图考据重画至第9版去红嘴缝通过"
+      "note": "【塔-3】 强配曲；狼参考图考据重画至第9版去红嘴缝通过",
+      "post_folder": "~/Pictures/发布/20261229-夜鹿/",
+      "ledger_match": "tarot-18-moon"
     },
     {
       "id": "tarot-19-sun",
@@ -1982,7 +1999,9 @@
       "media": "pixel-tarot-20261124/发帖原图/11-XIX太阳.png",
       "versions": 2,
       "disposition": "待排发",
-      "note": "【塔-3】 强配曲；前世红裙特写 suis"
+      "note": "【塔-3】 强配曲；前世红裙特写 suis",
+      "post_folder": "~/Pictures/发布/20261229-夜鹿/",
+      "ledger_match": "tarot-19-sun"
     },
     {
       "id": "tarot-20-judgement",
@@ -1996,7 +2015,9 @@
       "media": "pixel-tarot-20261124/待验收-鹿86/鹿86-21_judgement-审判.png",
       "versions": 1,
       "disposition": "待排发",
-      "note": "【塔-3】 强配曲；41色"
+      "note": "【塔-3】 强配曲；41色",
+      "post_folder": "~/Pictures/发布/20261229-夜鹿/",
+      "ledger_match": "tarot-20-judgement"
     },
     {
       "id": "tarot-21-world",
@@ -2010,7 +2031,9 @@
       "media": "pixel-tarot-20261124/待验收-鹿86/鹿86-22_world-世界.png",
       "versions": 1,
       "disposition": "待排发",
-      "note": "【塔-3】 强配曲；42色；23张至此满编"
+      "note": "【塔-3】 强配曲；42色；23张至此满编",
+      "post_folder": "~/Pictures/发布/20261229-夜鹿/",
+      "ledger_match": "tarot-21-world"
     },
     {
       "id": "spot-01",
