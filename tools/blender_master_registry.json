@@ -1,0 +1,1060 @@
+{
+  "schema_version": 1,
+  "source_doc": "docs/资产索引.md#3.1",
+  "blender_bin": "/Applications/Blender.app/Contents/MacOS/Blender",
+  "scanned_at": "2026-12-30T09:56:43+08:00",
+  "count": 8,
+  "masters": [
+    {
+      "id": "鹿403",
+      "tour": "2021-zense",
+      "tour_cn": "前世2021",
+      "scene_name": "前世 2021 · 八景岛大水槽",
+      "blend_path": "output/Blender写实壁纸-20261224/鹿403-前世2021大水槽/工程/鹿403.blend",
+      "file_size_mb": 1.443,
+      "note": "鹿442 返修2 另有场馆新机位脚本",
+      "blender_version": "5.2.6",
+      "scene_title": "Scene",
+      "engine": "CYCLES",
+      "render_resolution": {
+        "width": 2560,
+        "height": 1440,
+        "percentage": 100
+      },
+      "active_camera": "Cam_Desktop",
+      "objects_count": 3786,
+      "mesh_count": 3719,
+      "lights_count": 23,
+      "lights_by_type": {
+        "SPOT": 6,
+        "POINT": 3,
+        "AREA": 14
+      },
+      "materials_count": 37,
+      "materials": [
+        "acrylic_edge",
+        "acrylic_wall",
+        "baffle",
+        "baffle_rim",
+        "black_gloss",
+        "black_matte",
+        "bubble",
+        "cable",
+        "chrome",
+        "cymbal_brass",
+        "dark_steel",
+        "deep_water",
+        "drum_head",
+        "drum_shell",
+        "guitar_electric",
+        "guitar_neck",
+        "guitar_top",
+        "ink",
+        "lamp_warm",
+        "led_amber",
+        "led_cyan",
+        "led_red",
+        "led_white",
+        "manta",
+        "paper",
+        "red_panel",
+        "reef",
+        "round_deck",
+        "sardine",
+        "sil_body",
+        "sil_dress",
+        "sil_hair",
+        "stage_wood",
+        "stand_metal",
+        "water_volume",
+        "wet_rock",
+        "white_key"
+      ],
+      "collections": [
+        {
+          "name": "Scene Collection",
+          "depth": 0,
+          "objects_direct": 0,
+          "objects_total": 3786,
+          "children": [
+            "Col_Empty",
+            "Col_Silhouette"
+          ]
+        },
+        {
+          "name": "Col_Empty",
+          "depth": 1,
+          "objects_direct": 3777,
+          "objects_total": 3777,
+          "children": []
+        },
+        {
+          "name": "Col_Silhouette",
+          "depth": 1,
+          "objects_direct": 9,
+          "objects_total": 9,
+          "children": []
+        }
+      ],
+      "cameras": [
+        {
+          "name": "Cam_Desktop",
+          "is_active": true,
+          "location": [
+            0.0,
+            -9.0,
+            3.6
+          ],
+          "rotation_deg": [
+            90.0,
+            0.0,
+            0.0
+          ],
+          "lens_mm": 32.0,
+          "camera_type": "PERSP",
+          "clip_start": 0.1,
+          "clip_end": 1000.0
+        }
+      ]
+    },
+    {
+      "id": "鹿410",
+      "tour": "2022-gekkou",
+      "tour_cn": "月光2022",
+      "scene_name": "月光 2022 · 洋楼街灯雨夜",
+      "blend_path": "output/Blender写实壁纸-20261224/鹿410-月光2022洋楼街灯/场景/鹿410-月光2022洋楼街灯.blend",
+      "file_size_mb": 12.661,
+      "note": "东京花园剧场看台版见 鹿442/返修2/410/",
+      "blender_version": "5.2.6",
+      "scene_title": "Scene",
+      "engine": "CYCLES",
+      "render_resolution": {
+        "width": 2560,
+        "height": 1440,
+        "percentage": 50
+      },
+      "active_camera": "Cam_Desktop",
+      "objects_count": 2518,
+      "mesh_count": 2301,
+      "lights_count": 23,
+      "lights_by_type": {
+        "AREA": 11,
+        "POINT": 5,
+        "SPOT": 7
+      },
+      "materials_count": 33,
+      "materials": [
+        "M_Acrylic",
+        "M_Brick",
+        "M_Cobble",
+        "M_Flower",
+        "M_Haze",
+        "M_Lantern",
+        "M_Screen",
+        "M_WinGlass",
+        "M_amp",
+        "M_back",
+        "M_black",
+        "M_brass",
+        "M_chrome",
+        "M_deck",
+        "M_iron",
+        "M_leaf",
+        "M_leaf2",
+        "M_led_c",
+        "M_led_g",
+        "M_led_r",
+        "M_led_w",
+        "M_lens_c",
+        "M_lens_w",
+        "M_paper",
+        "M_red",
+        "M_stone",
+        "M_trellis",
+        "M_trim",
+        "M_wall",
+        "M_wall2",
+        "M_warm",
+        "M_white",
+        "M_wood"
+      ],
+      "collections": [
+        {
+          "name": "Scene Collection",
+          "depth": 0,
+          "objects_direct": 2518,
+          "objects_total": 2518,
+          "children": []
+        }
+      ],
+      "cameras": [
+        {
+          "name": "Cam_Desktop",
+          "is_active": true,
+          "location": [
+            0.0,
+            -16.0,
+            2.2
+          ],
+          "rotation_deg": [
+            90.0,
+            0.0,
+            0.0
+          ],
+          "lens_mm": 32.34,
+          "camera_type": "PERSP",
+          "clip_start": 0.1,
+          "clip_end": 1000.0
+        }
+      ]
+    },
+    {
+      "id": "鹿411",
+      "tour": "2024-tsukineko",
+      "tour_cn": "月猫2024",
+      "scene_name": "月猫 2024 · 画室樱花洋楼",
+      "blend_path": "output/Blender写实壁纸-20261224/鹿411-月猫2024画室樱花/场景/鹿411-月猫2024画室樱花.blend",
+      "file_size_mb": 5.521,
+      "note": "有明竞技场看台版见 鹿442/返修2/411/",
+      "blender_version": "5.2.6",
+      "scene_title": "Scene",
+      "engine": "CYCLES",
+      "render_resolution": {
+        "width": 2560,
+        "height": 1440,
+        "percentage": 100
+      },
+      "active_camera": "相机",
+      "objects_count": 1549,
+      "mesh_count": 1411,
+      "lights_count": 23,
+      "lights_by_type": {
+        "AREA": 8,
+        "POINT": 3,
+        "SPOT": 12
+      },
+      "materials_count": 47,
+      "materials": [
+        "书脊0",
+        "书脊1",
+        "书脊2",
+        "书脊3",
+        "书脊4",
+        "书脊5",
+        "书脊6",
+        "叶",
+        "哑黑",
+        "地毯",
+        "地球仪海",
+        "地球仪陆",
+        "大屏",
+        "布灯罩",
+        "帘-1",
+        "帘1",
+        "挂画A",
+        "挂画B",
+        "暖木",
+        "暖粉金束",
+        "淡紫束",
+        "深木",
+        "深木地板",
+        "灯珠",
+        "玻璃瓶",
+        "琴屏",
+        "琴键白",
+        "瓶花",
+        "画室墙",
+        "画架画",
+        "白抹灰",
+        "白线脚",
+        "窗内-1",
+        "窗内1",
+        "绒布",
+        "踏板灯",
+        "镀铬",
+        "镲片铜",
+        "陶盆",
+        "飘瓣0",
+        "飘瓣1",
+        "飘瓣2",
+        "高窗玻璃",
+        "黄铜件",
+        "黑金属",
+        "鼓皮",
+        "鼓腔"
+      ],
+      "collections": [
+        {
+          "name": "Scene Collection",
+          "depth": 0,
+          "objects_direct": 1549,
+          "objects_total": 1549,
+          "children": []
+        }
+      ],
+      "cameras": [
+        {
+          "name": "相机",
+          "is_active": true,
+          "location": [
+            0.0,
+            -45.0,
+            6.0
+          ],
+          "rotation_deg": [
+            90.0,
+            0.0,
+            0.0
+          ],
+          "lens_mm": 44.8,
+          "camera_type": "PERSP",
+          "clip_start": 0.1,
+          "clip_end": 1000.0
+        }
+      ]
+    },
+    {
+      "id": "鹿418",
+      "tour": "2024-zense",
+      "tour_cn": "前世2024",
+      "scene_name": "前世 2024 · 多幕剧场基础",
+      "blend_path": "output/Blender写实壁纸-20261224/鹿418-前世2024多幕剧场场景/场景/鹿418-前世2024剧场基础.blend",
+      "file_size_mb": 10.47,
+      "note": "剧场多幕底模",
+      "blender_version": "5.2.6",
+      "scene_title": "Scene",
+      "engine": "BLENDER_EEVEE",
+      "render_resolution": {
+        "width": 1920,
+        "height": 1080,
+        "percentage": 100
+      },
+      "active_camera": "CAM_01",
+      "objects_count": 1306,
+      "mesh_count": 1238,
+      "lights_count": 38,
+      "lights_by_type": {
+        "SPOT": 5,
+        "AREA": 12,
+        "POINT": 21
+      },
+      "materials_count": 51,
+      "materials": [
+        "MAT_bark",
+        "MAT_beam01",
+        "MAT_beam04",
+        "MAT_black",
+        "MAT_bloom",
+        "MAT_book0",
+        "MAT_book1",
+        "MAT_book2",
+        "MAT_book3",
+        "MAT_book4",
+        "MAT_book5",
+        "MAT_book6",
+        "MAT_brass",
+        "MAT_copper",
+        "MAT_curtain01",
+        "MAT_door",
+        "MAT_floor0",
+        "MAT_floor1",
+        "MAT_floor2",
+        "MAT_foot_V01",
+        "MAT_foot_V04",
+        "MAT_footbeam_V01",
+        "MAT_footbeam_V04",
+        "MAT_glass03",
+        "MAT_grill",
+        "MAT_led_violet",
+        "MAT_lens01",
+        "MAT_lens04",
+        "MAT_pillar03",
+        "MAT_plant",
+        "MAT_redbox",
+        "MAT_screen01",
+        "MAT_screen02",
+        "MAT_screen03",
+        "MAT_screen04",
+        "MAT_shade",
+        "MAT_sheer",
+        "MAT_shelf04",
+        "MAT_shelfback",
+        "MAT_shelfdim",
+        "MAT_stand",
+        "MAT_treeleaf0",
+        "MAT_treeleaf1",
+        "MAT_treeleaf2",
+        "MAT_void",
+        "MAT_wall01",
+        "MAT_wall04",
+        "MAT_white",
+        "MAT_win01",
+        "MAT_win04",
+        "MAT_wing03"
+      ],
+      "collections": [
+        {
+          "name": "Scene Collection",
+          "depth": 0,
+          "objects_direct": 0,
+          "objects_total": 1306,
+          "children": [
+            "BASE",
+            "BAND",
+            "V01",
+            "V02",
+            "V03",
+            "V04"
+          ]
+        },
+        {
+          "name": "BASE",
+          "depth": 1,
+          "objects_direct": 263,
+          "objects_total": 263,
+          "children": []
+        },
+        {
+          "name": "BAND",
+          "depth": 1,
+          "objects_direct": 128,
+          "objects_total": 128,
+          "children": []
+        },
+        {
+          "name": "V01",
+          "depth": 1,
+          "objects_direct": 355,
+          "objects_total": 355,
+          "children": []
+        },
+        {
+          "name": "V02",
+          "depth": 1,
+          "objects_direct": 102,
+          "objects_total": 102,
+          "children": []
+        },
+        {
+          "name": "V03",
+          "depth": 1,
+          "objects_direct": 102,
+          "objects_total": 102,
+          "children": []
+        },
+        {
+          "name": "V04",
+          "depth": 1,
+          "objects_direct": 356,
+          "objects_total": 356,
+          "children": []
+        }
+      ],
+      "cameras": [
+        {
+          "name": "CAM_01",
+          "is_active": true,
+          "location": [
+            0.0,
+            -17.5,
+            3.85
+          ],
+          "rotation_deg": [
+            92.0,
+            0.0,
+            0.0
+          ],
+          "lens_mm": 30.0,
+          "camera_type": "PERSP",
+          "clip_start": 0.1,
+          "clip_end": 1000.0
+        },
+        {
+          "name": "CAM_02",
+          "is_active": false,
+          "location": [
+            0.0,
+            -17.0,
+            3.6
+          ],
+          "rotation_deg": [
+            92.5,
+            0.0,
+            0.0
+          ],
+          "lens_mm": 30.0,
+          "camera_type": "PERSP",
+          "clip_start": 0.1,
+          "clip_end": 1000.0
+        },
+        {
+          "name": "CAM_03",
+          "is_active": false,
+          "location": [
+            0.0,
+            -13.0,
+            1.15
+          ],
+          "rotation_deg": [
+            102.0,
+            0.0,
+            0.0
+          ],
+          "lens_mm": 22.0,
+          "camera_type": "PERSP",
+          "clip_start": 0.1,
+          "clip_end": 1000.0
+        },
+        {
+          "name": "CAM_04",
+          "is_active": false,
+          "location": [
+            0.0,
+            -19.5,
+            3.85
+          ],
+          "rotation_deg": [
+            92.0,
+            0.0,
+            0.0
+          ],
+          "lens_mm": 30.0,
+          "camera_type": "PERSP",
+          "clip_start": 0.1,
+          "clip_end": 1000.0
+        }
+      ]
+    },
+    {
+      "id": "鹿406",
+      "tour": "2025-tousaku",
+      "tour_cn": "盗作2025",
+      "scene_name": "盗作 2025 · 满月提灯夏祭",
+      "blend_path": "output/Blender写实壁纸-20261224/鹿406-盗作2025满月提灯/工程/鹿406.blend",
+      "file_size_mb": 1.685,
+      "note": "K-Arena 看台版见 鹿442/返修1/",
+      "blender_version": "5.2.6",
+      "scene_title": "Scene",
+      "engine": "CYCLES",
+      "render_resolution": {
+        "width": 2560,
+        "height": 1440,
+        "percentage": 100
+      },
+      "active_camera": "Cam_Desktop",
+      "objects_count": 816,
+      "mesh_count": 583,
+      "lights_count": 28,
+      "lights_by_type": {
+        "AREA": 4,
+        "POINT": 23,
+        "SUN": 1
+      },
+      "materials_count": 53,
+      "materials": [
+        "M_Bass",
+        "M_Black",
+        "M_Candy",
+        "M_CandyAmber",
+        "M_Chrome",
+        "M_ClothRed",
+        "M_ClothWhite",
+        "M_Cymbal",
+        "M_DarkWood",
+        "M_DimBack",
+        "M_DrumShell",
+        "M_DrumSkin",
+        "M_Glass",
+        "M_Guitar",
+        "M_Haze",
+        "M_Iron",
+        "M_Ivory",
+        "M_JarCore",
+        "M_JarGlass",
+        "M_JarLid",
+        "M_Lacquer",
+        "M_Led0",
+        "M_Led1",
+        "M_Led2",
+        "M_Lightbox",
+        "M_Mold",
+        "M_Moon",
+        "M_MoonHalo",
+        "M_Neck",
+        "M_Noodle",
+        "M_Noren",
+        "M_PaperBag",
+        "M_PaperRed",
+        "M_PaperWhite",
+        "M_PlumHaori",
+        "M_Pole",
+        "M_PriceTag0",
+        "M_PriceTag1",
+        "M_PriceTag2",
+        "M_PriceTag3",
+        "M_Sauce0",
+        "M_Sauce1",
+        "M_Sauce2",
+        "M_Sign0",
+        "M_Sign1",
+        "M_Sign2",
+        "M_StallBlack",
+        "M_Stick",
+        "M_Straw",
+        "M_TableTop",
+        "M_Taiyaki",
+        "M_Water",
+        "M_WetPlank"
+      ],
+      "collections": [
+        {
+          "name": "Scene Collection",
+          "depth": 0,
+          "objects_direct": 0,
+          "objects_total": 816,
+          "children": [
+            "Col_Moon",
+            "Col_Stalls",
+            "Col_Lanterns",
+            "Col_Stage",
+            "Col_Silhouette",
+            "Col_Lights_Camera"
+          ]
+        },
+        {
+          "name": "Col_Moon",
+          "depth": 1,
+          "objects_direct": 2,
+          "objects_total": 2,
+          "children": []
+        },
+        {
+          "name": "Col_Stalls",
+          "depth": 1,
+          "objects_direct": 352,
+          "objects_total": 352,
+          "children": []
+        },
+        {
+          "name": "Col_Lanterns",
+          "depth": 1,
+          "objects_direct": 107,
+          "objects_total": 107,
+          "children": []
+        },
+        {
+          "name": "Col_Stage",
+          "depth": 1,
+          "objects_direct": 348,
+          "objects_total": 348,
+          "children": []
+        },
+        {
+          "name": "Col_Silhouette",
+          "depth": 1,
+          "objects_direct": 3,
+          "objects_total": 3,
+          "children": []
+        },
+        {
+          "name": "Col_Lights_Camera",
+          "depth": 1,
+          "objects_direct": 4,
+          "objects_total": 4,
+          "children": []
+        }
+      ],
+      "cameras": [
+        {
+          "name": "Cam_Desktop",
+          "is_active": true,
+          "location": [
+            0.0,
+            -12.0,
+            1.1
+          ],
+          "rotation_deg": [
+            90.0,
+            0.0,
+            0.0
+          ],
+          "lens_mm": 34.48,
+          "camera_type": "PERSP",
+          "clip_start": 0.1,
+          "clip_end": 1000.0
+        }
+      ]
+    },
+    {
+      "id": "鹿417-01",
+      "tour": "2025-tousaku",
+      "tour_cn": "盗作2025",
+      "scene_name": "盗作 2025 · 花人局蓝扇光束",
+      "blend_path": "output/Blender写实壁纸-20261224/鹿417-盗作2025多舞美场景/场景/01-花人局-蓝色扇面光束舞台.blend",
+      "file_size_mb": 4.784,
+      "note": "舞美细分场景",
+      "blender_version": "5.2.6",
+      "scene_title": "Scene",
+      "engine": "CYCLES",
+      "render_resolution": {
+        "width": 2560,
+        "height": 1440,
+        "percentage": 100
+      },
+      "active_camera": "相机",
+      "objects_count": 1100,
+      "mesh_count": 933,
+      "lights_count": 14,
+      "lights_by_type": {
+        "AREA": 1,
+        "POINT": 5,
+        "SPOT": 8
+      },
+      "materials_count": 22,
+      "materials": [
+        "LED大屏",
+        "光束",
+        "光束.001",
+        "光束.002",
+        "光束.003",
+        "光束.004",
+        "冷白灯条",
+        "包边",
+        "台板0",
+        "台板1",
+        "台板2",
+        "台沿",
+        "后墙",
+        "器材黑",
+        "支架金属",
+        "板墙0",
+        "板墙1",
+        "板墙2",
+        "板墙3",
+        "柔光雾",
+        "柔光雾.001",
+        "闪点幕"
+      ],
+      "collections": [
+        {
+          "name": "Scene Collection",
+          "depth": 0,
+          "objects_direct": 1100,
+          "objects_total": 1100,
+          "children": []
+        }
+      ],
+      "cameras": [
+        {
+          "name": "相机",
+          "is_active": true,
+          "location": [
+            0.0,
+            -18.0,
+            1.8
+          ],
+          "rotation_deg": [
+            90.0,
+            0.0,
+            0.0
+          ],
+          "lens_mm": 30.0,
+          "camera_type": "PERSP",
+          "clip_start": 0.1,
+          "clip_end": 1000.0
+        }
+      ]
+    },
+    {
+      "id": "鹿417-02",
+      "tour": "2025-tousaku",
+      "tour_cn": "盗作2025",
+      "scene_name": "盗作 2025 · 彩纸星爆屋台",
+      "blend_path": "output/Blender写实壁纸-20261224/鹿417-盗作2025多舞美场景/场景/02-盗作-彩纸星爆与夏日屋台.blend",
+      "file_size_mb": 6.567,
+      "note": "舞美细分场景",
+      "blender_version": "5.2.6",
+      "scene_title": "Scene",
+      "engine": "CYCLES",
+      "render_resolution": {
+        "width": 2560,
+        "height": 1440,
+        "percentage": 100
+      },
+      "active_camera": "相机",
+      "objects_count": 1658,
+      "mesh_count": 1361,
+      "lights_count": 12,
+      "lights_by_type": {
+        "AREA": 3,
+        "POINT": 3,
+        "SPOT": 6
+      },
+      "materials_count": 146,
+      "materials": [
+        "光束",
+        "包边",
+        "台板0",
+        "台板1",
+        "台板2",
+        "台沿",
+        "吊线",
+        "器材黑",
+        "彩片",
+        "彩片.001",
+        "彩片.002",
+        "彩片.003",
+        "彩片.004",
+        "彩片.005",
+        "彩片.006",
+        "彩片.007",
+        "彩片.008",
+        "彩片.009",
+        "彩片.010",
+        "彩片.011",
+        "彩片.012",
+        "彩片.013",
+        "彩片.014",
+        "彩片.015",
+        "彩片.016",
+        "彩片.017",
+        "彩片.018",
+        "彩片.019",
+        "彩片.020",
+        "投影灯点",
+        "招牌かき氷",
+        "招牌たい焼",
+        "招牌たこ焼",
+        "招牌やきそば",
+        "招牌りんご飴",
+        "指示灯",
+        "指示灯.001",
+        "支架金属",
+        "暗实木",
+        "束光灯面",
+        "束光灯面.001",
+        "束光灯面.002",
+        "束光灯面.003",
+        "束光灯面.004",
+        "束光灯面.005",
+        "柔光雾",
+        "柔光雾.001",
+        "柔光雾.002",
+        "柔光雾.003",
+        "柔光雾.004",
+        "瓶",
+        "瓶.001",
+        "瓶.002",
+        "瓶.003",
+        "瓶.004",
+        "瓶.005",
+        "瓶.006",
+        "瓶.007",
+        "瓶.008",
+        "瓶.009",
+        "瓶.010",
+        "瓶.011",
+        "瓶.012",
+        "瓶.013",
+        "瓶.014",
+        "瓶.015",
+        "瓶.016",
+        "瓶.017",
+        "瓶.018",
+        "瓶.019",
+        "瓶.020",
+        "瓶.021",
+        "瓶.022",
+        "瓶.023",
+        "瓶.024",
+        "瓶.025",
+        "瓶.026",
+        "瓶.027",
+        "瓶.028",
+        "瓶.029",
+        "瓶.030",
+        "瓶.031",
+        "瓶.032",
+        "瓶.033",
+        "瓶.034",
+        "瓶.035",
+        "瓶.036",
+        "瓶.037",
+        "瓶.038",
+        "瓶.039",
+        "瓶.040",
+        "瓶.041",
+        "瓶.042",
+        "瓶.043",
+        "瓶.044",
+        "瓶.045",
+        "瓶.046",
+        "瓶.047",
+        "瓶.048",
+        "瓶.049",
+        "瓶.050",
+        "瓶.051",
+        "瓶.052",
+        "瓶.053",
+        "瓶.054",
+        "瓶.055",
+        "瓶.056",
+        "瓶.057",
+        "瓶.058",
+        "瓶.059",
+        "瓶.060",
+        "瓶.061",
+        "瓶.062",
+        "瓶.063",
+        "瓶.064",
+        "瓶.065",
+        "瓶.066",
+        "瓶.067",
+        "瓶.068",
+        "瓶.069",
+        "瓶.070",
+        "瓶.071",
+        "瓶.072",
+        "瓶.073",
+        "瓶.074",
+        "瓶.075",
+        "瓶.076",
+        "瓶.077",
+        "瓶.078",
+        "瓶.079",
+        "瓶.080",
+        "瓶.081",
+        "瓶.082",
+        "瓶.083",
+        "瓶.084",
+        "瓶.085",
+        "瓶.086",
+        "瓶.087",
+        "瓶.088",
+        "瓶.089",
+        "白幕",
+        "縞提灯",
+        "红幕",
+        "网罩",
+        "背光核",
+        "闪点幕"
+      ],
+      "collections": [
+        {
+          "name": "Scene Collection",
+          "depth": 0,
+          "objects_direct": 1658,
+          "objects_total": 1658,
+          "children": []
+        }
+      ],
+      "cameras": [
+        {
+          "name": "相机",
+          "is_active": true,
+          "location": [
+            0.0,
+            -18.0,
+            1.8
+          ],
+          "rotation_deg": [
+            90.0,
+            0.0,
+            0.0
+          ],
+          "lens_mm": 30.0,
+          "camera_type": "PERSP",
+          "clip_start": 0.1,
+          "clip_end": 1000.0
+        }
+      ]
+    },
+    {
+      "id": "鹿417-03",
+      "tour": "2025-tousaku",
+      "tour_cn": "盗作2025",
+      "scene_name": "盗作 2025 · 青白雾光极简台",
+      "blend_path": "output/Blender写实壁纸-20261224/鹿417-盗作2025多舞美场景/场景/03-レプリカント-青白雾光极简舞台.blend",
+      "file_size_mb": 4.153,
+      "note": "舞美细分场景",
+      "blender_version": "5.2.6",
+      "scene_title": "Scene",
+      "engine": "CYCLES",
+      "render_resolution": {
+        "width": 2560,
+        "height": 1440,
+        "percentage": 100
+      },
+      "active_camera": "相机",
+      "objects_count": 643,
+      "mesh_count": 465,
+      "lights_count": 3,
+      "lights_by_type": {
+        "AREA": 2,
+        "SPOT": 1
+      },
+      "materials_count": 30,
+      "materials": [
+        "LED大屏",
+        "侧垂幕",
+        "光束",
+        "光束.001",
+        "包边",
+        "台板0",
+        "台板1",
+        "台板2",
+        "台沿",
+        "右侧灯面",
+        "器材黑",
+        "微光",
+        "微光.001",
+        "微光.002",
+        "微光.003",
+        "微光.004",
+        "微光.005",
+        "微光.006",
+        "支架金属",
+        "暖灯",
+        "杆顶",
+        "柔光雾",
+        "柔光雾.001",
+        "柔光雾.002",
+        "柔光雾.003",
+        "柔光雾.004",
+        "细光线",
+        "薄雾",
+        "闪点幕",
+        "青黑墙"
+      ],
+      "collections": [
+        {
+          "name": "Scene Collection",
+          "depth": 0,
+          "objects_direct": 643,
+          "objects_total": 643,
+          "children": []
+        }
+      ],
+      "cameras": [
+        {
+          "name": "相机",
+          "is_active": true,
+          "location": [
+            0.0,
+            -18.0,
+            1.8
+          ],
+          "rotation_deg": [
+            90.0,
+            0.0,
+            0.0
+          ],
+          "lens_mm": 30.0,
+          "camera_type": "PERSP",
+          "clip_start": 0.1,
+          "clip_end": 1000.0
+        }
+      ]
+    }
+  ]
+}
