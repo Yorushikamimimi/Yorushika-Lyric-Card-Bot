@@ -1,0 +1,143 @@
+{
+  "date": "2026-12-30",
+  "post": "X34-五场巡演世界大地图",
+  "output_dir": "~/Pictures/发布/20261230-夜鹿",
+  "items": [
+    {
+      "platform": "X",
+      "work_id": "fake-rpg-l323-01",
+      "file": "01-竖版海报.png",
+      "source": "output/三方向试做-20261215/验收定版/鹿323/鹿323-01-竖版海报.png",
+      "code": 3234,
+      "k": 4,
+      "lossless_acc": 1.0,
+      "jpeg75_acc": 1.0,
+      "jpeg75_code": 3234,
+      "sha256": "45a7cfc4f2b40df832ed664334a2f323b8397a2c4937b591bb153bf944466876",
+      "source_sha256": "5c0f0f4b2d02959e05dade60cf5531b91221023158c284117a534d1b9e535973",
+      "size": [
+        1080,
+        1440
+      ]
+    },
+    {
+      "platform": "X",
+      "work_id": "fake-rpg-l323-02",
+      "file": "02-横版全景.png",
+      "source": "output/三方向试做-20261215/验收定版/鹿323/鹿323-02-横版全景.png",
+      "code": 3234,
+      "k": 8,
+      "lossless_acc": 1.0,
+      "jpeg75_acc": 0.9792,
+      "jpeg75_code": 3234,
+      "sha256": "95eb37b289f6b912b39b1b818ecd23cb098696c1e8f6f0ca12a8f647323bd2ee",
+      "source_sha256": "75c719bb31e5cbab50dec2f80c96adf25a59259df1653fe01bcb2eccaa3cec54",
+      "size": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "platform": "X",
+      "work_id": "fake-rpg-l323-03",
+      "file": "03-西海巡礼.png",
+      "source": "output/三方向试做-20261215/验收定版/鹿323/鹿323-03-西海巡礼.png",
+      "code": 3234,
+      "k": 4,
+      "lossless_acc": 1.0,
+      "jpeg75_acc": 1.0,
+      "jpeg75_code": 3234,
+      "sha256": "0ea360bdde74c0d3a3eea803aeae2a4e55990a9e162c6e3c5a6b32cfa8e3c2f0",
+      "source_sha256": "64c01960f056301e98f736a89e66a61e6df539b7a83e250a85b59ad9d67ddc53",
+      "size": [
+        1080,
+        1440
+      ]
+    },
+    {
+      "platform": "X",
+      "work_id": "fake-rpg-l323-04",
+      "file": "04-蓝海岬.png",
+      "source": "output/三方向试做-20261215/验收定版/鹿323/鹿323-04-蓝海岬.png",
+      "code": 3234,
+      "k": 4,
+      "lossless_acc": 1.0,
+      "jpeg75_acc": 0.9792,
+      "jpeg75_code": 3234,
+      "sha256": "77691cb607a8fa4cefcabb141cc0bcae4ff767f2658b081d2ef544d7ed6719e1",
+      "source_sha256": "177cb67694eabe5440706af9831eb6c512dca626d83c056f3878deed94ad0bb6",
+      "size": [
+        1080,
+        1440
+      ]
+    },
+    {
+      "platform": "X",
+      "work_id": "fake-rpg-l323-05",
+      "file": "05-东岸终章.png",
+      "source": "output/三方向试做-20261215/验收定版/鹿323/鹿323-05-东岸终章.png",
+      "code": 3234,
+      "k": 4,
+      "lossless_acc": 1.0,
+      "jpeg75_acc": 1.0,
+      "jpeg75_code": 3234,
+      "sha256": "7ecf6d1f882540757104b7239f514669cbad4841dd73c657af792d690fc5ff51",
+      "source_sha256": "9a1f7ff233202da34e73183ebeb5f8dad7bb3c935780eb7eed4148cc011e50c0",
+      "size": [
+        1080,
+        1440
+      ]
+    },
+    {
+      "platform": "X",
+      "work_id": "fake-rpg-l323-06",
+      "file": "06-港湾列车.png",
+      "source": "output/三方向试做-20261215/验收定版/鹿323/鹿323-06-港湾列车.png",
+      "code": 3234,
+      "k": 4,
+      "lossless_acc": 1.0,
+      "jpeg75_acc": 1.0,
+      "jpeg75_code": 3234,
+      "sha256": "ae7ab0c543581a1ab7ca83b0195a50920b2d87af36eb47d90962c34a0baba59f",
+      "source_sha256": "58f1452c374e66effde81f9fad62be5062a3a3facc4f727e085b42f4d62133d5",
+      "size": [
+        1080,
+        1440
+      ]
+    },
+    {
+      "platform": "X",
+      "work_id": "fake-rpg-l323-07",
+      "file": "07-灯海归途.png",
+      "source": "output/三方向试做-20261215/验收定版/鹿323/鹿323-07-灯海归途.png",
+      "code": 3234,
+      "k": 4,
+      "lossless_acc": 1.0,
+      "jpeg75_acc": 1.0,
+      "jpeg75_code": 3234,
+      "sha256": "de04f5b4a8b60a9199d6a5d4003da73a51c70aaf1f8d95d4e4f220a468fa6264",
+      "source_sha256": "1eb9b2767c4574f9119f1dcacec4de8c3b37d689700f93976fe03431d4bf40fb",
+      "size": [
+        1080,
+        1440
+      ]
+    },
+    {
+      "platform": "X",
+      "work_id": "fake-rpg-l323-08",
+      "file": "08-纯画壁纸.png",
+      "source": "output/三方向试做-20261215/验收定版/鹿323/鹿323-08-纯画壁纸.png",
+      "code": 3234,
+      "k": 4,
+      "lossless_acc": 1.0,
+      "jpeg75_acc": 1.0,
+      "jpeg75_code": 3234,
+      "sha256": "be04b65cb927634a3a8de6aecec4ace8b366b28da5ee0df3ca4f766867f2507e",
+      "source_sha256": "f1646c84a700ec9477b6ea7319903f4bb32682ecc868eae6f4a657f4f828ef57",
+      "size": [
+        1080,
+        1440
+      ]
+    }
+  ]
+}
