@@ -5,5 +5,13 @@
 set -e
 HERE="$(cd "$(dirname "$0")" && pwd)"
 name="$1"; shift
+if [ "$name" = fill_post ]; then
+    case "$1" in
+        dy) platform=抖音 ;;
+        xhs) platform=小红书 ;;
+        *) echo "需要 dy 或 xhs" >&2; exit 2 ;;
+    esac
+    python3 "$HERE/../protect.py" check "$2" --platform "$platform"
+fi
 ARGS=$(python3 -c 'import json,sys,os; print(json.dumps([os.path.abspath(a) if os.path.exists(a) else a for a in sys.argv[1:]], ensure_ascii=False))' "$@")
 { printf 'const ARGS = %s;\nconst HERE = %s;\n' "$ARGS" "\"$HERE\""; cat "$HERE/$name.mjs"; } | ego-browser nodejs
