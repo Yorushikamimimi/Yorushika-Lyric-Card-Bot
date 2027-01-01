@@ -77,15 +77,22 @@ let complete = true;
   const total = +((head.match(/([\d,]+) posts/i) || [])[1] || "").replace(/,/g, "");
   const seen = new Map();
   const grab = () => p.evaluate(xArticles);
+  const mineCount = () => [...seen.values()].filter(r => !r.user || r.user === "Yorushikamimi").length;
   const advance = async () => {
     const previous = await p.evaluate(() => [...document.querySelectorAll("article time")].map(t => t.dateTime).join());
     await p.mouse.move(700, 500); await p.mouse.wheel(0, 1500, { label: "下滚读取夜鹿帖子" });
     await p.waitForFunction(last => [...document.querySelectorAll("article time")].map(t => t.dateTime).join() !== last,
       previous, { timeout: 3500 }).catch(err => console.log("X 列表未更新", err.message));
   };
-  await scanXTimeline({ seen, grab, advance, isComplete: () => total > 0 && [...seen.values()].filter(r => r.user === "Yorushikamimi").length === total });
+  const scrollScan = () => scanXTimeline({ seen, grab, advance, isComplete: () => total > 0 && mineCount() >= total });
+  await scrollScan();
+  // 12-26 修：无自回复的新主帖可能不在 /with_replies 页显示，总数未齐时再扫一遍主页 /Yorushikamimi 补抓。
+  await p.goto("https://x.com/Yorushikamimi", { timeout: 45000 }); // 放回主页（未齐时顺便补扫）
+  if (!total || mineCount() < total) {
+    await p.waitForFunction(() => document.querySelector("article"), undefined, { timeout: 20000 }).catch(() => {});
+    await scrollScan();
+  }
   if (!seen.size) console.log("X 无可解析记录，当前 article 数", await p.evaluate(() => document.querySelectorAll("article").length));
-  await p.goto("https://x.com/Yorushikamimi", { timeout: 45000 }); // 放回主页
   const mine = [...seen.values()].filter((r) => !r.user || r.user === "Yorushikamimi");
   const posts = mine.filter((r) => !r.reply), replies = mine.length - posts.length;
   for (const r of posts) {
