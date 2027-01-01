@@ -1,6 +1,6 @@
 import test from "node:test";
 import assert from "node:assert/strict";
-import { douyinRows, matchTitles, validStats, xArticles } from "./stats_match.mjs";
+import { douyinRows, matchTitles, validStats, xArticles, scanXTimeline } from "./stats_match.mjs";
 
 const card = (day, caption, stats = "") => ({ caption, body: `2026年12月${day}日 15:48\n${stats}` });
 const row = (date, title) => ({ platform: "抖音", date, title });
@@ -36,6 +36,26 @@ test("IG 浏览空值允许，其他缺数或无效读数拦截", () => {
   assert.ok(validStats([ig]));
   assert.ok(!validStats([{...ig,platform:"X"}]));
   assert.ok(!validStats([{...ig,shares:NaN}]));
+});
+
+test("X 主页前四屏与回复页重叠，继续滚到缺少的正帖并按 ID 去重", async () => {
+  const seen = new Map();
+  const scan = async pages => {
+    let index = 0;
+    await scanXTimeline({ seen, grab: () => pages[index].map(id => ({ id })),
+      advance: () => index++, isComplete: () => seen.size === 6 });
+  };
+  await scan([["a","b","c","d","reply"], [], [], []]);
+  await scan([["a"], ["a","b"], ["c"], ["d"], ["d","missing"]]);
+  assert.deepEqual([...seen.keys()], ["a","b","c","d","reply","missing"]);
+});
+
+test("X 连续三次未见新 ID 就停止，保留缺口供总数核对", async () => {
+  const seen = new Map();
+  let advances = 0;
+  await scanXTimeline({ seen, grab: () => [{id:"a"}], advance: () => advances++, isComplete: () => false });
+  assert.equal(advances, 3);
+  assert.equal(seen.size, 1);
 });
 
 test("X 同屏两版结构、正帖和回复、缺字段", t => {

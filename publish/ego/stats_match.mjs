@@ -34,6 +34,21 @@ export function matchTitles(out, led) {
   });
 }
 
+// 两个列表按帖子 ID 合并，滚动进度单独计。主页前几屏往往全在回复页出现过。
+export async function scanXTimeline({ seen, grab, advance, isComplete }) {
+  const localIds = new Set();
+  for (let page = 0, still = 0; page < 40; page++) {
+    if (page > 0) await advance();
+    const before = localIds.size;
+    for (const r of await grab()) {
+      localIds.add(r.id);
+      seen.set(r.id, r);
+    }
+    still = localIds.size === before ? still + 1 : 0;
+    if (isComplete() || still >= 3) break;
+  }
+}
+
 export function validStats(rows) {
   return rows.every(r => ["views", "likes", "saves", "comments", "shares"].every(k =>
     (k === "views" && r.platform === "Instagram" && r[k] === "") ||

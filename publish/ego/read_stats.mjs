@@ -13,7 +13,7 @@ const find = (host) => { const t = tabs.find((x) => x.url.includes(host)); if (!
 const text = (p) => p.evaluate(() => document.body.innerText);
 const needLogin = (t) => /扫码登录|登录后|立即登录|验证码/.test(t.slice(0, 3000));
 const out = [];
-const { douyinRows, matchTitles, validStats, xArticles } = await import(`${HERE}/stats_match.mjs`);
+const { douyinRows, matchTitles, validStats, xArticles, scanXTimeline } = await import(`${HERE}/stats_match.mjs`);
 let complete = true;
 
 // 抖音：作品管理
@@ -77,16 +77,13 @@ let complete = true;
   const total = +((head.match(/([\d,]+) posts/i) || [])[1] || "").replace(/,/g, "");
   const seen = new Map();
   const grab = () => p.evaluate(xArticles);
-  for (let i = 0, still = 0; i < 40 && still < 3; i++) {
-    const before = seen.size;
-    for (const r of await grab()) seen.set(r.id, r);
-    still = seen.size === before ? still + 1 : 0;
-    if (total && [...seen.values()].filter(r => r.user === "Yorushikamimi").length === total) break;
+  const advance = async () => {
     const previous = await p.evaluate(() => [...document.querySelectorAll("article time")].map(t => t.dateTime).join());
     await p.mouse.move(700, 500); await p.mouse.wheel(0, 1500, { label: "下滚读取夜鹿帖子" });
     await p.waitForFunction(last => [...document.querySelectorAll("article time")].map(t => t.dateTime).join() !== last,
       previous, { timeout: 3500 }).catch(err => console.log("X 列表未更新", err.message));
-  }
+  };
+  await scanXTimeline({ seen, grab, advance, isComplete: () => total > 0 && [...seen.values()].filter(r => r.user === "Yorushikamimi").length === total });
   if (!seen.size) console.log("X 无可解析记录，当前 article 数", await p.evaluate(() => document.querySelectorAll("article").length));
   await p.goto("https://x.com/Yorushikamimi", { timeout: 45000 }); // 放回主页
   const mine = [...seen.values()].filter((r) => !r.user || r.user === "Yorushikamimi");
