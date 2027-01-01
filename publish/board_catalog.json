@@ -254,6 +254,13 @@
       "tagline": "让像素小人借着灵动岛荡秋千、拨琴弦。",
       "cover": "三方向试做-20261215/验收定版/鹿326/01-封面-灵动岛下面挂了个荡秋千的suis.png",
       "cards_hint": "鹿326"
+    },
+    {
+      "id": "yoruming-guide",
+      "name": "夜鸣馆指路帖",
+      "tagline": "主页置顶的作品馆、壁纸工坊和进馆说明。",
+      "cover": "夜鸣馆指路帖-20261230/鹿508-夜鸣馆主页置顶指路帖/dist/鹿508-01-封面-夜鸣馆名片.png",
+      "cards_hint": "鹿508"
     }
   ],
   "planned_cards": [
@@ -10310,6 +10317,84 @@
       "disposition": "待排发",
       "note": "【灵动岛八款】封面＋八张原图。仅模拟 iPhone 15/16，未做真机测试。",
       "ledger_match": "island-wallpaper-l326-09"
+    },
+    {
+      "id": "guide-l508-01",
+      "direction": "yoruming-guide",
+      "batch": "夜鸣馆主页置顶指路帖",
+      "title": "01-封面-夜鸣馆名片",
+      "card": "鹿508",
+      "media": "夜鸣馆指路帖-20261230/鹿508-夜鸣馆主页置顶指路帖/dist/鹿508-01-封面-夜鸣馆名片.png",
+      "versions": 1,
+      "disposition": "已发布",
+      "post_folder": "20261230-夜鸣馆指路帖",
+      "note": "两端共用。",
+      "ledger_match": "guide-l508-01"
+    },
+    {
+      "id": "guide-l508-02",
+      "direction": "yoruming-guide",
+      "batch": "夜鸣馆主页置顶指路帖",
+      "title": "02-作品馆-368件无字原图",
+      "card": "鹿508",
+      "media": "夜鸣馆指路帖-20261230/鹿508-夜鸣馆主页置顶指路帖/dist/鹿508-02-作品馆-368件无字原图.png",
+      "versions": 1,
+      "disposition": "已发布",
+      "post_folder": "20261230-夜鸣馆指路帖",
+      "note": "两端共用。",
+      "ledger_match": "guide-l508-02"
+    },
+    {
+      "id": "guide-l508-03",
+      "direction": "yoruming-guide",
+      "batch": "夜鸣馆主页置顶指路帖",
+      "title": "03-壁纸工坊-自由DIY",
+      "card": "鹿508",
+      "media": "夜鸣馆指路帖-20261230/鹿508-夜鸣馆主页置顶指路帖/dist/鹿508-03-壁纸工坊-自由DIY.png",
+      "versions": 1,
+      "disposition": "已发布",
+      "post_folder": "20261230-夜鸣馆指路帖",
+      "note": "两端共用。",
+      "ledger_match": "guide-l508-03"
+    },
+    {
+      "id": "guide-l508-04",
+      "direction": "yoruming-guide",
+      "batch": "夜鸣馆主页置顶指路帖",
+      "title": "04-夜鸣町与窗台-散步签到",
+      "card": "鹿508",
+      "media": "夜鸣馆指路帖-20261230/鹿508-夜鸣馆主页置顶指路帖/dist/鹿508-04-夜鸣町与窗台-散步签到.png",
+      "versions": 1,
+      "disposition": "已发布",
+      "post_folder": "20261230-夜鸣馆指路帖",
+      "note": "两端共用。",
+      "ledger_match": "guide-l508-04"
+    },
+    {
+      "id": "guide-l508-05-dy",
+      "direction": "yoruming-guide",
+      "batch": "夜鸣馆主页置顶指路帖",
+      "title": "05-进馆指南-小站门牌",
+      "card": "鹿508",
+      "media": "夜鸣馆指路帖-20261230/鹿508-夜鸣馆主页置顶指路帖/dist/鹿508-05-进馆指南-小站门牌.png",
+      "versions": 1,
+      "disposition": "已发布",
+      "post_folder": "20261230-夜鸣馆指路帖",
+      "note": "抖音第 5 张。小红书已换合规版。",
+      "ledger_match": "guide-l508-05-dy"
+    },
+    {
+      "id": "guide-l508-05-xhs",
+      "direction": "yoruming-guide",
+      "batch": "夜鸣馆主页置顶指路帖",
+      "title": "05-进馆指南-小红书安全版",
+      "card": "鹿508",
+      "media": "夜鸣馆指路帖-20261230/鹿508-夜鸣馆主页置顶指路帖/xhs_safe/鹿508-05-进馆指南-小红书安全版.png",
+      "versions": 1,
+      "disposition": "已发布",
+      "post_folder": "20261230-夜鸣馆指路帖",
+      "note": "小红书第 5 张修改版，按主页简介引导。",
+      "ledger_match": "guide-l508-05-xhs"
     }
   ],
   "overrides": {
